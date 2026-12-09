@@ -11,56 +11,56 @@ extends Node2D
 ##   Veľké:   T  strom 2×2   Q  fontána 3×3   Z  prístrešok zastávky 3×2  (ľavý horný roh)
 
 const MAPA := """
-FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
-FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
-FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
-FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
-FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF==FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF==FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF==FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF==FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
 FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF==FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
 FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFYYFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
-FFFFFFF==================================================FFFFFFF
-FFFFFFF==================================================FFFFFFF
-FFFFFFF==..........==..........==......T...==..........==FFFFFFF
-FFFFFFF==..........==..........==..........==..........==FFFFFFF
-FFFFFFF==..........==..........==..........==..........==FFFFFFF
-FFFFFFF==..........==..........==.......T..==..........==FFFFFFF
-FFFFFFF==..........==..........==..........==..........==FFFFFFF
-FFFFFFF==g.:......b==..:..g....==..:.......==..:..g....==FFFFFFF
-FFFFFFF==..=.m.....==o.=.m....b==,.=...T...==..=m......==FFFFFFF
-FFFFFFF==..=.......==..=.......==..=.......==..=......o==FFFFFFF
-FFFFFFF==================================================FFFFFFF
-FFFFFFF==================================================FFFFFFF
-FFFFFFF==..........==L########L###########L==..........==FFFFFFF
-FFFFFFF==..........==###kkkkk#########B#nn#==..........==FFFFFFF
-FFFFFFF==..........==######################==..........==FFFFFFF
-FFFFFFF==b.........==##########Q###########==..........==FFFFFFF
-FFFFFFF==..........==######################==..........==FFFFFFF
-FFFFFFF==..:.......==#nn###################==g.:.......==FFFFFFF
-FFFFFFF==..=.m.....==###############nn#####==..=m......==FFFFFFF
-FFFFFFF==..=.......==L#############L######L==..=.......==FFFFFFF
-FFFFFFF==================================================XFFFFFF
-FFFFFFF==================================================XFFFFFF
-FFFFFFF==..........==.......T..==..........==..........==FFFFFFF
-FFFFFFF==.......T..==..........==......T...==..........==FFFFFFF
-FFFFFFF==..........==..........==..........==..........==FFFFFFF
-FFFFFFF==,.........==.......T..==..........==..........==FFFFFFF
-FFFFFFF==......T...==..........==.......T..==..........==FFFFFFF
-FFFFFFF==..:.......==..:.......==..:.......==..:.......==FFFFFFF
-FFFFFFF==T.=..g....==..=..T....==..=.T.....==g.=.mT.T..==FFFFFFF
-FFFsFFF==..=r......==..=y......==."=.....b.==.g=.......==FFFFFFF
-=========================================================FFFFFFF
-=========================================================FFFFFFF
-FFFFFFF==T....Z...z__......._______........__..........==FFFFFFF
-FFFFFFF==..........__......._______........__..........==FFFFFFF
-FFFFFFF==~~~.......__......._______........__..........==FFFFFFF
-FFFFFFF==....T.....__......._______........__.T........==FFFFFFF
-FFFFFFF==......~~~._____~~dd~~~~~~~~~~d______..........==FFFFFFF
-FFFFFFF==..T.....T.____~~~dd~~~~~~~~~~d~~____.......t..==FFFFFFF
-FFFFFFF==......T...___~~~~dd~~v~~~~~~~d~~~___..........==FFFFFFF
-FFFFFFF==.b.......b__~~~~~dd~~~~~~~~~~~~~~~__.--...r.y.==FFFFFFF
-FFFFFFF============__~~~~~dd~~~~~~v~~~~~~~~__============FFFFFFF
-FFFFFFF============__~~~~~dd~~~~~~~~~~~~~~~__============FFFFFFF
-FFFFFFFXXFFFFFFFFFF___~~dddddd~~~~~~~~~~~~___FFFFFFFFFFXXFFFFFFF
+FFFFFF.........................==..........................FFFFF
+FFFFFF.===================================================.FFFFF
+FFFFFF.===================================================.FFFFF
+FFFFFF.=............=..................T...=.............=.FFFFF
+FFFFFF.=............=......................=.............=.FFFFF
+FFFFFF.=............=......................=.............=.FFFFF
+FFFFFF.=............=...................T..=.............=.FFFFF
+FFFFFF.=............=......................=.............=.FFFFF
+FFFFFF.=...:=====.b.=..:=====......:.......=...:=====....=.FFFFF
+FFFFFF.=...=.m......=o.=.m....b..,.=...T...=...=m........=.FFFFF
+FFFFFF.=...=........=..=...g.......=.......=...=...g..o..=.FFFFF
+FFFFFF.===================================================.FFFFF
+FFFFFF.===================================================.FFFFF
+FFFFFF.=............=L########L###########L=.............=.FFFFF
+FFFFFF.=............=###kkkkk#########B#nn#=.............=.FFFFF
+FFFFFF.=............=######################=.............=.FFFFF
+FFFFFF.=.b..........=#########Q############=.............=.FFFFF
+FFFFFF.=............=######################=.............=.FFFFF
+FFFFFF.=...:=====...=#nn###################=.g.:=====....=.FFFFF
+FFFFFF.=...=.m......=###############nn#####=...=m........=.FFFFF
+FFFFFF.=...=........=L#############L######L=...=.........=.FFFFF
+FFFFFF.===================================================.FFFFF
+FFFFFF.===================================================.FFFFF
+FFFFFF.=............=.......T..=...........=.............=.FFFFF
+FFFFFF.=........T...=..........=.......T...=.............=.FFFFF
+FFFFFF.=............=..........=...........=.............=.FFFFF
+FFFFFF.=.,..........=.......T..=...........=.............=.FFFFF
+FFFFFF.=.......T....=..........=........T..=.............=.FFFFF
+FFFFFF.=...:........=..:.......=...:.......=...:=====....=.FFFFF
+FFFFFF.=.T.=..g.....=..=..T....=...=.T.....=...=.mT.T....=.FFFFF
+FFFsFF.=...=r.......=..=y......=...=.....b.=...=.........=.FFFFF
+=====Y====================================================.FFFFF
+=====Y====================================================.FFFFF
+FFFFFF...T....Z...z.=.....==...............=...............FFFFF
+FFFFFF..............=.....==...............=...............FFFFF
+FFFFFF..............=.....==________.......=...............FFFFF
+FFFFFF.......T......=.....==________.......=..T............FFFFF
+FFFFFF..............=_____dd~~~~~~~___d___.=...............FFFFF
+FFFFFF.....T.....T..___~~~dd~~~~~~~~~~d~~___........t......FFFFF
+FFFFFF.........T...___~~~~dd~~v~~~~~~~d~~~___..............FFFFF
+FFFFFF....b.......b__~~~~~dd~~~~~~~~~~~~~~~__.--...r.y.....FFFFF
+FFFFFF..T..........__~~~~~dd~~~~~~v~~~~~~~~__..........T...FFFFF
+FFFFFF.............__~~~~~dd~~~~~~~~~~~~~~~__..............FFFFF
+FFFFFFFFFFFFFFFFFFF___~~dddddd~~~~~~~~~~~~___FFFFFFFFFFFFFFFFFFF
 FFFFFFFFFFFFFFFFFFFFF__~~~~~~~~~~~~~~~~~~__FFFFFFFFFFFFFFFFFFFFF
 FFFFFFFFFFFFFFFFFFFFFF__~~~~~~~~~~~~~~~~__FFFFFFFFFFFFFFFFFFFFFF
 FFFFFFFFFFFFFFFFFFFFFFFF___~~~~~~~~~~___FFFFFFFFFFFFFFFFFFFFFFFF
@@ -102,6 +102,7 @@ var gabriel
 
 
 func _ready() -> void:
+	add_to_group("level")
 	rows = MAPA.strip_edges().split("\n")
 	_build_tiles()
 	for b in Game.data.budovy:
@@ -112,6 +113,14 @@ func _ready() -> void:
 		var p: Dictionary = Game.data.postavy[pid]
 		if p.has("vonku"):
 			_spawn_npc(pid, Vector2i(int(p.vonku[0]), int(p.vonku[1])), p.get("smer", "down"))
+	postavy.add_child(preload("res://scripts/pomocnik.gd").new())   # Sovička Mudrlinka
+	for spec in [["stanok", Game.data.stanok], ["nastenka", Game.data.nastenka]]:
+		var it := Item.new()
+		it.setup(spec[0], Vector2i(int(spec[1][0]), int(spec[1][1])))
+		postavy.add_child(it)
+	player.stepped.connect(func(t: Vector2i):
+		Game.honba_step(t)
+		Game.dialog.update_coords())
 	gabriel = DOG_SCENE.instantiate()
 	var g: Array = Game.data.gabriel
 	gabriel.position = Vector2(int(g[0]) * 16 + 8, int(g[1]) * 16 + 8)
@@ -123,10 +132,19 @@ func _ready() -> void:
 		player.place(Game.spawn_tile, Vector2i.DOWN)
 	Game.state_changed.connect(_refresh)
 	_refresh()
+	Game.dialog.update_coords.call_deferred()
 	if Game.pending_ending:
 		_ending.call_deferred()
 	elif Game.finale_done:
 		_place_home_dog()
+
+
+## Povrch pre zvuk krokov: cesta, námestie a mólo = "cesta", inak "trava".
+func ground_kind(tile: Vector2i) -> String:
+	var c := zem.get_cell_atlas_coords(tile)
+	if c in [TileIds.PATH, TileIds.PATH_PEBBLES, TileIds.PLAZA_A, TileIds.PLAZA_B, TileIds.DOCK]:
+		return "cesta"
+	return "trava"
 
 
 func _spawn_npc(pid: String, tile: Vector2i, dir: String):
@@ -144,6 +162,8 @@ func _ground_at(x: int, y: int) -> Vector2i:
 		return TileIds.PLAZA_A if (x + y) % 2 else TileIds.PLAZA_B
 	if GROUND.has(c):
 		return GROUND[c]
+	if c == ".":
+		return TileIds.GRASS if (x * 7 + y * 13) % 11 else TileIds.GRASS_TUFTS
 	# pod objektom použij najčastejšiu zem okolo (napr. lavička na dlažbe)
 	var count := {}
 	for d in [Vector2i(1, 0), Vector2i(-1, 0), Vector2i(0, 1), Vector2i(0, -1)]:
@@ -151,13 +171,15 @@ func _ground_at(x: int, y: int) -> Vector2i:
 		var ny: int = y + d.y
 		if ny >= 0 and ny < rows.size() and nx >= 0 and nx < rows[ny].length():
 			var n := rows[ny][nx]
-			if n in ["#", "_", "=", "~", "d"]:
+			if n in ["#", "_", "=", "~", "d", "."]:
 				count[n] = count.get(n, 0) + 1
 	if not count.is_empty():
 		var best: String = count.keys()[0]
 		for k in count:
 			if count[k] > count[best]:
 				best = k
+		if best == ".":
+			return TileIds.GRASS
 		if best == "#":
 			return TileIds.PLAZA_A if (x + y) % 2 else TileIds.PLAZA_B
 		return GROUND[best]
@@ -210,6 +232,8 @@ func _place_home_dog() -> void:
 
 func _ending() -> void:
 	_place_home_dog()
+	Zvuky.play("stekot")
+	Zvuky.ohnostroj(6)
 	for e in Game.data.zaver_postavy:
 		var n = _spawn_npc(e[0], Vector2i(int(e[1][0]), int(e[1][1])), "up")
 		n.ambient_text = "Vitaj doma, Gabriel!"
@@ -219,9 +243,9 @@ func _ending() -> void:
 	Game.dialog.show_messages(lines, func():
 		Game.pending_ending = false
 		Game.save_game()
-		Game.dialog.show_end("KONIEC\n\nGabriel je doma!\n\nHlavné úlohy: %d / %d\nVedľajšie úlohy: %d / %d\nNájdené kosti: %d / %d\n\nĎakujeme, že si hral!\n[E] hrať ďalej" % [
+		Game.dialog.show_end("KONIEC\n\nGabriel je doma!\n\nHlavné úlohy: %d / %d\nVedľajšie úlohy: %d / %d\nNájdené kosti: %d / %d\nHviezdičky: %d / %d\n\nĎakujeme, že si hral!\n[E] hrať ďalej" % [
 			Game.solved_main.size(), Game.MAIN_COUNT, Game.solved_side.size(), Game.SIDE_COUNT,
-			Game.bones.size(), Game.BONES_COUNT]))
+			Game.bones.size(), Game.BONES_COUNT, Game.total_stars(), Game.max_stars()]))
 
 
 func on_step(_tile: Vector2i) -> void:

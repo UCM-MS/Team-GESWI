@@ -20,6 +20,7 @@ func _refresh() -> void:
 
 func interact(_player) -> void:
 	if at_home:
+		Zvuky.play("stekot")
 		Game.dialog.show_message("Gabriel šťastne vrtí chvostom. Už nikam neutečie.")
 	else:
 		Game.found_gabriel()

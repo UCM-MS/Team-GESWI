@@ -23,6 +23,7 @@ config/windows_native_icon="res://icon.ico"
 [autoload]
 
 Game="*res://scripts/game.gd"
+Zvuky="*res://scripts/zvuky.gd"
 
 [display]
 

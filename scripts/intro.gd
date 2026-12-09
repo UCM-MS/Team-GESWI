@@ -54,6 +54,8 @@ func _ready() -> void:
 
 func _show() -> void:
 	tex.texture = load("res://assets/comic/panel_%d.png" % (idx + 1))
+	if idx == 0:
+		Zvuky.play("stekot")   # Marek a Gabriel na prvom políčku
 	tex.modulate.a = 0.0
 	create_tween().tween_property(tex, "modulate:a", 1.0, 0.3)
 	hint.text = "%d / %d    [E] ďalej · [Esc] preskočiť" % [idx + 1, PANEL_COUNT]

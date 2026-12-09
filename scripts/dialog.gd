@@ -41,6 +41,20 @@ var speaker := ""
 var step := 0
 var on_success: Callable
 var choice_sel := 0
+var steps: Array = []          # náhodne vybrané otázky aktuálnej úlohy
+var owl_icon: TextureRect      # portrét Sovičky v dialógu
+var owl_talking := false
+var hint_shown := false
+var cur_q: Dictionary = {}     # práve zobrazená otázka (úloha aj minihra)
+var coords: Label              # poloha počas súradnicovej honby
+
+# minihry: "pocty" = Rýchlopočty (60 s), "ryby" = ryby s Ondrejom (5 pokusov)
+var ch_kind := ""
+var ch_time := 0.0
+var ch_score := 0
+var ch_round := 0
+var ch_note := ""
+var ch_pool: Array = []
 
 
 func _ready() -> void:
@@ -58,6 +72,9 @@ func _ready() -> void:
 
 	hud = _outlined_label(Vector2(4, 2))
 	goal = _outlined_label(Vector2(4, 11))
+	coords = _outlined_label(Vector2(4, 20))
+	coords.add_theme_font_size_override("font_size", 7)
+	coords.add_theme_color_override("font_color", Color("ffd84a"))
 	goal.add_theme_font_size_override("font_size", 6)
 	prompt = _outlined_label(Vector2(0, 0))
 	prompt.add_theme_font_size_override("font_size", 6)
@@ -87,9 +104,25 @@ func _ready() -> void:
 	panel.add_theme_stylebox_override("panel", _box(PAPER, INK, 2))
 	root.add_child(panel)
 
+	var hb := HBoxContainer.new()
+	hb.add_theme_constant_override("separation", 5)
+	panel.add_child(hb)
+	owl_icon = TextureRect.new()
+	var at := AtlasTexture.new()
+	at.atlas = load("res://assets/sprites/sovicka.png")
+	at.region = Rect2(0, 0, 16, 16)
+	owl_icon.texture = at
+	owl_icon.custom_minimum_size = Vector2(28, 28)
+	owl_icon.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	owl_icon.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+	owl_icon.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
+	owl_icon.size_flags_vertical = Control.SIZE_SHRINK_BEGIN
+	owl_icon.hide()
+	hb.add_child(owl_icon)
 	var box := VBoxContainer.new()
 	box.add_theme_constant_override("separation", 2)
-	panel.add_child(box)
+	box.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	hb.add_child(box)
 
 	label = Label.new()
 	label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
@@ -162,8 +195,27 @@ func _box(bg: Color, border: Color, w: int) -> StyleBoxFlat:
 
 
 func _update_hud() -> void:
-	hud.text = "Indície: %d / %d" % [Game.solved_main.size(), Game.MAIN_COUNT]
-	goal.text = "Cieľ: " + Game.goal_text()
+	hud.text = "Indície: %d / %d   ·   Hviezdičky: %d" % [Game.solved_main.size(), Game.MAIN_COUNT, Game.total_stars()]
+	update_coords()
+	goal.text = "Cieľ: " + Game.goal_text() + "   ·   [H] Sovička   ·   [T] tréning"
+
+
+## Počas súradnicovej honby ukazuje polohu hráča (fontána = (0, 0)).
+func update_coords() -> void:
+	if coords == null:
+		return
+	if Game.honba >= 1 and Game.honba <= Game.HONBA_COUNT and Game.building_id == "" \
+			and Game.player and is_instance_valid(Game.player):
+		var c: Vector2i = Game.coords_of(Game.player.tile())
+		coords.text = "Poloha: (%s, %s)   ·   stopa %d / %d" % [_num(c.x), _num(c.y), Game.honba, Game.HONBA_COUNT]
+	else:
+		coords.text = ""
+
+
+static func _num(n) -> String:
+	var v := float(n)
+	var t := str(int(v)) if is_equal_approx(v, roundf(v)) else str(v).replace(".", ",")
+	return t.replace("-", "−")
 
 
 func fade_out() -> void:
@@ -190,10 +242,17 @@ func show_message(text: String) -> void:
 	show_messages([text])
 
 
-func show_messages(lines: Array, done: Callable = Callable()) -> void:
+func show_messages(lines: Array, done: Callable = Callable(), owl := false) -> void:
 	queue = lines.duplicate()
 	on_done = done
+	owl_talking = owl
 	_next_message()
+
+
+## Hovorí pomocník Sovička (s portrétom).
+func helper_say(lines: Array, done: Callable = Callable()) -> void:
+	var meno: String = Game.data.texty.get("pomocnik_meno", "Sovička")
+	show_messages(lines.map(func(l): return meno + ": " + str(l)), done, true)
 
 
 func _next_message() -> void:
@@ -207,6 +266,8 @@ func _next_message() -> void:
 	mode = "msg"
 	Game.ui_busy = true
 	label.text = str(queue.pop_front())
+	Zvuky.play("blip")
+	owl_icon.visible = owl_talking
 	_show_widgets("")
 	hint.text = "[E] ďalej"
 	panel.show()
@@ -221,6 +282,8 @@ func _show_widgets(kind: String) -> void:
 
 func close() -> void:
 	mode = ""
+	owl_talking = false
+	owl_icon.hide()
 	input.release_focus()
 	panel.hide()
 	notebook.hide()
@@ -236,59 +299,68 @@ func ask_quest(who: String, q: Dictionary, key: String, _intro: String, success:
 	quest_key = key
 	speaker = who
 	on_success = success
-	step = int(Game.step_progress.get(key, 0))
+	steps = Game.pick_questions(q, key)
+	step = mini(int(Game.step_progress.get(key, 0)), steps.size() - 1)
 	axis.placed = []
 	for i in step:
-		var st: Dictionary = q.kroky[i]
+		var st: Dictionary = steps[i]
 		if st.typ == "os":
-			axis.placed.append([_point_name(st), float(st.odpoved)])
+			axis.placed.append([_point_name(i), float(st.odpoved)])
 	_show_step("" if step == 0 else "(Pokračujeme tam, kde sme skončili.)")
 
 
-func _point_name(st: Dictionary) -> String:
-	var r := RegEx.new()
-	r.compile("bod ([A-Z])")
-	var m := r.search(st.otazka)
-	return m.get_string(1) if m else "•"
+## Body na osi sa volajú A, B, C… podľa poradia otázky ({P} v texte otázky).
+func _point_name(i: int) -> String:
+	return "ABCDEFGH"[i % 8]
 
 
-func _show_step(extra: String) -> void:
-	var steps: Array = quest.kroky
+func _q_text(st: Dictionary, i: int) -> String:
+	return str(st.otazka).replace("{P}", _point_name(i))
+
+
+func _show_step(extra: String, show_hint := false) -> void:
 	var st: Dictionary = steps[step]
+	cur_q = st
 	mode = "question"
 	Game.ui_busy = true
+	owl_icon.visible = show_hint or speaker == str(Game.data.texty.get("pomocnik_meno", ""))
+	hint_shown = show_hint
 	var txt := "%s: %s\n" % [speaker, quest.uvod]
 	if extra != "":
 		txt += extra + "\n"
-	txt += ("(%d/%d) " % [step + 1, steps.size()] if steps.size() > 1 else "") + str(st.otazka)
-	if Game.has_flag("napoveda") and str(st.get("napoveda", "")) != "":
-		txt += "\nTip: " + str(st.napoveda)
+	txt += ("(%d/%d) " % [step + 1, steps.size()] if steps.size() > 1 else "") + _q_text(st, step)
+	if (show_hint or Game.has_flag("napoveda")) and str(st.get("napoveda", "")) != "":
+		txt += "\n%s: %s" % [Game.data.texty.get("pomocnik_meno", "Sovička"), st.napoveda]
 	label.text = txt
+	_setup_widgets(st, _point_name(step), " · H = nápoveda")
+	panel.show()
+
+
+func _setup_widgets(st: Dictionary, point: String, extra_keys := "") -> void:
 	match str(st.typ):
 		"volba":
 			_show_widgets("volba")
 			input.hide()
 			choice_sel = 0
 			_render_choices()
-			hint.text = "↑↓ alebo 1–%d · E/Enter = vybrať · Esc = zavrieť" % (st.moznosti as Array).size()
+			hint.text = "↑↓ alebo 1–%d · E/Enter = vybrať%s · Esc = zavrieť" % [(st.moznosti as Array).size(), extra_keys]
 		"os":
 			_show_widgets("os")
 			input.hide()
-			axis.setup(float(st.get("min", -5)), float(st.get("max", 5)), float(st.get("krok", 0.5)), _point_name(st))
-			hint.text = "←→ posúvaj bod · E/Enter = potvrdiť · Esc = zavrieť"
+			axis.setup(float(st.get("min", -5)), float(st.get("max", 5)), float(st.get("krok", 0.5)), point)
+			hint.text = "←→ posúvaj bod · E/Enter = potvrdiť%s · Esc = zavrieť" % extra_keys
 		_:
 			_show_widgets("text")
 			input.text = ""
 			input.placeholder_text = "výsledok (viac čísel oddeľ ;)" if ";" in str(st.odpoved) else "výsledok"
-			hint.text = "Enter = odpovedať · Esc = zavrieť"
+			hint.text = "Enter = odpovedať%s · Esc = zavrieť" % extra_keys
 			input.grab_focus.call_deferred()
-	panel.show()
 
 
 func _render_choices() -> void:
 	for c in choices.get_children():
 		c.queue_free()
-	var st: Dictionary = quest.kroky[step]
+	var st: Dictionary = cur_q
 	var opts: Array = st.moznosti
 	for i in opts.size():
 		var l := Label.new()
@@ -299,18 +371,23 @@ func _render_choices() -> void:
 
 
 func _on_submit(text: String) -> void:
-	if mode != "question" or str(quest.kroky[step].typ) != "text":
+	if (mode != "question" and mode != "challenge") or str(cur_q.get("typ", "")) != "text":
 		return
 	_answer(text)
 
 
 func _answer(ans) -> void:
-	var st: Dictionary = quest.kroky[step]
+	if mode == "challenge":
+		_challenge_answer(ans)
+		return
+	var st: Dictionary = steps[step]
 	if _check(st, ans):
 		if str(st.typ) == "os":
-			axis.placed.append([_point_name(st), float(st.odpoved)])
+			axis.placed.append([_point_name(step), float(st.odpoved)])
 		step += 1
-		if step >= (quest.kroky as Array).size():
+		if step < steps.size():
+			Zvuky.play("spravne")
+		if step >= steps.size():
 			Game.step_progress.erase(quest_key)
 			input.release_focus()
 			var cb := on_success
@@ -320,8 +397,25 @@ func _answer(ans) -> void:
 			Game.step_progress[quest_key] = step
 			_show_step(Game.data.texty.spravne)
 	else:
-		var tip := str(st.get("napoveda", ""))
-		_show_step(Game.data.texty.nespravne + ((" " + tip) if tip != "" else ""))
+		# Sovička vysvetlí postup aj výsledok a potom dá inú otázku z toho istého zásobníka
+		var t: Dictionary = Game.data.texty
+		Zvuky.play("nespravne")
+		Game.note_mistake(quest_key, str(quest.get("tema", "")))
+		var expl := str(st.get("vysvetlenie", st.get("napoveda", "")))
+		var lines: Array = ["%s\n%s" % [t.get("pomocnik_zle", "Ukážem ti, ako na to:"), expl]]
+		input.release_focus()
+		var q := quest
+		var key := quest_key
+		var who := speaker
+		var cb := on_success
+		helper_say(lines, func():
+			quest = q
+			quest_key = key
+			speaker = who
+			on_success = cb
+			steps[step] = Game.replace_question(q, key, step)
+			Game.save_game()
+			_show_step(t.get("pomocnik_nova", "Skús podobnú otázku.")))
 
 
 func _check(st: Dictionary, ans) -> bool:
@@ -400,6 +494,25 @@ func _nb_cell(text: String, w: int, color := INK) -> void:
 	nb_grid.add_child(l)
 
 
+## Bunka so 3 hviezdičkami (n = počet plných, -1 = prázdna bunka).
+func _nb_stars(n: int) -> void:
+	var hb := HBoxContainer.new()
+	hb.add_theme_constant_override("separation", 1)
+	hb.custom_minimum_size = Vector2(26, 8)
+	if n >= 0:
+		var tex: Texture2D = load("res://assets/sprites/hviezdy.png")
+		for i in 3:
+			var at := AtlasTexture.new()
+			at.atlas = tex
+			at.region = Rect2(0 if i < n else 8, 0, 8, 8)
+			var tr := TextureRect.new()
+			tr.texture = at
+			tr.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
+			tr.stretch_mode = TextureRect.STRETCH_KEEP_CENTERED
+			hb.add_child(tr)
+	nb_grid.add_child(hb)
+
+
 func open_notebook(page := 0) -> void:
 	nb_page = page if Game.has_flag("kniha_stop") else 0
 	# mriežku zakaždým postavíme nanovo, aby sa prepočítali šírky stĺpcov
@@ -407,8 +520,8 @@ func open_notebook(page := 0) -> void:
 	var idx := nb_grid.get_index()
 	nb_grid.queue_free()
 	nb_grid = GridContainer.new()
-	nb_grid.columns = 3
-	nb_grid.add_theme_constant_override("h_separation", 6)
+	nb_grid.columns = 4
+	nb_grid.add_theme_constant_override("h_separation", 5)
 	nb_grid.add_theme_constant_override("v_separation", 0)
 	parent.add_child(nb_grid)
 	parent.move_child(nb_grid, idx)
@@ -420,18 +533,19 @@ func open_notebook(page := 0) -> void:
 		var nxt := qid == Game.next_main_id()
 		var col := INK if solved else (ACCENT if nxt else GREY)
 		if learned:
-			_nb_cell("%d. %s" % [qid, q.zapisnik.kde if solved else "?"], 58, col)
-			_nb_cell("", 40, col)
-			_nb_cell(str(q.ciastkovy_ciel) if solved else "–", 180, col)
+			_nb_cell("%d. %s" % [qid, q.zapisnik.kde if solved else "?"], 56, col)
+			_nb_cell("", 36, col)
+			_nb_cell(str(q.ciastkovy_ciel) if solved else "–", 158, col)
 		elif solved:
 			var z: Dictionary = q.zapisnik
-			_nb_cell("%d. %s" % [qid, z.kde], 58)
-			_nb_cell(str(z.kto), 40)
-			_nb_cell(str(z.co), 180)
+			_nb_cell("%d. %s" % [qid, z.kde], 56)
+			_nb_cell(str(z.kto), 36)
+			_nb_cell(str(z.co), 158)
 		else:
-			_nb_cell("%d. ?" % qid, 58, col)
-			_nb_cell("–", 40, col)
-			_nb_cell(("(ďalej: %s)" % q.ciel) if nxt else "–", 180, col)
+			_nb_cell("%d. ?" % qid, 56, col)
+			_nb_cell("–", 36, col)
+			_nb_cell(("(ďalej: %s)" % q.ciel) if nxt else "–", 158, col)
+		_nb_stars(int(Game.stars.get("h%d" % qid, 0)) if solved else -1)
 	var items: Array = []
 	for f in FLAG_NAMES:
 		if Game.has_flag(f):
@@ -439,9 +553,15 @@ func open_notebook(page := 0) -> void:
 	var keys := "[N] alebo [Esc] zavrieť"
 	if Game.has_flag("kniha_stop"):
 		keys = "[←→] Zápisník / Kniha stôp · " + keys
-	nb_footer.text = "Vedľajšie úlohy: %d / %d · Kosti: %d / %d · Výbava: %s\n%s" % [
-		Game.solved_side.size(), Game.SIDE_COUNT, Game.bones.size(), Game.BONES_COUNT,
-		", ".join(items) if not items.is_empty() else "nič", keys]
+	if Game.has_flag("medaila"):
+		items.append("zlatá medaila")
+	var weak_t := Game.weakest_topic()
+	nb_footer.text = ("Hviezdičky: %d / %d · Vedľajšie úlohy: %d / %d · Kosti: %d / %d · Honba: %d / %d\n"
+		+ "Rekordy: Rýchlopočty %d, ryby %d / 5 · Výbava: %s\n%s%s") % [
+		Game.total_stars(), Game.max_stars(), Game.solved_side.size(), Game.SIDE_COUNT,
+		Game.bones.size(), Game.BONES_COUNT, mini(maxi(Game.honba - 1, 0), Game.HONBA_COUNT), Game.HONBA_COUNT,
+		Game.rekord_pocty, Game.rekord_ryby, ", ".join(items) if not items.is_empty() else "nič",
+		("Na tréning (T): %s · " % Game.topic_name(weak_t)) if weak_t != "" else "", keys]
 	mode = "notebook"
 	Game.ui_busy = true
 	notebook.show()
@@ -479,6 +599,28 @@ func _input(event: InputEvent) -> void:
 		get_viewport().set_input_as_handled()
 		Game.step_progress[quest_key] = step
 		close()
+	# H = nápoveda od Sovičky (zachytí sa skôr, než by sa „h“ napísalo do políčka)
+	elif mode == "challenge" and event.is_action_pressed("cancel"):
+		get_viewport().set_input_as_handled()
+		_end_challenge()
+	elif mode == "challenge" and event.is_action_pressed("helper"):
+		get_viewport().set_input_as_handled()   # v minihrách nápoveda nie je
+	elif mode == "question" and event.is_action_pressed("helper"):
+		get_viewport().set_input_as_handled()
+		if not hint_shown:
+			Game.note_hint(quest_key)
+		var typed := input.text
+		var sel := choice_sel
+		var val := axis.value
+		_show_step("", true)
+		input.text = typed
+		input.caret_column = typed.length()
+		if str(cur_q.typ) == "volba":
+			choice_sel = sel
+			_render_choices()
+		elif str(cur_q.typ) == "os":
+			axis.value = val
+			axis.queue_redraw()
 
 
 func _unhandled_input(event: InputEvent) -> void:
@@ -495,16 +637,22 @@ func _unhandled_input(event: InputEvent) -> void:
 			elif event.is_action_pressed("notebook") or event.is_action_pressed("cancel") or event.is_action_pressed("interact"):
 				get_viewport().set_input_as_handled()
 				close()
-		"question":
+		"question", "challenge":
 			_question_input(event)
 		"":
 			if event.is_action_pressed("notebook") and not Game.ui_busy:
 				get_viewport().set_input_as_handled()
 				open_notebook()
+			elif event.is_action_pressed("helper") and not Game.ui_busy:
+				get_viewport().set_input_as_handled()
+				get_tree().call_group("pomocnik", "ukaz_ciel")
+			elif event.is_action_pressed("training") and not Game.ui_busy:
+				get_viewport().set_input_as_handled()
+				Game.start_training()
 
 
 func _question_input(event: InputEvent) -> void:
-	var st: Dictionary = quest.kroky[step]
+	var st: Dictionary = cur_q
 	var confirm := event.is_action_pressed("interact") or event.is_action_pressed("ui_accept")
 	match str(st.typ):
 		"volba":
@@ -540,3 +688,147 @@ func _question_input(event: InputEvent) -> void:
 			else:
 				return
 			get_viewport().set_input_as_handled()
+
+
+# ------------------------------------------------------------------ minihry
+
+## Rýchlopočty: 60 s, náhodné otázky z tém, ktoré hráč už prebral.
+func start_quiz() -> void:
+	ch_pool = []
+	for q in Game.data.hlavne:
+		var qid := int(q.id)
+		if qid in Game.solved_main or (Game.solved_main.is_empty() and qid == 1):
+			for o in q.otazky:
+				var c: Dictionary = o.duplicate()
+				c["tema"] = "h%d" % qid
+				ch_pool.append(c)
+	ch_kind = "pocty"
+	ch_time = 60.0
+	_start_challenge()
+
+
+## Ryby s Ondrejom: 5 pokusov, hĺbku ryby treba vypočítať a nastaviť na osi.
+func start_fishing() -> void:
+	ch_kind = "ryby"
+	ch_time = 0.0
+	_start_challenge()
+
+
+func _start_challenge() -> void:
+	ch_score = 0
+	ch_round = 0
+	ch_note = ""
+	_next_challenge()
+
+
+func _next_challenge() -> void:
+	ch_round += 1
+	if ch_kind == "ryby" and ch_round > 5:
+		_end_challenge()
+		return
+	cur_q = ch_pool.pick_random() if ch_kind == "pocty" else _fish_question()
+	mode = "challenge"
+	Game.ui_busy = true
+	owl_icon.hide()
+	axis.placed = []
+	_render_challenge()
+	_setup_widgets(cur_q, "R" if ch_kind == "ryby" else "A")
+	panel.show()
+
+
+func _render_challenge() -> void:
+	var head := ""
+	if ch_kind == "pocty":
+		head = "RÝCHLOPOČTY   ·   čas: %d s   ·   body: %d" % [ceili(ch_time), ch_score]
+	else:
+		head = "RYBY S ONDREJOM   ·   pokus %d / 5   ·   ulovené: %d" % [mini(ch_round, 5), ch_score]
+	label.text = head + (("\n" + ch_note) if ch_note != "" else "") + "\n" + _q_text(cur_q, 0)
+
+
+func _process(delta: float) -> void:
+	if mode == "challenge" and ch_kind == "pocty":
+		ch_time -= delta
+		if ch_time <= 0.0:
+			_end_challenge()
+		else:
+			_render_challenge()
+
+
+func _challenge_answer(ans) -> void:
+	var t: Dictionary = Game.data.texty
+	if _check(cur_q, ans):
+		Zvuky.play("spravne")
+		ch_score += 1
+		ch_note = str(t.ryby_ulovena) if ch_kind == "ryby" else "Správne! +1"
+	else:
+		Zvuky.play("nespravne")
+		if ch_kind == "ryby":
+			ch_note = str(t.ryby_usla) % _answer_text(cur_q)
+		else:
+			ch_note = "Nie, správne je %s." % _answer_text(cur_q)
+			Game.note_mistake("", str(cur_q.get("tema", "")))
+	_next_challenge()
+
+
+func _end_challenge() -> void:
+	if mode != "challenge":
+		return
+	var t: Dictionary = Game.data.texty
+	var lines: Array = []
+	var record := false
+	if ch_kind == "pocty":
+		record = ch_score > Game.rekord_pocty
+		Game.rekord_pocty = maxi(Game.rekord_pocty, ch_score)
+		lines.append(str(t.pocty_koniec) % [ch_score, Game.rekord_pocty])
+	else:
+		record = ch_score > Game.rekord_ryby
+		Game.rekord_ryby = maxi(Game.rekord_ryby, ch_score)
+		if ch_note != "":
+			lines.append(ch_note)
+		lines.append(str(t.ryby_koniec) % [ch_score, Game.rekord_ryby])
+	if record and ch_score > 0:
+		lines.append(t.pocty_novy)
+		Zvuky.ohnostroj(3)
+	else:
+		Zvuky.play("uloha")
+	input.release_focus()
+	mode = ""
+	Game.save_game()
+	show_messages(lines)
+
+
+static func _answer_text(st: Dictionary) -> String:
+	if str(st.typ) == "volba":
+		return str(st.moznosti[int(st.odpoved)])
+	if str(st.typ) == "os":
+		return _num(st.odpoved)
+	return str(st.odpoved).replace("-", "−").replace(".", ",").replace(";", "; ")
+
+
+## Náhodná rybárska úloha s výsledkom medzi −15 a −1.
+func _fish_question() -> Dictionary:
+	var ryby := ["Kapor", "Šťuka", "Sumec", "Pstruh", "Lieň", "Zubáč"]
+	var r: String = ryby.pick_random()
+	var q := ""
+	var v := 0
+	match randi() % 4:
+		0:
+			var d := -randi_range(4, 15)
+			var u := randi_range(1, -d - 1)
+			q = "%s pláva v hĺbke %s m a vyplával o %d m vyššie." % [r, _num(d), u]
+			v = d + u
+		1:
+			var d := -randi_range(2, 10)
+			var k := randi_range(1, 15 + d)
+			q = "%s je o %d m hlbšie ako kapor, ktorý je v hĺbke %s m." % [r, k, _num(d)]
+			v = d - k
+		2:
+			var a := -randi_range(2, 8)
+			var b := -randi_range(1, 6)
+			q = "%s je v hĺbke (%s) + (%s) m." % [r, _num(a), _num(b)]
+			v = a + b
+		_:
+			var a := -randi_range(1, 7)
+			q = "%s je dvakrát hlbšie ako bójka v hĺbke %s m. (2 · (%s))" % [r, _num(a), _num(a)]
+			v = 2 * a
+	return {"typ": "os", "otazka": q + " Nastav navijak na hĺbku ryby.", "odpoved": v, "min": -15, "max": 0, "krok": 1}

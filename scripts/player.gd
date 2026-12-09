@@ -68,6 +68,8 @@ func _physics_process(_delta: float) -> void:
 func _step(motion: Vector2) -> void:
 	moving = true
 	anim.play("walk_" + DIR_NAMES[facing])
+	var lvl = get_tree().get_first_node_in_group("level")
+	Zvuky.krok(lvl.ground_kind(tile() + facing) if lvl else "trava")
 	var tw := create_tween()
 	var t := bike_step_time if Game.has_flag("bicykel") else step_time
 	tw.tween_property(self, "position", position + motion, t)

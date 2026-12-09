@@ -62,10 +62,15 @@ func _ready() -> void:
 	player.set_camera_limits(Rect2i(Vector2i.ZERO, size))
 	player.place(spawn, Vector2i.UP)
 	player.stepped.connect(_on_step)
+	add_to_group("interier")
+	add_to_group("level")
+	postavy.add_child(preload("res://scripts/pomocnik.gd").new())   # Sovička Mudrlinka
 	Game.dialog.show_toast(info.nazov)
 	if Game.building_id == "marekov_dom" and not Game.has_flag("uvod"):
 		Game.flags["uvod"] = true
-		Game.dialog.show_messages.call_deferred([Game.data.texty.start, Game.data.texty.ovladanie])
+		var tx: Dictionary = Game.data.texty
+		Game.dialog.show_messages.call_deferred([tx.start, tx.ovladanie], func():
+			Game.dialog.helper_say(tx.pomocnik_uvod))
 
 
 func _spawn_residents(cell: Vector2i) -> void:
@@ -76,6 +81,15 @@ func _spawn_residents(cell: Vector2i) -> void:
 			n.setup(pid, cell, p.get("smer", "down"))
 			postavy.add_child(n)
 			return
+
+
+func ground_kind(_tile: Vector2i) -> String:
+	return "interier"
+
+
+## Stred východu z miestnosti (kam ukazuje Sovička).
+func exit_world_pos() -> Vector2:
+	return Vector2(exits[0] * 16) + Vector2(8, 8) if not exits.is_empty() else Vector2(152, 176)
 
 
 func _on_step(tile: Vector2i) -> void:

@@ -1,10 +1,9 @@
-[gd_resource type="TileSet" load_steps=3 format=3]
+[gd_resource type="TileSet" format=3 uid="uid://clfgruwj7gp0t"]
 
-[ext_resource type="Texture2D" path="res://assets/tiles/tileset.png" id="1_tiles"]
+[ext_resource type="Texture2D" uid="uid://dngs3e1qrcrgb" path="res://assets/tiles/tileset.png" id="1_tiles"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1"]
 texture = ExtResource("1_tiles")
-texture_region_size = Vector2i(16, 16)
 0:0/0 = 0
 1:0/0 = 0
 2:0/0 = 0
@@ -14,7 +13,6 @@ texture_region_size = Vector2i(16, 16)
 6:0/0 = 0
 7:0/0 = 0
 7:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
-0:1/animation_frames_count = 2
 0:1/animation_frame_0/duration = 0.6
 0:1/animation_frame_1/duration = 0.6
 0:1/0 = 0
@@ -183,6 +181,5 @@ texture_region_size = Vector2i(16, 16)
 15:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 
 [resource]
-tile_size = Vector2i(16, 16)
 physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_1")

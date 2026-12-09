@@ -456,58 +456,269 @@
    "ciel": "Potraviny (vľavo, druhý rad)",
    "ciastkovy_ciel": "Kladné a záporné čísla v kontexte reálneho života",
    "uvod": "Marek? Gabriela hľadáš? V noci som počula za obchodom štekot a ráno mi chýbala klobása. Najprv mi ale pomôž označiť teploty v regáloch, nech sa nič nepokazí.",
-   "kroky": [
+   "stopa": "Ráno som videla hnedého psa s červeným obojkom. Bežal na sever, k pekárni.",
+   "zapisnik": {
+    "kde": "Potraviny",
+    "kto": "Eva",
+    "co": "Pes bežal na sever k pekárni."
+   },
+   "otazky": [
     {
      "typ": "volba",
-     "otazka": "Mám štítky −18 °C, +4 °C a +12 °C. Ktorý patrí do MRAZNIČKY?",
+     "otazka": "Štítky: −18 °C, +4 °C, +12 °C. Ktorý patrí do MRAZNIČKY?",
      "moznosti": [
       "−18 °C",
       "+4 °C",
       "+12 °C"
      ],
      "odpoved": 0,
-     "napoveda": "V mrazničke musí byť pod nulou, aby voda zamrzla."
+     "napoveda": "V mrazničke musí voda zamrznúť.",
+     "vysvetlenie": "Voda mrzne pod nulou, preto do mrazničky patrí jediná záporná teplota: −18 °C."
     },
     {
      "typ": "volba",
-     "otazka": "Ktorý štítok patrí do CHLADNIČKY?",
+     "otazka": "Štítky: −18 °C, +4 °C, +12 °C. Ktorý patrí do CHLADNIČKY?",
      "moznosti": [
       "−18 °C",
       "+4 °C",
       "+12 °C"
      ],
      "odpoved": 1,
-     "napoveda": "Chladnička chladí, ale nemrazí. Je v nej trochu nad nulou."
+     "napoveda": "Chladnička chladí, ale nemrazí.",
+     "vysvetlenie": "V chladničke je trochu nad nulou, aby jedlo nezamrzlo: +4 °C."
     },
     {
      "typ": "volba",
-     "otazka": "A ktorý do VÝKLADU?",
+     "otazka": "Štítky: −18 °C, +4 °C, +12 °C. Ktorý patrí do VÝKLADU?",
      "moznosti": [
       "−18 °C",
       "+4 °C",
       "+12 °C"
      ],
      "odpoved": 2,
-     "napoveda": "Vo výklade je skoro izbová teplota, najteplejšie zo všetkých troch."
+     "napoveda": "Vo výklade je najteplejšie.",
+     "vysvetlenie": "Výklad sa nechladí, je tam najvyššia z troch teplôt: +12 °C."
     },
     {
      "typ": "volba",
      "otazka": "Čo znamená −18 °C?",
      "moznosti": [
-      "18 stupňov pod bodom mrazu (pod nulou)",
+      "18 stupňov pod nulou",
       "18 stupňov nad nulou",
       "teplomer je pokazený"
      ],
      "odpoved": 0,
-     "napoveda": "Znamienko mínus pri teplote znamená pod nulou."
+     "napoveda": "Čo znamená znamienko mínus pri teplote?",
+     "vysvetlenie": "Mínus pri teplote znamená pod nulou, teda −18 °C je 18 stupňov pod nulou."
+    },
+    {
+     "typ": "volba",
+     "otazka": "Vonku je 6 stupňov pod nulou. Ako to zapíšeš?",
+     "moznosti": [
+      "−6 °C",
+      "+6 °C",
+      "6− °C"
+     ],
+     "odpoved": 0,
+     "napoveda": "Pod nulou = záporné číslo.",
+     "vysvetlenie": "Pod nulou zapisujeme so znamienkom mínus pred číslom: −6 °C."
+    },
+    {
+     "typ": "volba",
+     "otazka": "Vonku je 20 stupňov pod nulou. Ako to zapíšeš?",
+     "moznosti": [
+      "−20 °C",
+      "+20 °C",
+      "20− °C"
+     ],
+     "odpoved": 0,
+     "napoveda": "Pod nulou = záporné číslo.",
+     "vysvetlenie": "Pod nulou zapisujeme so znamienkom mínus pred číslom: −20 °C."
+    },
+    {
+     "typ": "volba",
+     "otazka": "Vonku je 4 stupňov pod nulou. Ako to zapíšeš?",
+     "moznosti": [
+      "−4 °C",
+      "+4 °C",
+      "4− °C"
+     ],
+     "odpoved": 0,
+     "napoveda": "Pod nulou = záporné číslo.",
+     "vysvetlenie": "Pod nulou zapisujeme so znamienkom mínus pred číslom: −4 °C."
+    },
+    {
+     "typ": "volba",
+     "otazka": "Vonku je 10 stupňov pod nulou. Ako to zapíšeš?",
+     "moznosti": [
+      "−10 °C",
+      "+10 °C",
+      "10− °C"
+     ],
+     "odpoved": 0,
+     "napoveda": "Pod nulou = záporné číslo.",
+     "vysvetlenie": "Pod nulou zapisujeme so znamienkom mínus pred číslom: −10 °C."
+    },
+    {
+     "typ": "volba",
+     "otazka": "Vonku je 5 stupňov pod nulou. Ako to zapíšeš?",
+     "moznosti": [
+      "−5 °C",
+      "+5 °C",
+      "5− °C"
+     ],
+     "odpoved": 0,
+     "napoveda": "Pod nulou = záporné číslo.",
+     "vysvetlenie": "Pod nulou zapisujeme so znamienkom mínus pred číslom: −5 °C."
+    },
+    {
+     "typ": "volba",
+     "otazka": "Vonku je 17 stupňov pod nulou. Ako to zapíšeš?",
+     "moznosti": [
+      "−17 °C",
+      "+17 °C",
+      "17− °C"
+     ],
+     "odpoved": 0,
+     "napoveda": "Pod nulou = záporné číslo.",
+     "vysvetlenie": "Pod nulou zapisujeme so znamienkom mínus pred číslom: −17 °C."
+    },
+    {
+     "typ": "text",
+     "otazka": "Potápač je 51 m pod hladinou jazera. Akým číslom zapíšeš jeho polohu (v m)?",
+     "odpoved": "-51",
+     "napoveda": "Hladina je nula. Pod ňou sú záporné čísla.",
+     "vysvetlenie": "Hladina je 0 m, pod ňou sú záporné čísla, preto −51 m."
+    },
+    {
+     "typ": "text",
+     "otazka": "Potápač je 31 m pod hladinou jazera. Akým číslom zapíšeš jeho polohu (v m)?",
+     "odpoved": "-31",
+     "napoveda": "Hladina je nula. Pod ňou sú záporné čísla.",
+     "vysvetlenie": "Hladina je 0 m, pod ňou sú záporné čísla, preto −31 m."
+    },
+    {
+     "typ": "text",
+     "otazka": "Potápač je 33 m pod hladinou jazera. Akým číslom zapíšeš jeho polohu (v m)?",
+     "odpoved": "-33",
+     "napoveda": "Hladina je nula. Pod ňou sú záporné čísla.",
+     "vysvetlenie": "Hladina je 0 m, pod ňou sú záporné čísla, preto −33 m."
+    },
+    {
+     "typ": "text",
+     "otazka": "Potápač je 44 m pod hladinou jazera. Akým číslom zapíšeš jeho polohu (v m)?",
+     "odpoved": "-44",
+     "napoveda": "Hladina je nula. Pod ňou sú záporné čísla.",
+     "vysvetlenie": "Hladina je 0 m, pod ňou sú záporné čísla, preto −44 m."
+    },
+    {
+     "typ": "text",
+     "otazka": "Máš na účte dlh 65 €. Aký je tvoj zostatok (v €)?",
+     "odpoved": "-65",
+     "napoveda": "Dlh znamená, že máš menej ako nič.",
+     "vysvetlenie": "Dlh je menej ako nula, preto zostatok je −65 €."
+    },
+    {
+     "typ": "text",
+     "otazka": "Máš na účte dlh 35 €. Aký je tvoj zostatok (v €)?",
+     "odpoved": "-35",
+     "napoveda": "Dlh znamená, že máš menej ako nič.",
+     "vysvetlenie": "Dlh je menej ako nula, preto zostatok je −35 €."
+    },
+    {
+     "typ": "text",
+     "otazka": "Máš na účte dlh 10 €. Aký je tvoj zostatok (v €)?",
+     "odpoved": "-10",
+     "napoveda": "Dlh znamená, že máš menej ako nič.",
+     "vysvetlenie": "Dlh je menej ako nula, preto zostatok je −10 €."
+    },
+    {
+     "typ": "text",
+     "otazka": "Máš na účte dlh 40 €. Aký je tvoj zostatok (v €)?",
+     "odpoved": "-40",
+     "napoveda": "Dlh znamená, že máš menej ako nič.",
+     "vysvetlenie": "Dlh je menej ako nula, preto zostatok je −40 €."
+    },
+    {
+     "typ": "text",
+     "otazka": "Výťah stojí na 1. podzemnom podlaží. Akým číslom je to tlačidlo označené?",
+     "odpoved": "-1",
+     "napoveda": "Prízemie je 0, podzemné podlažia sú pod ním.",
+     "vysvetlenie": "Prízemie je 0. Podlažia pod ním majú záporné čísla, takže −1."
+    },
+    {
+     "typ": "text",
+     "otazka": "Výťah stojí na 4. podzemnom podlaží. Akým číslom je to tlačidlo označené?",
+     "odpoved": "-4",
+     "napoveda": "Prízemie je 0, podzemné podlažia sú pod ním.",
+     "vysvetlenie": "Prízemie je 0. Podlažia pod ním majú záporné čísla, takže −4."
+    },
+    {
+     "typ": "text",
+     "otazka": "Výťah stojí na 2. podzemnom podlaží. Akým číslom je to tlačidlo označené?",
+     "odpoved": "-2",
+     "napoveda": "Prízemie je 0, podzemné podlažia sú pod ním.",
+     "vysvetlenie": "Prízemie je 0. Podlažia pod ním majú záporné čísla, takže −2."
+    },
+    {
+     "typ": "text",
+     "otazka": "Vrch má výšku 2100 m nad morom. Akým číslom zapíšeš nadmorskú výšku (v m)?",
+     "odpoved": "2100",
+     "napoveda": "Nad morom = kladné číslo.",
+     "vysvetlenie": "Nad hladinou mora sú kladné čísla: +2100 m, teda 2100."
+    },
+    {
+     "typ": "text",
+     "otazka": "Vrch má výšku 200 m nad morom. Akým číslom zapíšeš nadmorskú výšku (v m)?",
+     "odpoved": "200",
+     "napoveda": "Nad morom = kladné číslo.",
+     "vysvetlenie": "Nad hladinou mora sú kladné čísla: +200 m, teda 200."
+    },
+    {
+     "typ": "text",
+     "otazka": "Vrch má výšku 2400 m nad morom. Akým číslom zapíšeš nadmorskú výšku (v m)?",
+     "odpoved": "2400",
+     "napoveda": "Nad morom = kladné číslo.",
+     "vysvetlenie": "Nad hladinou mora sú kladné čísla: +2400 m, teda 2400."
+    },
+    {
+     "typ": "volba",
+     "otazka": "Ktoré z čísel 8, −4, 5 je záporné?",
+     "moznosti": [
+      "−4",
+      "5",
+      "8"
+     ],
+     "odpoved": 0,
+     "napoveda": "Záporné číslo má pred sebou mínus.",
+     "vysvetlenie": "Záporné je číslo so znamienkom mínus: −4."
+    },
+    {
+     "typ": "volba",
+     "otazka": "Ktoré z čísel 5, −9, 6 je záporné?",
+     "moznosti": [
+      "−9",
+      "6",
+      "5"
+     ],
+     "odpoved": 0,
+     "napoveda": "Záporné číslo má pred sebou mínus.",
+     "vysvetlenie": "Záporné je číslo so znamienkom mínus: −9."
+    },
+    {
+     "typ": "volba",
+     "otazka": "Ktoré z čísel 6, 5, −7 je záporné?",
+     "moznosti": [
+      "−7",
+      "6",
+      "5"
+     ],
+     "odpoved": 0,
+     "napoveda": "Záporné číslo má pred sebou mínus.",
+     "vysvetlenie": "Záporné je číslo so znamienkom mínus: −7."
     }
    ],
-   "stopa": "Ráno som videla hnedého psa s červeným obojkom. Bežal na sever, k pekárni.",
-   "zapisnik": {
-    "kde": "Potraviny",
-    "kto": "Eva",
-    "co": "Pes bežal na sever k pekárni."
-   }
+   "pocet": 4
   },
   {
    "id": 2,
@@ -515,50 +726,275 @@
    "ciel": "Pekáreň (hore, druhý dom zľava)",
    "ciastkovy_ciel": "Zobrazenie čísel na číselnej osi",
    "uvod": "Gabriel? Sedel o štvrtej ráno pri peci, tak som mu dal rožok. Pomôž mi s teplomerom v chladiacej komore a poviem ti viac.",
-   "kroky": [
-    {
-     "typ": "os",
-     "otazka": "Na osi teplomera nastav bod A = 3.",
-     "odpoved": 3,
-     "min": -5,
-     "max": 5,
-     "krok": 0.5,
-     "napoveda": "Kladné čísla sú napravo od nuly."
-    },
-    {
-     "typ": "os",
-     "otazka": "Nastav bod B = −4.",
-     "odpoved": -4,
-     "min": -5,
-     "max": 5,
-     "krok": 0.5,
-     "napoveda": "Záporné čísla sú naľavo od nuly."
-    },
-    {
-     "typ": "os",
-     "otazka": "Nastav bod C = −1,5.",
-     "odpoved": -1.5,
-     "min": -5,
-     "max": 5,
-     "krok": 0.5,
-     "napoveda": "−1,5 leží presne v strede medzi −1 a −2."
-    },
-    {
-     "typ": "os",
-     "otazka": "Nastav bod D = 0.",
-     "odpoved": 0,
-     "min": -5,
-     "max": 5,
-     "krok": 0.5,
-     "napoveda": "Nula je stred osi."
-    }
-   ],
    "stopa": "Keď odchádzal, mal labky biele od múky. Biele odtlačky viedli ku škole.",
    "zapisnik": {
     "kde": "Pekáreň",
     "kto": "Rudo",
     "co": "Biele odtlačky od múky vedú ku škole."
-   }
+   },
+   "otazky": [
+    {
+     "typ": "os",
+     "otazka": "Na osi teplomera nastav bod {P} = 0.",
+     "odpoved": 0.0,
+     "min": -5,
+     "max": 5,
+     "krok": 0.5,
+     "napoveda": "Kladné čísla sú napravo od nuly, záporné naľavo.",
+     "vysvetlenie": "Nula je presne v strede osi."
+    },
+    {
+     "typ": "os",
+     "otazka": "Na osi teplomera nastav bod {P} = 5.",
+     "odpoved": 5.0,
+     "min": -5,
+     "max": 5,
+     "krok": 0.5,
+     "napoveda": "Kladné čísla sú napravo od nuly, záporné naľavo.",
+     "vysvetlenie": "Bod 5 je od nuly vzdialený 5, a to vpravo, lebo je kladný."
+    },
+    {
+     "typ": "os",
+     "otazka": "Na osi teplomera nastav bod {P} = −1,5.",
+     "odpoved": -1.5,
+     "min": -5,
+     "max": 5,
+     "krok": 0.5,
+     "napoveda": "Kladné čísla sú napravo od nuly, záporné naľavo.",
+     "vysvetlenie": "−1,5 leží presne v strede medzi −2 a −1."
+    },
+    {
+     "typ": "os",
+     "otazka": "Na osi teplomera nastav bod {P} = −1.",
+     "odpoved": -1.0,
+     "min": -5,
+     "max": 5,
+     "krok": 0.5,
+     "napoveda": "Kladné čísla sú napravo od nuly, záporné naľavo.",
+     "vysvetlenie": "Bod −1 je od nuly vzdialený 1, a to vľavo, lebo je záporný."
+    },
+    {
+     "typ": "os",
+     "otazka": "Na osi teplomera nastav bod {P} = 2.",
+     "odpoved": 2.0,
+     "min": -5,
+     "max": 5,
+     "krok": 0.5,
+     "napoveda": "Kladné čísla sú napravo od nuly, záporné naľavo.",
+     "vysvetlenie": "Bod 2 je od nuly vzdialený 2, a to vpravo, lebo je kladný."
+    },
+    {
+     "typ": "os",
+     "otazka": "Na osi teplomera nastav bod {P} = 1.",
+     "odpoved": 1.0,
+     "min": -5,
+     "max": 5,
+     "krok": 0.5,
+     "napoveda": "Kladné čísla sú napravo od nuly, záporné naľavo.",
+     "vysvetlenie": "Bod 1 je od nuly vzdialený 1, a to vpravo, lebo je kladný."
+    },
+    {
+     "typ": "os",
+     "otazka": "Na osi teplomera nastav bod {P} = 3.",
+     "odpoved": 3.0,
+     "min": -5,
+     "max": 5,
+     "krok": 0.5,
+     "napoveda": "Kladné čísla sú napravo od nuly, záporné naľavo.",
+     "vysvetlenie": "Bod 3 je od nuly vzdialený 3, a to vpravo, lebo je kladný."
+    },
+    {
+     "typ": "os",
+     "otazka": "Na osi teplomera nastav bod {P} = −2.",
+     "odpoved": -2.0,
+     "min": -5,
+     "max": 5,
+     "krok": 0.5,
+     "napoveda": "Kladné čísla sú napravo od nuly, záporné naľavo.",
+     "vysvetlenie": "Bod −2 je od nuly vzdialený 2, a to vľavo, lebo je záporný."
+    },
+    {
+     "typ": "os",
+     "otazka": "Na osi teplomera nastav bod {P} = 4.",
+     "odpoved": 4.0,
+     "min": -5,
+     "max": 5,
+     "krok": 0.5,
+     "napoveda": "Kladné čísla sú napravo od nuly, záporné naľavo.",
+     "vysvetlenie": "Bod 4 je od nuly vzdialený 4, a to vpravo, lebo je kladný."
+    },
+    {
+     "typ": "os",
+     "otazka": "Na osi teplomera nastav bod {P} = 3,5.",
+     "odpoved": 3.5,
+     "min": -5,
+     "max": 5,
+     "krok": 0.5,
+     "napoveda": "Kladné čísla sú napravo od nuly, záporné naľavo.",
+     "vysvetlenie": "3,5 leží presne v strede medzi 3 a 4."
+    },
+    {
+     "typ": "os",
+     "otazka": "Na osi teplomera nastav bod {P} = −5.",
+     "odpoved": -5.0,
+     "min": -5,
+     "max": 5,
+     "krok": 0.5,
+     "napoveda": "Kladné čísla sú napravo od nuly, záporné naľavo.",
+     "vysvetlenie": "Bod −5 je od nuly vzdialený 5, a to vľavo, lebo je záporný."
+    },
+    {
+     "typ": "os",
+     "otazka": "Na osi teplomera nastav bod {P} = 1,5.",
+     "odpoved": 1.5,
+     "min": -5,
+     "max": 5,
+     "krok": 0.5,
+     "napoveda": "Kladné čísla sú napravo od nuly, záporné naľavo.",
+     "vysvetlenie": "1,5 leží presne v strede medzi 1 a 2."
+    },
+    {
+     "typ": "os",
+     "otazka": "Na osi teplomera nastav bod {P} = −3,5.",
+     "odpoved": -3.5,
+     "min": -5,
+     "max": 5,
+     "krok": 0.5,
+     "napoveda": "Kladné čísla sú napravo od nuly, záporné naľavo.",
+     "vysvetlenie": "−3,5 leží presne v strede medzi −4 a −3."
+    },
+    {
+     "typ": "os",
+     "otazka": "Na osi teplomera nastav bod {P} = 2,5.",
+     "odpoved": 2.5,
+     "min": -5,
+     "max": 5,
+     "krok": 0.5,
+     "napoveda": "Kladné čísla sú napravo od nuly, záporné naľavo.",
+     "vysvetlenie": "2,5 leží presne v strede medzi 2 a 3."
+    },
+    {
+     "typ": "os",
+     "otazka": "Na osi teplomera nastav bod {P} = −3.",
+     "odpoved": -3.0,
+     "min": -5,
+     "max": 5,
+     "krok": 0.5,
+     "napoveda": "Kladné čísla sú napravo od nuly, záporné naľavo.",
+     "vysvetlenie": "Bod −3 je od nuly vzdialený 3, a to vľavo, lebo je záporný."
+    },
+    {
+     "typ": "os",
+     "otazka": "Na osi teplomera nastav bod {P} = −0,5.",
+     "odpoved": -0.5,
+     "min": -5,
+     "max": 5,
+     "krok": 0.5,
+     "napoveda": "Kladné čísla sú napravo od nuly, záporné naľavo.",
+     "vysvetlenie": "−0,5 leží presne v strede medzi −1 a 0."
+    },
+    {
+     "typ": "os",
+     "otazka": "Na osi teplomera nastav bod {P} = −2,5.",
+     "odpoved": -2.5,
+     "min": -5,
+     "max": 5,
+     "krok": 0.5,
+     "napoveda": "Kladné čísla sú napravo od nuly, záporné naľavo.",
+     "vysvetlenie": "−2,5 leží presne v strede medzi −3 a −2."
+    },
+    {
+     "typ": "os",
+     "otazka": "Na osi teplomera nastav bod {P} = 0,5.",
+     "odpoved": 0.5,
+     "min": -5,
+     "max": 5,
+     "krok": 0.5,
+     "napoveda": "Kladné čísla sú napravo od nuly, záporné naľavo.",
+     "vysvetlenie": "0,5 leží presne v strede medzi 0 a 1."
+    },
+    {
+     "typ": "os",
+     "otazka": "Na osi teplomera nastav bod {P} = 4,5.",
+     "odpoved": 4.5,
+     "min": -5,
+     "max": 5,
+     "krok": 0.5,
+     "napoveda": "Kladné čísla sú napravo od nuly, záporné naľavo.",
+     "vysvetlenie": "4,5 leží presne v strede medzi 4 a 5."
+    },
+    {
+     "typ": "os",
+     "otazka": "Na osi teplomera nastav bod {P} = −4.",
+     "odpoved": -4.0,
+     "min": -5,
+     "max": 5,
+     "krok": 0.5,
+     "napoveda": "Kladné čísla sú napravo od nuly, záporné naľavo.",
+     "vysvetlenie": "Bod −4 je od nuly vzdialený 4, a to vľavo, lebo je záporný."
+    },
+    {
+     "typ": "os",
+     "otazka": "Na osi teplomera nastav bod {P} = −4,5.",
+     "odpoved": -4.5,
+     "min": -5,
+     "max": 5,
+     "krok": 0.5,
+     "napoveda": "Kladné čísla sú napravo od nuly, záporné naľavo.",
+     "vysvetlenie": "−4,5 leží presne v strede medzi −5 a −4."
+    },
+    {
+     "typ": "os",
+     "otazka": "Na väčšom teplomere nastav bod {P} = −9.",
+     "odpoved": -9,
+     "min": -10,
+     "max": 10,
+     "krok": 1,
+     "napoveda": "Každý dielik je 1 stupeň.",
+     "vysvetlenie": "Bod −9 je 9 dielikov vľavo od nuly."
+    },
+    {
+     "typ": "os",
+     "otazka": "Na väčšom teplomere nastav bod {P} = −7.",
+     "odpoved": -7,
+     "min": -10,
+     "max": 10,
+     "krok": 1,
+     "napoveda": "Každý dielik je 1 stupeň.",
+     "vysvetlenie": "Bod −7 je 7 dielikov vľavo od nuly."
+    },
+    {
+     "typ": "os",
+     "otazka": "Na väčšom teplomere nastav bod {P} = 8.",
+     "odpoved": 8,
+     "min": -10,
+     "max": 10,
+     "krok": 1,
+     "napoveda": "Každý dielik je 1 stupeň.",
+     "vysvetlenie": "Bod 8 je 8 dielikov vpravo od nuly."
+    },
+    {
+     "typ": "os",
+     "otazka": "Na väčšom teplomere nastav bod {P} = 6.",
+     "odpoved": 6,
+     "min": -10,
+     "max": 10,
+     "krok": 1,
+     "napoveda": "Každý dielik je 1 stupeň.",
+     "vysvetlenie": "Bod 6 je 6 dielikov vpravo od nuly."
+    },
+    {
+     "typ": "os",
+     "otazka": "Na väčšom teplomere nastav bod {P} = −3.",
+     "odpoved": -3,
+     "min": -10,
+     "max": 10,
+     "krok": 1,
+     "napoveda": "Každý dielik je 1 stupeň.",
+     "vysvetlenie": "Bod −3 je 3 dielikov vľavo od nuly."
+    }
+   ],
+   "pocet": 4
   },
   {
    "id": 3,
@@ -566,38 +1002,190 @@
    "ciel": "Škola (hore v strede)",
    "ciastkovy_ciel": "Opačné čísla",
    "uvod": "Pod lavičkou v areáli som našla obhryzenú loptičku. Je Gabrielova? Tak tu bol! Najprv si ale zopakujme zrkadlo na číselnej osi: nula je zrkadlo.",
-   "kroky": [
-    {
-     "typ": "text",
-     "otazka": "Aké je opačné číslo k 8?",
-     "odpoved": "-8",
-     "napoveda": "Opačné číslo je rovnako ďaleko od nuly, ale na druhej strane."
-    },
-    {
-     "typ": "text",
-     "otazka": "Aké je opačné číslo k −12?",
-     "odpoved": "12",
-     "napoveda": "Opačné číslo k zápornému číslu je kladné."
-    },
-    {
-     "typ": "text",
-     "otazka": "Aké je opačné číslo k 0?",
-     "odpoved": "0",
-     "napoveda": "Nula je zrkadlo samo sebe."
-    },
-    {
-     "typ": "text",
-     "otazka": "Koľko je −(−5)?",
-     "odpoved": "5",
-     "napoveda": "Mínus pred zátvorkou urobí opačné číslo. Opačné k −5 je…"
-    }
-   ],
    "stopa": "Loptičku nechal tu a pokračoval smerom ku knižnici.",
    "zapisnik": {
     "kde": "Škola",
     "kto": "Kováčová",
     "co": "Loptička pod lavičkou, pes šiel ku knižnici."
-   }
+   },
+   "otazky": [
+    {
+     "typ": "text",
+     "otazka": "Aké je opačné číslo k −15?",
+     "odpoved": "15",
+     "napoveda": "Opačné číslo je rovnako ďaleko od nuly, ale na druhej strane.",
+     "vysvetlenie": "Opačné číslo k −15 zmení znamienko: 15."
+    },
+    {
+     "typ": "text",
+     "otazka": "Aké je opačné číslo k 8?",
+     "odpoved": "-8",
+     "napoveda": "Opačné číslo je rovnako ďaleko od nuly, ale na druhej strane.",
+     "vysvetlenie": "Opačné číslo k 8 zmení znamienko: −8."
+    },
+    {
+     "typ": "text",
+     "otazka": "Aké je opačné číslo k 5?",
+     "odpoved": "-5",
+     "napoveda": "Opačné číslo je rovnako ďaleko od nuly, ale na druhej strane.",
+     "vysvetlenie": "Opačné číslo k 5 zmení znamienko: −5."
+    },
+    {
+     "typ": "text",
+     "otazka": "Aké je opačné číslo k −22?",
+     "odpoved": "22",
+     "napoveda": "Opačné číslo je rovnako ďaleko od nuly, ale na druhej strane.",
+     "vysvetlenie": "Opačné číslo k −22 zmení znamienko: 22."
+    },
+    {
+     "typ": "text",
+     "otazka": "Aké je opačné číslo k −7?",
+     "odpoved": "7",
+     "napoveda": "Opačné číslo je rovnako ďaleko od nuly, ale na druhej strane.",
+     "vysvetlenie": "Opačné číslo k −7 zmení znamienko: 7."
+    },
+    {
+     "typ": "text",
+     "otazka": "Aké je opačné číslo k 9?",
+     "odpoved": "-9",
+     "napoveda": "Opačné číslo je rovnako ďaleko od nuly, ale na druhej strane.",
+     "vysvetlenie": "Opačné číslo k 9 zmení znamienko: −9."
+    },
+    {
+     "typ": "text",
+     "otazka": "Aké je opačné číslo k 1?",
+     "odpoved": "-1",
+     "napoveda": "Opačné číslo je rovnako ďaleko od nuly, ale na druhej strane.",
+     "vysvetlenie": "Opačné číslo k 1 zmení znamienko: −1."
+    },
+    {
+     "typ": "text",
+     "otazka": "Aké je opačné číslo k 11?",
+     "odpoved": "-11",
+     "napoveda": "Opačné číslo je rovnako ďaleko od nuly, ale na druhej strane.",
+     "vysvetlenie": "Opačné číslo k 11 zmení znamienko: −11."
+    },
+    {
+     "typ": "text",
+     "otazka": "Aké je opačné číslo k 29?",
+     "odpoved": "-29",
+     "napoveda": "Opačné číslo je rovnako ďaleko od nuly, ale na druhej strane.",
+     "vysvetlenie": "Opačné číslo k 29 zmení znamienko: −29."
+    },
+    {
+     "typ": "text",
+     "otazka": "Aké je opačné číslo k −26?",
+     "odpoved": "26",
+     "napoveda": "Opačné číslo je rovnako ďaleko od nuly, ale na druhej strane.",
+     "vysvetlenie": "Opačné číslo k −26 zmení znamienko: 26."
+    },
+    {
+     "typ": "text",
+     "otazka": "Aké je opačné číslo k 25?",
+     "odpoved": "-25",
+     "napoveda": "Opačné číslo je rovnako ďaleko od nuly, ale na druhej strane.",
+     "vysvetlenie": "Opačné číslo k 25 zmení znamienko: −25."
+    },
+    {
+     "typ": "text",
+     "otazka": "Aké je opačné číslo k −30?",
+     "odpoved": "30",
+     "napoveda": "Opačné číslo je rovnako ďaleko od nuly, ale na druhej strane.",
+     "vysvetlenie": "Opačné číslo k −30 zmení znamienko: 30."
+    },
+    {
+     "typ": "text",
+     "otazka": "Aké je opačné číslo k 0?",
+     "odpoved": "0",
+     "napoveda": "Kde leží nula na osi?",
+     "vysvetlenie": "Nula je zrkadlo sama sebe, jej opačné číslo je 0."
+    },
+    {
+     "typ": "text",
+     "otazka": "Aké je opačné číslo k 2,5?",
+     "odpoved": "-2.5",
+     "napoveda": "Opačné číslo je rovnako ďaleko od nuly, ale na druhej strane.",
+     "vysvetlenie": "Zmeníme znamienko: opačné k 2,5 je −2,5."
+    },
+    {
+     "typ": "text",
+     "otazka": "Aké je opačné číslo k −1,5?",
+     "odpoved": "1.5",
+     "napoveda": "Opačné číslo je rovnako ďaleko od nuly, ale na druhej strane.",
+     "vysvetlenie": "Zmeníme znamienko: opačné k −1,5 je 1,5."
+    },
+    {
+     "typ": "text",
+     "otazka": "Aké je opačné číslo k 3,2?",
+     "odpoved": "-3.2",
+     "napoveda": "Opačné číslo je rovnako ďaleko od nuly, ale na druhej strane.",
+     "vysvetlenie": "Zmeníme znamienko: opačné k 3,2 je −3,2."
+    },
+    {
+     "typ": "text",
+     "otazka": "Aké je opačné číslo k −0,8?",
+     "odpoved": "0.8",
+     "napoveda": "Opačné číslo je rovnako ďaleko od nuly, ale na druhej strane.",
+     "vysvetlenie": "Zmeníme znamienko: opačné k −0,8 je 0,8."
+    },
+    {
+     "typ": "text",
+     "otazka": "Koľko je −(−17)?",
+     "odpoved": "17",
+     "napoveda": "Mínus pred zátvorkou urobí opačné číslo.",
+     "vysvetlenie": "−(−17) je opačné číslo k −17, a to je 17."
+    },
+    {
+     "typ": "text",
+     "otazka": "Koľko je −(−10)?",
+     "odpoved": "10",
+     "napoveda": "Mínus pred zátvorkou urobí opačné číslo.",
+     "vysvetlenie": "−(−10) je opačné číslo k −10, a to je 10."
+    },
+    {
+     "typ": "text",
+     "otazka": "Koľko je −(−9)?",
+     "odpoved": "9",
+     "napoveda": "Mínus pred zátvorkou urobí opačné číslo.",
+     "vysvetlenie": "−(−9) je opačné číslo k −9, a to je 9."
+    },
+    {
+     "typ": "text",
+     "otazka": "Koľko je −(−5)?",
+     "odpoved": "5",
+     "napoveda": "Mínus pred zátvorkou urobí opačné číslo.",
+     "vysvetlenie": "−(−5) je opačné číslo k −5, a to je 5."
+    },
+    {
+     "typ": "text",
+     "otazka": "Koľko je −(−13)?",
+     "odpoved": "13",
+     "napoveda": "Mínus pred zátvorkou urobí opačné číslo.",
+     "vysvetlenie": "−(−13) je opačné číslo k −13, a to je 13."
+    },
+    {
+     "typ": "text",
+     "otazka": "Koľko je −(+17)?",
+     "odpoved": "-17",
+     "napoveda": "Mínus pred zátvorkou urobí opačné číslo.",
+     "vysvetlenie": "−(+17) je opačné číslo k 17, a to je −17."
+    },
+    {
+     "typ": "text",
+     "otazka": "Koľko je −(+19)?",
+     "odpoved": "-19",
+     "napoveda": "Mínus pred zátvorkou urobí opačné číslo.",
+     "vysvetlenie": "−(+19) je opačné číslo k 19, a to je −19."
+    },
+    {
+     "typ": "text",
+     "otazka": "Koľko je −(+14)?",
+     "odpoved": "-14",
+     "napoveda": "Mínus pred zátvorkou urobí opačné číslo.",
+     "vysvetlenie": "−(+14) je opačné číslo k 14, a to je −14."
+    }
+   ],
+   "pocet": 4
   },
   {
    "id": 4,
@@ -605,45 +1193,195 @@
    "ciel": "Knižnica (vpravo hore)",
    "ciastkovy_ciel": "Absolútna hodnota",
    "uvod": "Videla som ho cez okno! Najprv mi ale pomôž zaradiť knihy do regálov. Regály sú očíslované absolútnymi hodnotami.",
-   "kroky": [
-    {
-     "typ": "text",
-     "otazka": "|−9| = ?",
-     "odpoved": "9",
-     "napoveda": "Absolútna hodnota je vzdialenosť od nuly. Je vždy nezáporná."
-    },
-    {
-     "typ": "text",
-     "otazka": "|14| = ?",
-     "odpoved": "14",
-     "napoveda": "Kladné číslo ostáva rovnaké."
-    },
-    {
-     "typ": "text",
-     "otazka": "|0| = ?",
-     "odpoved": "0",
-     "napoveda": "Nula je od nuly vzdialená… nula."
-    },
-    {
-     "typ": "text",
-     "otazka": "|−3,2| = ?",
-     "odpoved": "3.2",
-     "napoveda": "Mínus zahoď, desatinné číslo ostáva."
-    },
-    {
-     "typ": "text",
-     "otazka": "Ktoré čísla vyhovujú |x| = 6? Napíš obe, oddeľ bodkočiarkou.",
-     "odpoved": "6;-6",
-     "napoveda": "Ktoré dve čísla sú od nuly vzdialené 6? Jedno je kladné, druhé záporné.",
-     "poradie": false
-    }
-   ],
    "stopa": "Gabriel prešiel okolo okna za dodávkou. Dodávka stála pri pošte.",
    "zapisnik": {
     "kde": "Knižnica",
     "kto": "Zuzana",
     "co": "Pes bežal za dodávkou k pošte."
-   }
+   },
+   "otazky": [
+    {
+     "typ": "text",
+     "otazka": "|−10| = ?",
+     "odpoved": "10",
+     "napoveda": "Absolútna hodnota je vzdialenosť od nuly. Nikdy nie je záporná.",
+     "vysvetlenie": "−10 je od nuly vzdialené 10, preto |−10| = 10."
+    },
+    {
+     "typ": "text",
+     "otazka": "|−6| = ?",
+     "odpoved": "6",
+     "napoveda": "Absolútna hodnota je vzdialenosť od nuly. Nikdy nie je záporná.",
+     "vysvetlenie": "−6 je od nuly vzdialené 6, preto |−6| = 6."
+    },
+    {
+     "typ": "text",
+     "otazka": "|−19| = ?",
+     "odpoved": "19",
+     "napoveda": "Absolútna hodnota je vzdialenosť od nuly. Nikdy nie je záporná.",
+     "vysvetlenie": "−19 je od nuly vzdialené 19, preto |−19| = 19."
+    },
+    {
+     "typ": "text",
+     "otazka": "|21| = ?",
+     "odpoved": "21",
+     "napoveda": "Absolútna hodnota je vzdialenosť od nuly. Nikdy nie je záporná.",
+     "vysvetlenie": "21 je od nuly vzdialené 21, preto |21| = 21."
+    },
+    {
+     "typ": "text",
+     "otazka": "|0| = ?",
+     "odpoved": "0",
+     "napoveda": "Absolútna hodnota je vzdialenosť od nuly. Nikdy nie je záporná.",
+     "vysvetlenie": "0 je od nuly vzdialené 0, preto |0| = 0."
+    },
+    {
+     "typ": "text",
+     "otazka": "|5| = ?",
+     "odpoved": "5",
+     "napoveda": "Absolútna hodnota je vzdialenosť od nuly. Nikdy nie je záporná.",
+     "vysvetlenie": "5 je od nuly vzdialené 5, preto |5| = 5."
+    },
+    {
+     "typ": "text",
+     "otazka": "|−16| = ?",
+     "odpoved": "16",
+     "napoveda": "Absolútna hodnota je vzdialenosť od nuly. Nikdy nie je záporná.",
+     "vysvetlenie": "−16 je od nuly vzdialené 16, preto |−16| = 16."
+    },
+    {
+     "typ": "text",
+     "otazka": "|−20| = ?",
+     "odpoved": "20",
+     "napoveda": "Absolútna hodnota je vzdialenosť od nuly. Nikdy nie je záporná.",
+     "vysvetlenie": "−20 je od nuly vzdialené 20, preto |−20| = 20."
+    },
+    {
+     "typ": "text",
+     "otazka": "|−21| = ?",
+     "odpoved": "21",
+     "napoveda": "Absolútna hodnota je vzdialenosť od nuly. Nikdy nie je záporná.",
+     "vysvetlenie": "−21 je od nuly vzdialené 21, preto |−21| = 21."
+    },
+    {
+     "typ": "text",
+     "otazka": "|−24| = ?",
+     "odpoved": "24",
+     "napoveda": "Absolútna hodnota je vzdialenosť od nuly. Nikdy nie je záporná.",
+     "vysvetlenie": "−24 je od nuly vzdialené 24, preto |−24| = 24."
+    },
+    {
+     "typ": "text",
+     "otazka": "|22| = ?",
+     "odpoved": "22",
+     "napoveda": "Absolútna hodnota je vzdialenosť od nuly. Nikdy nie je záporná.",
+     "vysvetlenie": "22 je od nuly vzdialené 22, preto |22| = 22."
+    },
+    {
+     "typ": "text",
+     "otazka": "|10| = ?",
+     "odpoved": "10",
+     "napoveda": "Absolútna hodnota je vzdialenosť od nuly. Nikdy nie je záporná.",
+     "vysvetlenie": "10 je od nuly vzdialené 10, preto |10| = 10."
+    },
+    {
+     "typ": "text",
+     "otazka": "|−3,2| = ?",
+     "odpoved": "3.2",
+     "napoveda": "Absolútna hodnota je vzdialenosť od nuly. Nikdy nie je záporná.",
+     "vysvetlenie": "Mínus zahodíme: |−3,2| = 3,2."
+    },
+    {
+     "typ": "text",
+     "otazka": "|4,5| = ?",
+     "odpoved": "4.5",
+     "napoveda": "Absolútna hodnota je vzdialenosť od nuly. Nikdy nie je záporná.",
+     "vysvetlenie": "Mínus zahodíme: |4,5| = 4,5."
+    },
+    {
+     "typ": "text",
+     "otazka": "|−0,7| = ?",
+     "odpoved": "0.7",
+     "napoveda": "Absolútna hodnota je vzdialenosť od nuly. Nikdy nie je záporná.",
+     "vysvetlenie": "Mínus zahodíme: |−0,7| = 0,7."
+    },
+    {
+     "typ": "text",
+     "otazka": "|−12,5| = ?",
+     "odpoved": "12.5",
+     "napoveda": "Absolútna hodnota je vzdialenosť od nuly. Nikdy nie je záporná.",
+     "vysvetlenie": "Mínus zahodíme: |−12,5| = 12,5."
+    },
+    {
+     "typ": "text",
+     "otazka": "Ktoré čísla vyhovujú |x| = 6? Napíš obe, oddeľ bodkočiarkou.",
+     "odpoved": "6;-6",
+     "napoveda": "Ktoré dve čísla sú od nuly vzdialené 6?",
+     "vysvetlenie": "Od nuly sú vzdialené 6 dve čísla: 6 a −6.",
+     "poradie": false
+    },
+    {
+     "typ": "text",
+     "otazka": "Ktoré čísla vyhovujú |x| = 2? Napíš obe, oddeľ bodkočiarkou.",
+     "odpoved": "2;-2",
+     "napoveda": "Ktoré dve čísla sú od nuly vzdialené 2?",
+     "vysvetlenie": "Od nuly sú vzdialené 2 dve čísla: 2 a −2.",
+     "poradie": false
+    },
+    {
+     "typ": "text",
+     "otazka": "Ktoré čísla vyhovujú |x| = 5? Napíš obe, oddeľ bodkočiarkou.",
+     "odpoved": "5;-5",
+     "napoveda": "Ktoré dve čísla sú od nuly vzdialené 5?",
+     "vysvetlenie": "Od nuly sú vzdialené 5 dve čísla: 5 a −5.",
+     "poradie": false
+    },
+    {
+     "typ": "text",
+     "otazka": "Ktoré čísla vyhovujú |x| = 10? Napíš obe, oddeľ bodkočiarkou.",
+     "odpoved": "10;-10",
+     "napoveda": "Ktoré dve čísla sú od nuly vzdialené 10?",
+     "vysvetlenie": "Od nuly sú vzdialené 10 dve čísla: 10 a −10.",
+     "poradie": false
+    },
+    {
+     "typ": "text",
+     "otazka": "Ktoré čísla vyhovujú |x| = 11? Napíš obe, oddeľ bodkočiarkou.",
+     "odpoved": "11;-11",
+     "napoveda": "Ktoré dve čísla sú od nuly vzdialené 11?",
+     "vysvetlenie": "Od nuly sú vzdialené 11 dve čísla: 11 a −11.",
+     "poradie": false
+    },
+    {
+     "typ": "text",
+     "otazka": "|−4| + |−7| = ?",
+     "odpoved": "11",
+     "napoveda": "Najprv vypočítaj každú absolútnu hodnotu zvlášť.",
+     "vysvetlenie": "|−4| = 4, |−7| = 7, spolu 4 + 7 = 11."
+    },
+    {
+     "typ": "text",
+     "otazka": "|−6| + |2| = ?",
+     "odpoved": "8",
+     "napoveda": "Najprv vypočítaj každú absolútnu hodnotu zvlášť.",
+     "vysvetlenie": "|−6| = 6, |2| = 2, spolu 6 + 2 = 8."
+    },
+    {
+     "typ": "text",
+     "otazka": "|−4| + |5| = ?",
+     "odpoved": "9",
+     "napoveda": "Najprv vypočítaj každú absolútnu hodnotu zvlášť.",
+     "vysvetlenie": "|−4| = 4, |5| = 5, spolu 4 + 5 = 9."
+    },
+    {
+     "typ": "text",
+     "otazka": "|−9| + |−7| = ?",
+     "odpoved": "16",
+     "napoveda": "Najprv vypočítaj každú absolútnu hodnotu zvlášť.",
+     "vysvetlenie": "|−9| = 9, |−7| = 7, spolu 9 + 7 = 16."
+    }
+   ],
+   "pocet": 4
   },
   {
    "id": 5,
@@ -651,28 +1389,180 @@
    "ciel": "Pošta (vpravo, druhý rad)",
    "ciastkovy_ciel": "Zápis nerovností, porovnávanie",
    "uvod": "Áno, toho psa poznám! Najprv mi pomôž roztriediť schránky. Doplň správne znamienko.",
-   "kroky": [
+   "stopa": "Mal som dodávku otvorenú. Gabriel vyskočil dnu, zjedol kus rožka zo škatule a utekal k záhradám. Skús Záhradníctvo.",
+   "zapisnik": {
+    "kde": "Pošta",
+    "kto": "Fero",
+    "co": "Zjedol rožok v dodávke, utekal k záhradníctvu."
+   },
+   "otazky": [
     {
      "typ": "volba",
-     "otazka": "−8  ___  −3",
+     "otazka": "−17  ___  −9",
      "moznosti": [
       "<",
       ">",
       "="
      ],
      "odpoved": 0,
-     "napoveda": "Na osi je −8 viac vľavo ako −3, preto je menšie."
+     "napoveda": "Čím viac vľavo na osi, tým menšie číslo.",
+     "vysvetlenie": "Na osi leží −17 viac vľavo ako −9, preto −17 < −9."
     },
     {
      "typ": "volba",
-     "otazka": "−12  ___  2",
+     "otazka": "8  ___  −15",
+     "moznosti": [
+      "<",
+      ">",
+      "="
+     ],
+     "odpoved": 1,
+     "napoveda": "Čím viac vľavo na osi, tým menšie číslo.",
+     "vysvetlenie": "Na osi leží −15 viac vľavo ako 8, preto 8 > −15."
+    },
+    {
+     "typ": "volba",
+     "otazka": "−5  ___  7",
      "moznosti": [
       "<",
       ">",
       "="
      ],
      "odpoved": 0,
-     "napoveda": "Každé záporné číslo je menšie ako kladné."
+     "napoveda": "Čím viac vľavo na osi, tým menšie číslo.",
+     "vysvetlenie": "Na osi leží −5 viac vľavo ako 7, preto −5 < 7."
+    },
+    {
+     "typ": "volba",
+     "otazka": "0  ___  −19",
+     "moznosti": [
+      "<",
+      ">",
+      "="
+     ],
+     "odpoved": 1,
+     "napoveda": "Čím viac vľavo na osi, tým menšie číslo.",
+     "vysvetlenie": "Na osi leží −19 viac vľavo ako 0, preto 0 > −19."
+    },
+    {
+     "typ": "volba",
+     "otazka": "−1  ___  −12",
+     "moznosti": [
+      "<",
+      ">",
+      "="
+     ],
+     "odpoved": 1,
+     "napoveda": "Čím viac vľavo na osi, tým menšie číslo.",
+     "vysvetlenie": "Na osi leží −12 viac vľavo ako −1, preto −1 > −12."
+    },
+    {
+     "typ": "volba",
+     "otazka": "−6  ___  4",
+     "moznosti": [
+      "<",
+      ">",
+      "="
+     ],
+     "odpoved": 0,
+     "napoveda": "Čím viac vľavo na osi, tým menšie číslo.",
+     "vysvetlenie": "Na osi leží −6 viac vľavo ako 4, preto −6 < 4."
+    },
+    {
+     "typ": "volba",
+     "otazka": "3  ___  −9",
+     "moznosti": [
+      "<",
+      ">",
+      "="
+     ],
+     "odpoved": 1,
+     "napoveda": "Čím viac vľavo na osi, tým menšie číslo.",
+     "vysvetlenie": "Na osi leží −9 viac vľavo ako 3, preto 3 > −9."
+    },
+    {
+     "typ": "volba",
+     "otazka": "9  ___  −4",
+     "moznosti": [
+      "<",
+      ">",
+      "="
+     ],
+     "odpoved": 1,
+     "napoveda": "Čím viac vľavo na osi, tým menšie číslo.",
+     "vysvetlenie": "Na osi leží −4 viac vľavo ako 9, preto 9 > −4."
+    },
+    {
+     "typ": "volba",
+     "otazka": "−20  ___  3",
+     "moznosti": [
+      "<",
+      ">",
+      "="
+     ],
+     "odpoved": 0,
+     "napoveda": "Čím viac vľavo na osi, tým menšie číslo.",
+     "vysvetlenie": "Na osi leží −20 viac vľavo ako 3, preto −20 < 3."
+    },
+    {
+     "typ": "volba",
+     "otazka": "10  ___  −13",
+     "moznosti": [
+      "<",
+      ">",
+      "="
+     ],
+     "odpoved": 1,
+     "napoveda": "Čím viac vľavo na osi, tým menšie číslo.",
+     "vysvetlenie": "Na osi leží −13 viac vľavo ako 10, preto 10 > −13."
+    },
+    {
+     "typ": "volba",
+     "otazka": "−20  ___  6",
+     "moznosti": [
+      "<",
+      ">",
+      "="
+     ],
+     "odpoved": 0,
+     "napoveda": "Čím viac vľavo na osi, tým menšie číslo.",
+     "vysvetlenie": "Na osi leží −20 viac vľavo ako 6, preto −20 < 6."
+    },
+    {
+     "typ": "volba",
+     "otazka": "−3  ___  −17",
+     "moznosti": [
+      "<",
+      ">",
+      "="
+     ],
+     "odpoved": 1,
+     "napoveda": "Čím viac vľavo na osi, tým menšie číslo.",
+     "vysvetlenie": "Na osi leží −17 viac vľavo ako −3, preto −3 > −17."
+    },
+    {
+     "typ": "volba",
+     "otazka": "−2  ___  −13",
+     "moznosti": [
+      "<",
+      ">",
+      "="
+     ],
+     "odpoved": 1,
+     "napoveda": "Čím viac vľavo na osi, tým menšie číslo.",
+     "vysvetlenie": "Na osi leží −13 viac vľavo ako −2, preto −2 > −13."
+    },
+    {
+     "typ": "volba",
+     "otazka": "−13  ___  −8",
+     "moznosti": [
+      "<",
+      ">",
+      "="
+     ],
+     "odpoved": 0,
+     "napoveda": "Čím viac vľavo na osi, tým menšie číslo.",
+     "vysvetlenie": "Na osi leží −13 viac vľavo ako −8, preto −13 < −8."
     },
     {
      "typ": "volba",
@@ -683,15 +1573,119 @@
       "="
      ],
      "odpoved": 1,
-     "napoveda": "|−5| je 5. Porovnaj 5 a −5."
+     "napoveda": "Koľko je |−5|?",
+     "vysvetlenie": "|−5| = 5 a 5 > −5."
+    },
+    {
+     "typ": "volba",
+     "otazka": "|−8|  ___  −8",
+     "moznosti": [
+      "<",
+      ">",
+      "="
+     ],
+     "odpoved": 1,
+     "napoveda": "Koľko je |−8|?",
+     "vysvetlenie": "|−8| = 8 a 8 > −8."
+    },
+    {
+     "typ": "volba",
+     "otazka": "|−6|  ___  −6",
+     "moznosti": [
+      "<",
+      ">",
+      "="
+     ],
+     "odpoved": 1,
+     "napoveda": "Koľko je |−6|?",
+     "vysvetlenie": "|−6| = 6 a 6 > −6."
+    },
+    {
+     "typ": "volba",
+     "otazka": "|−3|  ___  −3",
+     "moznosti": [
+      "<",
+      ">",
+      "="
+     ],
+     "odpoved": 1,
+     "napoveda": "Koľko je |−3|?",
+     "vysvetlenie": "|−3| = 3 a 3 > −3."
+    },
+    {
+     "typ": "volba",
+     "otazka": "|−8|  ___  8",
+     "moznosti": [
+      "<",
+      ">",
+      "="
+     ],
+     "odpoved": 2,
+     "napoveda": "Koľko je |−8|?",
+     "vysvetlenie": "|−8| = 8, teda 8 = 8."
+    },
+    {
+     "typ": "volba",
+     "otazka": "|−4|  ___  4",
+     "moznosti": [
+      "<",
+      ">",
+      "="
+     ],
+     "odpoved": 2,
+     "napoveda": "Koľko je |−4|?",
+     "vysvetlenie": "|−4| = 4, teda 4 = 4."
+    },
+    {
+     "typ": "volba",
+     "otazka": "|−3|  ___  3",
+     "moznosti": [
+      "<",
+      ">",
+      "="
+     ],
+     "odpoved": 2,
+     "napoveda": "Koľko je |−3|?",
+     "vysvetlenie": "|−3| = 3, teda 3 = 3."
+    },
+    {
+     "typ": "volba",
+     "otazka": "−2,5  ___  −2",
+     "moznosti": [
+      "<",
+      ">",
+      "="
+     ],
+     "odpoved": 0,
+     "napoveda": "Čím viac vľavo na osi, tým menšie číslo.",
+     "vysvetlenie": "Na osi leží −2,5 viac vľavo ako −2, preto −2,5 < −2."
+    },
+    {
+     "typ": "volba",
+     "otazka": "−0,5  ___  −1,5",
+     "moznosti": [
+      "<",
+      ">",
+      "="
+     ],
+     "odpoved": 1,
+     "napoveda": "Čím viac vľavo na osi, tým menšie číslo.",
+     "vysvetlenie": "Na osi leží −1,5 viac vľavo ako −0,5, preto −0,5 > −1,5."
+    },
+    {
+     "typ": "volba",
+     "otazka": "1,5  ___  −3",
+     "moznosti": [
+      "<",
+      ">",
+      "="
+     ],
+     "odpoved": 1,
+     "napoveda": "Čím viac vľavo na osi, tým menšie číslo.",
+     "vysvetlenie": "Na osi leží −3 viac vľavo ako 1,5, preto 1,5 > −3."
     }
    ],
-   "stopa": "Mal som dodávku otvorenú. Gabriel vyskočil dnu, zjedol kus rožka zo škatule a utekal k záhradám. Skús Záhradníctvo.",
-   "zapisnik": {
-    "kde": "Pošta",
-    "kto": "Fero",
-    "co": "Zjedol rožok v dodávke, utekal k záhradníctvu."
-   }
+   "pocet": 3
   },
   {
    "id": 6,
@@ -699,20 +1693,169 @@
    "ciel": "Záhradníctvo (vpravo, tretí rad)",
    "ciastkovy_ciel": "Usporiadanie celých čísel",
    "uvod": "Pozri na tú hadicu, celá prehryznutá! A záhon rozkopaný. Pomôž mi zoradiť teploty mrazu pre sadenice, potom ti poviem, kam bežal.",
-   "kroky": [
-    {
-     "typ": "text",
-     "otazka": "Zoraď vzostupne (od najmenšej): 4; −7; 0; −2,5; 1,5; −10\nOddeľ bodkočiarkou.",
-     "odpoved": "-10;-7;-2.5;0;1.5;4",
-     "napoveda": "Čím väčšie číslo za mínusom, tým je menšie. Začni s −10."
-    }
-   ],
    "stopa": "Preskočil plot a odbehol smerom k námestiu. A mimochodom… tá stará chatka za plotom pri jazere je od jari prázdna.",
    "zapisnik": {
     "kde": "Záhradníctvo",
     "kto": "Anna",
     "co": "Bežal k námestiu. Stará chatka pri jazere je prázdna!"
-   }
+   },
+   "otazky": [
+    {
+     "typ": "text",
+     "otazka": "Zoraď vzostupne (od najmenšieho): −8; 4; −1,5; −12; 3\nOddeľ bodkočiarkou.",
+     "odpoved": "-12;-8;-1.5;3;4",
+     "napoveda": "Čím väčšie číslo za mínusom, tým je menšie. Kladné čísla sú najväčšie.",
+     "vysvetlenie": "Správne poradie je: −12; −8; −1,5; 3; 4."
+    },
+    {
+     "typ": "text",
+     "otazka": "Zoraď vzostupne (od najmenšieho): −5; 4; 0,5; −4; 1,5; −12\nOddeľ bodkočiarkou.",
+     "odpoved": "-12;-5;-4;0.5;1.5;4",
+     "napoveda": "Čím väčšie číslo za mínusom, tým je menšie. Kladné čísla sú najväčšie.",
+     "vysvetlenie": "Správne poradie je: −12; −5; −4; 0,5; 1,5; 4."
+    },
+    {
+     "typ": "text",
+     "otazka": "Zoraď zostupne (od najväčšieho): −1,5; 4; −3; 0,5; 2\nOddeľ bodkočiarkou.",
+     "odpoved": "4;2;0.5;-1.5;-3",
+     "napoveda": "Čím väčšie číslo za mínusom, tým je menšie. Kladné čísla sú najväčšie.",
+     "vysvetlenie": "Správne poradie je: 4; 2; 0,5; −1,5; −3."
+    },
+    {
+     "typ": "text",
+     "otazka": "Zoraď vzostupne (od najmenšieho): 2; −7; −3; −1; −1,5; 0,5\nOddeľ bodkočiarkou.",
+     "odpoved": "-7;-3;-1.5;-1;0.5;2",
+     "napoveda": "Čím väčšie číslo za mínusom, tým je menšie. Kladné čísla sú najväčšie.",
+     "vysvetlenie": "Správne poradie je: −7; −3; −1,5; −1; 0,5; 2."
+    },
+    {
+     "typ": "text",
+     "otazka": "Zoraď vzostupne (od najmenšieho): −1,5; −8; 2; −4; −10\nOddeľ bodkočiarkou.",
+     "odpoved": "-10;-8;-4;-1.5;2",
+     "napoveda": "Čím väčšie číslo za mínusom, tým je menšie. Kladné čísla sú najväčšie.",
+     "vysvetlenie": "Správne poradie je: −10; −8; −4; −1,5; 2."
+    },
+    {
+     "typ": "text",
+     "otazka": "Zoraď zostupne (od najväčšieho): 0,5; 2; −1,5; −2,5; 9; −10\nOddeľ bodkočiarkou.",
+     "odpoved": "9;2;0.5;-1.5;-2.5;-10",
+     "napoveda": "Čím väčšie číslo za mínusom, tým je menšie. Kladné čísla sú najväčšie.",
+     "vysvetlenie": "Správne poradie je: 9; 2; 0,5; −1,5; −2,5; −10."
+    },
+    {
+     "typ": "text",
+     "otazka": "Zoraď vzostupne (od najmenšieho): −3; −1; −7; −12; 6\nOddeľ bodkočiarkou.",
+     "odpoved": "-12;-7;-3;-1;6",
+     "napoveda": "Čím väčšie číslo za mínusom, tým je menšie. Kladné čísla sú najväčšie.",
+     "vysvetlenie": "Správne poradie je: −12; −7; −3; −1; 6."
+    },
+    {
+     "typ": "text",
+     "otazka": "Zoraď vzostupne (od najmenšieho): −3; 0,5; 4; 3; 2; −7\nOddeľ bodkočiarkou.",
+     "odpoved": "-7;-3;0.5;2;3;4",
+     "napoveda": "Čím väčšie číslo za mínusom, tým je menšie. Kladné čísla sú najväčšie.",
+     "vysvetlenie": "Správne poradie je: −7; −3; 0,5; 2; 3; 4."
+    },
+    {
+     "typ": "text",
+     "otazka": "Zoraď zostupne (od najväčšieho): 6; 9; −12; 0; −4\nOddeľ bodkočiarkou.",
+     "odpoved": "9;6;0;-4;-12",
+     "napoveda": "Čím väčšie číslo za mínusom, tým je menšie. Kladné čísla sú najväčšie.",
+     "vysvetlenie": "Správne poradie je: 9; 6; 0; −4; −12."
+    },
+    {
+     "typ": "text",
+     "otazka": "Zoraď vzostupne (od najmenšieho): −2,5; 2; −1; −4; 4; −10\nOddeľ bodkočiarkou.",
+     "odpoved": "-10;-4;-2.5;-1;2;4",
+     "napoveda": "Čím väčšie číslo za mínusom, tým je menšie. Kladné čísla sú najväčšie.",
+     "vysvetlenie": "Správne poradie je: −10; −4; −2,5; −1; 2; 4."
+    },
+    {
+     "typ": "text",
+     "otazka": "Zoraď vzostupne (od najmenšieho): −8; 6; −3; −10; −1\nOddeľ bodkočiarkou.",
+     "odpoved": "-10;-8;-3;-1;6",
+     "napoveda": "Čím väčšie číslo za mínusom, tým je menšie. Kladné čísla sú najväčšie.",
+     "vysvetlenie": "Správne poradie je: −10; −8; −3; −1; 6."
+    },
+    {
+     "typ": "text",
+     "otazka": "Zoraď zostupne (od najväčšieho): −1,5; −1; −3; 4; −2,5; −7\nOddeľ bodkočiarkou.",
+     "odpoved": "4;-1;-1.5;-2.5;-3;-7",
+     "napoveda": "Čím väčšie číslo za mínusom, tým je menšie. Kladné čísla sú najväčšie.",
+     "vysvetlenie": "Správne poradie je: 4; −1; −1,5; −2,5; −3; −7."
+    },
+    {
+     "typ": "text",
+     "otazka": "Zoraď vzostupne (od najmenšieho): −5; −3; −12; −7; 1,5\nOddeľ bodkočiarkou.",
+     "odpoved": "-12;-7;-5;-3;1.5",
+     "napoveda": "Čím väčšie číslo za mínusom, tým je menšie. Kladné čísla sú najväčšie.",
+     "vysvetlenie": "Správne poradie je: −12; −7; −5; −3; 1,5."
+    },
+    {
+     "typ": "text",
+     "otazka": "Zoraď vzostupne (od najmenšieho): −4; −12; 0; −1,5; 4; −1\nOddeľ bodkočiarkou.",
+     "odpoved": "-12;-4;-1.5;-1;0;4",
+     "napoveda": "Čím väčšie číslo za mínusom, tým je menšie. Kladné čísla sú najväčšie.",
+     "vysvetlenie": "Správne poradie je: −12; −4; −1,5; −1; 0; 4."
+    },
+    {
+     "typ": "text",
+     "otazka": "Zoraď zostupne (od najväčšieho): −1; 0,5; 1,5; −1,5; −3\nOddeľ bodkočiarkou.",
+     "odpoved": "1.5;0.5;-1;-1.5;-3",
+     "napoveda": "Čím väčšie číslo za mínusom, tým je menšie. Kladné čísla sú najväčšie.",
+     "vysvetlenie": "Správne poradie je: 1,5; 0,5; −1; −1,5; −3."
+    },
+    {
+     "typ": "text",
+     "otazka": "Zoraď vzostupne (od najmenšieho): −1; −5; 4; −12; −8; −3\nOddeľ bodkočiarkou.",
+     "odpoved": "-12;-8;-5;-3;-1;4",
+     "napoveda": "Čím väčšie číslo za mínusom, tým je menšie. Kladné čísla sú najväčšie.",
+     "vysvetlenie": "Správne poradie je: −12; −8; −5; −3; −1; 4."
+    },
+    {
+     "typ": "text",
+     "otazka": "Ktoré z čísel je najmenšie? 1,5; −7; 3; 6; 9",
+     "odpoved": "-7",
+     "napoveda": "Hľadaj číslo, ktoré je na osi najviac vľavo.",
+     "vysvetlenie": "Najviac vľavo na osi leží −7, preto je najmenšie."
+    },
+    {
+     "typ": "text",
+     "otazka": "Ktoré z čísel je najmenšie? −8; 3; 6; 1,5; 2",
+     "odpoved": "-8",
+     "napoveda": "Hľadaj číslo, ktoré je na osi najviac vľavo.",
+     "vysvetlenie": "Najviac vľavo na osi leží −8, preto je najmenšie."
+    },
+    {
+     "typ": "text",
+     "otazka": "Ktoré z čísel je najmenšie? 1,5; −8; 2; −2,5; −5",
+     "odpoved": "-8",
+     "napoveda": "Hľadaj číslo, ktoré je na osi najviac vľavo.",
+     "vysvetlenie": "Najviac vľavo na osi leží −8, preto je najmenšie."
+    },
+    {
+     "typ": "text",
+     "otazka": "Ktoré z čísel je najmenšie? 2; −8; −3; 0,5; 0",
+     "odpoved": "-8",
+     "napoveda": "Hľadaj číslo, ktoré je na osi najviac vľavo.",
+     "vysvetlenie": "Najviac vľavo na osi leží −8, preto je najmenšie."
+    },
+    {
+     "typ": "text",
+     "otazka": "Ktoré z čísel je najmenšie? −1,5; 3; 4; 0,5; 1,5",
+     "odpoved": "-1.5",
+     "napoveda": "Hľadaj číslo, ktoré je na osi najviac vľavo.",
+     "vysvetlenie": "Najviac vľavo na osi leží −1,5, preto je najmenšie."
+    },
+    {
+     "typ": "text",
+     "otazka": "Ktoré z čísel je najmenšie? −4; −12; 6; −1,5; −10",
+     "odpoved": "-12",
+     "napoveda": "Hľadaj číslo, ktoré je na osi najviac vľavo.",
+     "vysvetlenie": "Najviac vľavo na osi leží −12, preto je najmenšie."
+    }
+   ],
+   "pocet": 2
   },
   {
    "id": 7,
@@ -720,32 +1863,197 @@
    "ciel": "Kaviareň (tretí rad, v strede)",
    "ciastkovy_ciel": "Sčítanie a odčítanie celých čísel",
    "uvod": "Gabriel? Bol pri fontáne. Ale pokladňa sa mi zbláznila, počíta so zápornými číslami. Pomôžeš?",
-   "kroky": [
-    {
-     "typ": "text",
-     "otazka": "−14 + (−6) = ?",
-     "odpoved": "-20",
-     "napoveda": "Dva dlhy sa sčítajú: 14 + 6 a znamienko mínus."
-    },
-    {
-     "typ": "text",
-     "otazka": "−8 − (−15) = ?",
-     "odpoved": "7",
-     "napoveda": "Odčítať záporné číslo je to isté ako pripočítať kladné: −8 + 15."
-    },
-    {
-     "typ": "text",
-     "otazka": "12 − 27 = ?",
-     "odpoved": "-15",
-     "napoveda": "Väčšie číslo odčítavaš od menšieho, výsledok bude záporný."
-    }
-   ],
    "stopa": "Pri fontáne mu jedno dieťa dalo koláč. Napil sa z fontány a odišiel k radnici. Vyzeral unavený.",
    "zapisnik": {
     "kde": "Kaviareň",
     "kto": "Tomáš",
     "co": "Koláč pri fontáne, pes šiel k radnici, bol unavený."
-   }
+   },
+   "otazky": [
+    {
+     "typ": "text",
+     "otazka": "−10 + 30 = ?",
+     "odpoved": "20",
+     "napoveda": "Pripočítať záporné číslo = odčítať. Pripočítať kladné = posun doprava.",
+     "vysvetlenie": "−10 + 30: od −10 sa posunieš o 30 doprava a dostaneš 20."
+    },
+    {
+     "typ": "text",
+     "otazka": "−5 + 11 = ?",
+     "odpoved": "6",
+     "napoveda": "Pripočítať záporné číslo = odčítať. Pripočítať kladné = posun doprava.",
+     "vysvetlenie": "−5 + 11: od −5 sa posunieš o 11 doprava a dostaneš 6."
+    },
+    {
+     "typ": "text",
+     "otazka": "−26 + 22 = ?",
+     "odpoved": "-4",
+     "napoveda": "Pripočítať záporné číslo = odčítať. Pripočítať kladné = posun doprava.",
+     "vysvetlenie": "−26 + 22: od −26 sa posunieš o 22 doprava a dostaneš −4."
+    },
+    {
+     "typ": "text",
+     "otazka": "−7 + 7 = ?",
+     "odpoved": "0",
+     "napoveda": "Pripočítať záporné číslo = odčítať. Pripočítať kladné = posun doprava.",
+     "vysvetlenie": "−7 + 7: od −7 sa posunieš o 7 doprava a dostaneš 0."
+    },
+    {
+     "typ": "text",
+     "otazka": "28 + 2 = ?",
+     "odpoved": "30",
+     "napoveda": "Pripočítať záporné číslo = odčítať. Pripočítať kladné = posun doprava.",
+     "vysvetlenie": "28 + 2: od 28 sa posunieš o 2 doprava a dostaneš 30."
+    },
+    {
+     "typ": "text",
+     "otazka": "−28 − (−25) = ?",
+     "odpoved": "-3",
+     "napoveda": "Odčítať záporné číslo = pripočítať kladné. Odčítať kladné = posun doľava.",
+     "vysvetlenie": "Odčítať záporné číslo je to isté ako pripočítať: −28 + 25 = −3."
+    },
+    {
+     "typ": "text",
+     "otazka": "−4 + (−26) = ?",
+     "odpoved": "-30",
+     "napoveda": "Pripočítať záporné číslo = odčítať. Pripočítať kladné = posun doprava.",
+     "vysvetlenie": "Pripočítať záporné číslo je to isté ako odčítať: −4 − 26 = −30."
+    },
+    {
+     "typ": "text",
+     "otazka": "−25 − 5 = ?",
+     "odpoved": "-30",
+     "napoveda": "Odčítať záporné číslo = pripočítať kladné. Odčítať kladné = posun doľava.",
+     "vysvetlenie": "−25 − 5: od −25 sa posunieš o 5 doľava a dostaneš −30."
+    },
+    {
+     "typ": "text",
+     "otazka": "−27 + 22 = ?",
+     "odpoved": "-5",
+     "napoveda": "Pripočítať záporné číslo = odčítať. Pripočítať kladné = posun doprava.",
+     "vysvetlenie": "−27 + 22: od −27 sa posunieš o 22 doprava a dostaneš −5."
+    },
+    {
+     "typ": "text",
+     "otazka": "30 + (−16) = ?",
+     "odpoved": "14",
+     "napoveda": "Pripočítať záporné číslo = odčítať. Pripočítať kladné = posun doprava.",
+     "vysvetlenie": "Pripočítať záporné číslo je to isté ako odčítať: 30 − 16 = 14."
+    },
+    {
+     "typ": "text",
+     "otazka": "6 − 7 = ?",
+     "odpoved": "-1",
+     "napoveda": "Odčítať záporné číslo = pripočítať kladné. Odčítať kladné = posun doľava.",
+     "vysvetlenie": "6 − 7: od 6 sa posunieš o 7 doľava a dostaneš −1."
+    },
+    {
+     "typ": "text",
+     "otazka": "−27 + (−16) = ?",
+     "odpoved": "-43",
+     "napoveda": "Pripočítať záporné číslo = odčítať. Pripočítať kladné = posun doprava.",
+     "vysvetlenie": "Pripočítať záporné číslo je to isté ako odčítať: −27 − 16 = −43."
+    },
+    {
+     "typ": "text",
+     "otazka": "5 + 24 = ?",
+     "odpoved": "29",
+     "napoveda": "Pripočítať záporné číslo = odčítať. Pripočítať kladné = posun doprava.",
+     "vysvetlenie": "5 + 24: od 5 sa posunieš o 24 doprava a dostaneš 29."
+    },
+    {
+     "typ": "text",
+     "otazka": "−12 + (−4) = ?",
+     "odpoved": "-16",
+     "napoveda": "Pripočítať záporné číslo = odčítať. Pripočítať kladné = posun doprava.",
+     "vysvetlenie": "Pripočítať záporné číslo je to isté ako odčítať: −12 − 4 = −16."
+    },
+    {
+     "typ": "text",
+     "otazka": "4 − (−23) = ?",
+     "odpoved": "27",
+     "napoveda": "Odčítať záporné číslo = pripočítať kladné. Odčítať kladné = posun doľava.",
+     "vysvetlenie": "Odčítať záporné číslo je to isté ako pripočítať: 4 + 23 = 27."
+    },
+    {
+     "typ": "text",
+     "otazka": "5 + 22 = ?",
+     "odpoved": "27",
+     "napoveda": "Pripočítať záporné číslo = odčítať. Pripočítať kladné = posun doprava.",
+     "vysvetlenie": "5 + 22: od 5 sa posunieš o 22 doprava a dostaneš 27."
+    },
+    {
+     "typ": "text",
+     "otazka": "−24 + 7 = ?",
+     "odpoved": "-17",
+     "napoveda": "Pripočítať záporné číslo = odčítať. Pripočítať kladné = posun doprava.",
+     "vysvetlenie": "−24 + 7: od −24 sa posunieš o 7 doprava a dostaneš −17."
+    },
+    {
+     "typ": "text",
+     "otazka": "−7 + (−24) = ?",
+     "odpoved": "-31",
+     "napoveda": "Pripočítať záporné číslo = odčítať. Pripočítať kladné = posun doprava.",
+     "vysvetlenie": "Pripočítať záporné číslo je to isté ako odčítať: −7 − 24 = −31."
+    },
+    {
+     "typ": "text",
+     "otazka": "6 + (−27) = ?",
+     "odpoved": "-21",
+     "napoveda": "Pripočítať záporné číslo = odčítať. Pripočítať kladné = posun doprava.",
+     "vysvetlenie": "Pripočítať záporné číslo je to isté ako odčítať: 6 − 27 = −21."
+    },
+    {
+     "typ": "text",
+     "otazka": "1 − 13 = ?",
+     "odpoved": "-12",
+     "napoveda": "Odčítať záporné číslo = pripočítať kladné. Odčítať kladné = posun doľava.",
+     "vysvetlenie": "1 − 13: od 1 sa posunieš o 13 doľava a dostaneš −12."
+    },
+    {
+     "typ": "text",
+     "otazka": "19 − (−10) = ?",
+     "odpoved": "29",
+     "napoveda": "Odčítať záporné číslo = pripočítať kladné. Odčítať kladné = posun doľava.",
+     "vysvetlenie": "Odčítať záporné číslo je to isté ako pripočítať: 19 + 10 = 29."
+    },
+    {
+     "typ": "text",
+     "otazka": "7 − 29 = ?",
+     "odpoved": "-22",
+     "napoveda": "Odčítať záporné číslo = pripočítať kladné. Odčítať kladné = posun doľava.",
+     "vysvetlenie": "7 − 29: od 7 sa posunieš o 29 doľava a dostaneš −22."
+    },
+    {
+     "typ": "text",
+     "otazka": "−7 + (−11) = ?",
+     "odpoved": "-18",
+     "napoveda": "Pripočítať záporné číslo = odčítať. Pripočítať kladné = posun doprava.",
+     "vysvetlenie": "Pripočítať záporné číslo je to isté ako odčítať: −7 − 11 = −18."
+    },
+    {
+     "typ": "text",
+     "otazka": "20 + (−19) = ?",
+     "odpoved": "1",
+     "napoveda": "Pripočítať záporné číslo = odčítať. Pripočítať kladné = posun doprava.",
+     "vysvetlenie": "Pripočítať záporné číslo je to isté ako odčítať: 20 − 19 = 1."
+    },
+    {
+     "typ": "text",
+     "otazka": "−25 − 6 = ?",
+     "odpoved": "-31",
+     "napoveda": "Odčítať záporné číslo = pripočítať kladné. Odčítať kladné = posun doľava.",
+     "vysvetlenie": "−25 − 6: od −25 sa posunieš o 6 doľava a dostaneš −31."
+    },
+    {
+     "typ": "text",
+     "otazka": "3 − 1 = ?",
+     "odpoved": "2",
+     "napoveda": "Odčítať záporné číslo = pripočítať kladné. Odčítať kladné = posun doľava.",
+     "vysvetlenie": "3 − 1: od 3 sa posunieš o 1 doľava a dostaneš 2."
+    }
+   ],
+   "pocet": 3
   },
   {
    "id": 8,
@@ -753,59 +2061,374 @@
    "ciel": "Radnica (tretí rad, vľavo od kaviarne)",
    "ciastkovy_ciel": "Násobenie a delenie celých čísel",
    "uvod": "Evidujem hlásenia z Dní mesta. Jedno je aj o psovi. Pomôž mi s tabuľkou hladín jazera a ukážem ti ho.",
-   "kroky": [
-    {
-     "typ": "text",
-     "otazka": "Hladina jazera klesá 6 dní po 7 cm. Aká je celková zmena (v cm)?",
-     "odpoved": "-42",
-     "napoveda": "Klesanie je záporné: 6 · (−7)."
-    },
-    {
-     "typ": "text",
-     "otazka": "(−8) · (−9) = ?",
-     "odpoved": "72",
-     "napoveda": "Mínus krát mínus je plus."
-    },
-    {
-     "typ": "text",
-     "otazka": "(−48) : (−6) = ?",
-     "odpoved": "8",
-     "napoveda": "Mínus delené mínusom je plus."
-    },
-    {
-     "typ": "text",
-     "otazka": "72 : (−8) = ?",
-     "odpoved": "-9",
-     "napoveda": "Plus delené mínusom je mínus."
-    }
-   ],
    "stopa": "V hláseniach je: Hnedý pes pri dielni, ráno o siedmej.",
    "zapisnik": {
     "kde": "Radnica",
     "kto": "Hudecová",
     "co": "Hlásenie: pes pri dielni."
-   }
+   },
+   "otazky": [
+    {
+     "typ": "text",
+     "otazka": "(−7) · 4 = ?",
+     "odpoved": "-28",
+     "napoveda": "Rovnaké znamienka dajú plus, rôzne znamienka dajú mínus.",
+     "vysvetlenie": "7 · 4 = 28. Znamienka sú rôzne, výsledok má mínus: −28."
+    },
+    {
+     "typ": "text",
+     "otazka": "(−2) · (−4) = ?",
+     "odpoved": "8",
+     "napoveda": "Rovnaké znamienka dajú plus, rôzne znamienka dajú mínus.",
+     "vysvetlenie": "2 · 4 = 8. Znamienka sú rovnaké, výsledok má plus: 8."
+    },
+    {
+     "typ": "text",
+     "otazka": "(−10) · (−8) = ?",
+     "odpoved": "80",
+     "napoveda": "Rovnaké znamienka dajú plus, rôzne znamienka dajú mínus.",
+     "vysvetlenie": "10 · 8 = 80. Znamienka sú rovnaké, výsledok má plus: 80."
+    },
+    {
+     "typ": "text",
+     "otazka": "(−9) · 9 = ?",
+     "odpoved": "-81",
+     "napoveda": "Rovnaké znamienka dajú plus, rôzne znamienka dajú mínus.",
+     "vysvetlenie": "9 · 9 = 81. Znamienka sú rôzne, výsledok má mínus: −81."
+    },
+    {
+     "typ": "text",
+     "otazka": "9 · (−8) = ?",
+     "odpoved": "-72",
+     "napoveda": "Rovnaké znamienka dajú plus, rôzne znamienka dajú mínus.",
+     "vysvetlenie": "9 · 8 = 72. Znamienka sú rôzne, výsledok má mínus: −72."
+    },
+    {
+     "typ": "text",
+     "otazka": "(−9) · (−2) = ?",
+     "odpoved": "18",
+     "napoveda": "Rovnaké znamienka dajú plus, rôzne znamienka dajú mínus.",
+     "vysvetlenie": "9 · 2 = 18. Znamienka sú rovnaké, výsledok má plus: 18."
+    },
+    {
+     "typ": "text",
+     "otazka": "(−8) · 3 = ?",
+     "odpoved": "-24",
+     "napoveda": "Rovnaké znamienka dajú plus, rôzne znamienka dajú mínus.",
+     "vysvetlenie": "8 · 3 = 24. Znamienka sú rôzne, výsledok má mínus: −24."
+    },
+    {
+     "typ": "text",
+     "otazka": "(−7) · (−3) = ?",
+     "odpoved": "21",
+     "napoveda": "Rovnaké znamienka dajú plus, rôzne znamienka dajú mínus.",
+     "vysvetlenie": "7 · 3 = 21. Znamienka sú rovnaké, výsledok má plus: 21."
+    },
+    {
+     "typ": "text",
+     "otazka": "12 · (−11) = ?",
+     "odpoved": "-132",
+     "napoveda": "Rovnaké znamienka dajú plus, rôzne znamienka dajú mínus.",
+     "vysvetlenie": "12 · 11 = 132. Znamienka sú rôzne, výsledok má mínus: −132."
+    },
+    {
+     "typ": "text",
+     "otazka": "(−11) · (−10) = ?",
+     "odpoved": "110",
+     "napoveda": "Rovnaké znamienka dajú plus, rôzne znamienka dajú mínus.",
+     "vysvetlenie": "11 · 10 = 110. Znamienka sú rovnaké, výsledok má plus: 110."
+    },
+    {
+     "typ": "text",
+     "otazka": "(−9) · (−4) = ?",
+     "odpoved": "36",
+     "napoveda": "Rovnaké znamienka dajú plus, rôzne znamienka dajú mínus.",
+     "vysvetlenie": "9 · 4 = 36. Znamienka sú rovnaké, výsledok má plus: 36."
+    },
+    {
+     "typ": "text",
+     "otazka": "8 · (−4) = ?",
+     "odpoved": "-32",
+     "napoveda": "Rovnaké znamienka dajú plus, rôzne znamienka dajú mínus.",
+     "vysvetlenie": "8 · 4 = 32. Znamienka sú rôzne, výsledok má mínus: −32."
+    },
+    {
+     "typ": "text",
+     "otazka": "(−70) : 7 = ?",
+     "odpoved": "-10",
+     "napoveda": "Rovnaké znamienka dajú plus, rôzne znamienka dajú mínus.",
+     "vysvetlenie": "70 : 7 = 10. Znamienka sú rôzne, výsledok je −10."
+    },
+    {
+     "typ": "text",
+     "otazka": "(−60) : (−6) = ?",
+     "odpoved": "10",
+     "napoveda": "Rovnaké znamienka dajú plus, rôzne znamienka dajú mínus.",
+     "vysvetlenie": "60 : 6 = 10. Znamienka sú rovnaké, výsledok je 10."
+    },
+    {
+     "typ": "text",
+     "otazka": "(−21) : 3 = ?",
+     "odpoved": "-7",
+     "napoveda": "Rovnaké znamienka dajú plus, rôzne znamienka dajú mínus.",
+     "vysvetlenie": "21 : 3 = 7. Znamienka sú rôzne, výsledok je −7."
+    },
+    {
+     "typ": "text",
+     "otazka": "14 : (−2) = ?",
+     "odpoved": "-7",
+     "napoveda": "Rovnaké znamienka dajú plus, rôzne znamienka dajú mínus.",
+     "vysvetlenie": "14 : 2 = 7. Znamienka sú rôzne, výsledok je −7."
+    },
+    {
+     "typ": "text",
+     "otazka": "(−42) : (−6) = ?",
+     "odpoved": "7",
+     "napoveda": "Rovnaké znamienka dajú plus, rôzne znamienka dajú mínus.",
+     "vysvetlenie": "42 : 6 = 7. Znamienka sú rovnaké, výsledok je 7."
+    },
+    {
+     "typ": "text",
+     "otazka": "(−64) : 8 = ?",
+     "odpoved": "-8",
+     "napoveda": "Rovnaké znamienka dajú plus, rôzne znamienka dajú mínus.",
+     "vysvetlenie": "64 : 8 = 8. Znamienka sú rôzne, výsledok je −8."
+    },
+    {
+     "typ": "text",
+     "otazka": "(−64) : (−8) = ?",
+     "odpoved": "8",
+     "napoveda": "Rovnaké znamienka dajú plus, rôzne znamienka dajú mínus.",
+     "vysvetlenie": "64 : 8 = 8. Znamienka sú rovnaké, výsledok je 8."
+    },
+    {
+     "typ": "text",
+     "otazka": "20 : (−5) = ?",
+     "odpoved": "-4",
+     "napoveda": "Rovnaké znamienka dajú plus, rôzne znamienka dajú mínus.",
+     "vysvetlenie": "20 : 5 = 4. Znamienka sú rôzne, výsledok je −4."
+    },
+    {
+     "typ": "text",
+     "otazka": "12 : (−2) = ?",
+     "odpoved": "-6",
+     "napoveda": "Rovnaké znamienka dajú plus, rôzne znamienka dajú mínus.",
+     "vysvetlenie": "12 : 2 = 6. Znamienka sú rôzne, výsledok je −6."
+    },
+    {
+     "typ": "text",
+     "otazka": "(−56) : (−8) = ?",
+     "odpoved": "7",
+     "napoveda": "Rovnaké znamienka dajú plus, rôzne znamienka dajú mínus.",
+     "vysvetlenie": "56 : 8 = 7. Znamienka sú rovnaké, výsledok je 7."
+    },
+    {
+     "typ": "text",
+     "otazka": "Hladina jazera klesá 6 dní po 7 cm. Aká je celková zmena hladiny (v cm)?",
+     "odpoved": "-42",
+     "napoveda": "Klesanie zapíš ako záporné číslo a vynásob počtom dní.",
+     "vysvetlenie": "Každý deň je zmena −7 cm, za 6 dní 6 · (−7) = −42 cm."
+    },
+    {
+     "typ": "text",
+     "otazka": "Hladina jazera klesá 5 dní po 4 cm. Aká je celková zmena hladiny (v cm)?",
+     "odpoved": "-20",
+     "napoveda": "Klesanie zapíš ako záporné číslo a vynásob počtom dní.",
+     "vysvetlenie": "Každý deň je zmena −4 cm, za 5 dní 5 · (−4) = −20 cm."
+    },
+    {
+     "typ": "text",
+     "otazka": "Hladina jazera klesá 8 dní po 3 cm. Aká je celková zmena hladiny (v cm)?",
+     "odpoved": "-24",
+     "napoveda": "Klesanie zapíš ako záporné číslo a vynásob počtom dní.",
+     "vysvetlenie": "Každý deň je zmena −3 cm, za 8 dní 8 · (−3) = −24 cm."
+    },
+    {
+     "typ": "text",
+     "otazka": "Hladina jazera klesá 4 dní po 9 cm. Aká je celková zmena hladiny (v cm)?",
+     "odpoved": "-36",
+     "napoveda": "Klesanie zapíš ako záporné číslo a vynásob počtom dní.",
+     "vysvetlenie": "Každý deň je zmena −9 cm, za 4 dní 4 · (−9) = −36 cm."
+    },
+    {
+     "typ": "text",
+     "otazka": "Hladina jazera klesá 7 dní po 5 cm. Aká je celková zmena hladiny (v cm)?",
+     "odpoved": "-35",
+     "napoveda": "Klesanie zapíš ako záporné číslo a vynásob počtom dní.",
+     "vysvetlenie": "Každý deň je zmena −5 cm, za 7 dní 7 · (−5) = −35 cm."
+    }
+   ],
+   "pocet": 4
   },
   {
    "id": 9,
    "postava": "pavol",
    "ciel": "Dielňa (vľavo, tretí rad)",
    "ciastkovy_ciel": "Kombinované výrazy",
-   "uvod": "V skrinke Stratené veci mám známku s písmenom G. Skrinka sa otvára číselným kódom a ja som ho zabudol. Kód je hodnota výrazu:",
-   "kroky": [
-    {
-     "typ": "text",
-     "otazka": "−5 · (−4) − 3 · (−2 + 8) : (−3) = ?",
-     "odpoved": "26",
-     "napoveda": "Najprv zátvorka, potom násobenie a delenie zľava doprava. Vyjde 20 − (−6)."
-    }
-   ],
+   "uvod": "V skrinke Stratené veci mám známku s písmenom G. Skrinka sa otvára kódom a ja som ho zabudol. Kód získame z príkladov:",
    "stopa": "Je to Gabrielova známka! Na rube je vyryté slovo JAZERO. Pes vraj pokračoval k zastávke.",
    "zapisnik": {
     "kde": "Dielňa",
     "kto": "Pavol",
     "co": "Známka G, na rube JAZERO. Pes šiel k zastávke."
-   }
+   },
+   "otazky": [
+    {
+     "typ": "text",
+     "otazka": "6 · 4 − 2 · (−7 + 2) : 2 = ?",
+     "odpoved": "29",
+     "napoveda": "Najprv zátvorka, potom násobenie a delenie zľava doprava, nakoniec odčítanie.",
+     "vysvetlenie": "Zátvorka: −7 + 2 = −5. Násobenie: 6 · 4 = 24 a 2 · (−5) = −10. Delenie: −10 : 2 = −5. Nakoniec 24 − (−5) = 29."
+    },
+    {
+     "typ": "text",
+     "otazka": "(−6) · (−5) − 4 · (5 + 3) : 2 = ?",
+     "odpoved": "14",
+     "napoveda": "Najprv zátvorka, potom násobenie a delenie zľava doprava, nakoniec odčítanie.",
+     "vysvetlenie": "Zátvorka: 5 + 3 = 8. Násobenie: (−6) · (−5) = 30 a 4 · 8 = 32. Delenie: 32 : 2 = 16. Nakoniec 30 − 16 = 14."
+    },
+    {
+     "typ": "text",
+     "otazka": "(−3) · 2 − 3 · (5 + 5) : 3 = ?",
+     "odpoved": "-16",
+     "napoveda": "Najprv zátvorka, potom násobenie a delenie zľava doprava, nakoniec odčítanie.",
+     "vysvetlenie": "Zátvorka: 5 + 5 = 10. Násobenie: (−3) · 2 = −6 a 3 · 10 = 30. Delenie: 30 : 3 = 10. Nakoniec −6 − 10 = −16."
+    },
+    {
+     "typ": "text",
+     "otazka": "(−2) · (−3) − 3 · (−9 + 3) : (−2) = ?",
+     "odpoved": "-3",
+     "napoveda": "Najprv zátvorka, potom násobenie a delenie zľava doprava, nakoniec odčítanie.",
+     "vysvetlenie": "Zátvorka: −9 + 3 = −6. Násobenie: (−2) · (−3) = 6 a 3 · (−6) = −18. Delenie: −18 : (−2) = 9. Nakoniec 6 − 9 = −3."
+    },
+    {
+     "typ": "text",
+     "otazka": "(−6) · (−6) − 3 · (−1 + 5) : 3 = ?",
+     "odpoved": "32",
+     "napoveda": "Najprv zátvorka, potom násobenie a delenie zľava doprava, nakoniec odčítanie.",
+     "vysvetlenie": "Zátvorka: −1 + 5 = 4. Násobenie: (−6) · (−6) = 36 a 3 · 4 = 12. Delenie: 12 : 3 = 4. Nakoniec 36 − 4 = 32."
+    },
+    {
+     "typ": "text",
+     "otazka": "(−5) · (−2) − 4 · (0 + 4) : (−2) = ?",
+     "odpoved": "18",
+     "napoveda": "Najprv zátvorka, potom násobenie a delenie zľava doprava, nakoniec odčítanie.",
+     "vysvetlenie": "Zátvorka: 0 + 4 = 4. Násobenie: (−5) · (−2) = 10 a 4 · 4 = 16. Delenie: 16 : (−2) = −8. Nakoniec 10 − (−8) = 18."
+    },
+    {
+     "typ": "text",
+     "otazka": "(−2) · 6 − 4 · (0 + 4) : 2 = ?",
+     "odpoved": "-20",
+     "napoveda": "Najprv zátvorka, potom násobenie a delenie zľava doprava, nakoniec odčítanie.",
+     "vysvetlenie": "Zátvorka: 0 + 4 = 4. Násobenie: (−2) · 6 = −12 a 4 · 4 = 16. Delenie: 16 : 2 = 8. Nakoniec −12 − 8 = −20."
+    },
+    {
+     "typ": "text",
+     "otazka": "(−5) · (−6) − 4 · (−9 + 8) : (−4) = ?",
+     "odpoved": "29",
+     "napoveda": "Najprv zátvorka, potom násobenie a delenie zľava doprava, nakoniec odčítanie.",
+     "vysvetlenie": "Zátvorka: −9 + 8 = −1. Násobenie: (−5) · (−6) = 30 a 4 · (−1) = −4. Delenie: −4 : (−4) = 1. Nakoniec 30 − 1 = 29."
+    },
+    {
+     "typ": "text",
+     "otazka": "2 · 2 − 2 · (−6 + 9) : 2 = ?",
+     "odpoved": "1",
+     "napoveda": "Najprv zátvorka, potom násobenie a delenie zľava doprava, nakoniec odčítanie.",
+     "vysvetlenie": "Zátvorka: −6 + 9 = 3. Násobenie: 2 · 2 = 4 a 2 · 3 = 6. Delenie: 6 : 2 = 3. Nakoniec 4 − 3 = 1."
+    },
+    {
+     "typ": "text",
+     "otazka": "3 · 6 − 3 · (−7 + 3) : (−4) = ?",
+     "odpoved": "15",
+     "napoveda": "Najprv zátvorka, potom násobenie a delenie zľava doprava, nakoniec odčítanie.",
+     "vysvetlenie": "Zátvorka: −7 + 3 = −4. Násobenie: 3 · 6 = 18 a 3 · (−4) = −12. Delenie: −12 : (−4) = 3. Nakoniec 18 − 3 = 15."
+    },
+    {
+     "typ": "text",
+     "otazka": "2 · (−5) − 3 · (−7 + 10) : 3 = ?",
+     "odpoved": "-13",
+     "napoveda": "Najprv zátvorka, potom násobenie a delenie zľava doprava, nakoniec odčítanie.",
+     "vysvetlenie": "Zátvorka: −7 + 10 = 3. Násobenie: 2 · (−5) = −10 a 3 · 3 = 9. Delenie: 9 : 3 = 3. Nakoniec −10 − 3 = −13."
+    },
+    {
+     "typ": "text",
+     "otazka": "(−4) · 4 − 2 · (5 + 2) : 2 = ?",
+     "odpoved": "-23",
+     "napoveda": "Najprv zátvorka, potom násobenie a delenie zľava doprava, nakoniec odčítanie.",
+     "vysvetlenie": "Zátvorka: 5 + 2 = 7. Násobenie: (−4) · 4 = −16 a 2 · 7 = 14. Delenie: 14 : 2 = 7. Nakoniec −16 − 7 = −23."
+    },
+    {
+     "typ": "text",
+     "otazka": "(−3) · (−3) − 2 · (4 + 2) : (−2) = ?",
+     "odpoved": "15",
+     "napoveda": "Najprv zátvorka, potom násobenie a delenie zľava doprava, nakoniec odčítanie.",
+     "vysvetlenie": "Zátvorka: 4 + 2 = 6. Násobenie: (−3) · (−3) = 9 a 2 · 6 = 12. Delenie: 12 : (−2) = −6. Nakoniec 9 − (−6) = 15."
+    },
+    {
+     "typ": "text",
+     "otazka": "(−6) · 6 − 3 · (−1 + 3) : (−3) = ?",
+     "odpoved": "-34",
+     "napoveda": "Najprv zátvorka, potom násobenie a delenie zľava doprava, nakoniec odčítanie.",
+     "vysvetlenie": "Zátvorka: −1 + 3 = 2. Násobenie: (−6) · 6 = −36 a 3 · 2 = 6. Delenie: 6 : (−3) = −2. Nakoniec −36 − (−2) = −34."
+    },
+    {
+     "typ": "text",
+     "otazka": "6 · 6 − 4 · (−1 + 3) : (−4) = ?",
+     "odpoved": "38",
+     "napoveda": "Najprv zátvorka, potom násobenie a delenie zľava doprava, nakoniec odčítanie.",
+     "vysvetlenie": "Zátvorka: −1 + 3 = 2. Násobenie: 6 · 6 = 36 a 4 · 2 = 8. Delenie: 8 : (−4) = −2. Nakoniec 36 − (−2) = 38."
+    },
+    {
+     "typ": "text",
+     "otazka": "(−5) · 6 − 2 · (−8 + 5) : (−3) = ?",
+     "odpoved": "-32",
+     "napoveda": "Najprv zátvorka, potom násobenie a delenie zľava doprava, nakoniec odčítanie.",
+     "vysvetlenie": "Zátvorka: −8 + 5 = −3. Násobenie: (−5) · 6 = −30 a 2 · (−3) = −6. Delenie: −6 : (−3) = 2. Nakoniec −30 − 2 = −32."
+    },
+    {
+     "typ": "text",
+     "otazka": "5 · (−5) − 3 · (4 + 4) : (−3) = ?",
+     "odpoved": "-17",
+     "napoveda": "Najprv zátvorka, potom násobenie a delenie zľava doprava, nakoniec odčítanie.",
+     "vysvetlenie": "Zátvorka: 4 + 4 = 8. Násobenie: 5 · (−5) = −25 a 3 · 8 = 24. Delenie: 24 : (−3) = −8. Nakoniec −25 − (−8) = −17."
+    },
+    {
+     "typ": "text",
+     "otazka": "3 · 3 − 2 · (−6 + 3) : (−3) = ?",
+     "odpoved": "7",
+     "napoveda": "Najprv zátvorka, potom násobenie a delenie zľava doprava, nakoniec odčítanie.",
+     "vysvetlenie": "Zátvorka: −6 + 3 = −3. Násobenie: 3 · 3 = 9 a 2 · (−3) = −6. Delenie: −6 : (−3) = 2. Nakoniec 9 − 2 = 7."
+    },
+    {
+     "typ": "text",
+     "otazka": "(−2) · (−2) − 3 · (−8 + 2) : 3 = ?",
+     "odpoved": "10",
+     "napoveda": "Najprv zátvorka, potom násobenie a delenie zľava doprava, nakoniec odčítanie.",
+     "vysvetlenie": "Zátvorka: −8 + 2 = −6. Násobenie: (−2) · (−2) = 4 a 3 · (−6) = −18. Delenie: −18 : 3 = −6. Nakoniec 4 − (−6) = 10."
+    },
+    {
+     "typ": "text",
+     "otazka": "(−4) · (−3) − 2 · (−5 + 10) : (−2) = ?",
+     "odpoved": "17",
+     "napoveda": "Najprv zátvorka, potom násobenie a delenie zľava doprava, nakoniec odčítanie.",
+     "vysvetlenie": "Zátvorka: −5 + 10 = 5. Násobenie: (−4) · (−3) = 12 a 2 · 5 = 10. Delenie: 10 : (−2) = −5. Nakoniec 12 − (−5) = 17."
+    },
+    {
+     "typ": "text",
+     "otazka": "(−4) · 4 − 4 · (4 + 5) : (−3) = ?",
+     "odpoved": "-4",
+     "napoveda": "Najprv zátvorka, potom násobenie a delenie zľava doprava, nakoniec odčítanie.",
+     "vysvetlenie": "Zátvorka: 4 + 5 = 9. Násobenie: (−4) · 4 = −16 a 4 · 9 = 36. Delenie: 36 : (−3) = −12. Nakoniec −16 − (−12) = −4."
+    },
+    {
+     "typ": "text",
+     "otazka": "(−4) · 2 − 3 · (−8 + 4) : 2 = ?",
+     "odpoved": "-2",
+     "napoveda": "Najprv zátvorka, potom násobenie a delenie zľava doprava, nakoniec odčítanie.",
+     "vysvetlenie": "Zátvorka: −8 + 4 = −4. Násobenie: (−4) · 2 = −8 a 3 · (−4) = −12. Delenie: −12 : 2 = −6. Nakoniec −8 − (−6) = −2."
+    }
+   ],
+   "pocet": 2
   },
   {
    "id": 10,
@@ -813,26 +2436,169 @@
    "ciel": "Zastávka v parku (vľavo dole)",
    "ciastkovy_ciel": "Slovná úloha: teplota",
    "uvod": "Ráno som tu videl psa. Pomôž mi zapísať teploty do denníka, nech to mám v poriadku.",
-   "kroky": [
-    {
-     "typ": "text",
-     "otazka": "Ráno bolo −3 °C, do obeda teplota stúpla o 8 °C. Koľko bolo na obed?",
-     "odpoved": "5",
-     "napoveda": "−3 + 8 = ?"
-    },
-    {
-     "typ": "text",
-     "otazka": "Do polnoci teplota klesla o 11 °C. Aká bola teplota o polnoci?",
-     "odpoved": "-6",
-     "napoveda": "Od obednej teploty odčítaj 11."
-    }
-   ],
    "stopa": "Gabriel ráno čakal na lavičke na konci linky. Potom zacítil ryby a utekal k prístavu.",
    "zapisnik": {
     "kde": "Zastávka",
     "kto": "Karol",
     "co": "Čakal na lavičke, zacítil ryby, bežal k prístavu."
-   }
+   },
+   "otazky": [
+    {
+     "typ": "text",
+     "otazka": "Ráno bolo 0 °C, do obeda teplota stúpla o 3 °C a do polnoci klesla o 11 °C. Aká bola teplota o polnoci (v °C)?",
+     "odpoved": "-8",
+     "napoveda": "Stúpla = pripočítaj, klesla = odčítaj.",
+     "vysvetlenie": "0 + 3 = 3, potom 3 − 11 = −8 °C."
+    },
+    {
+     "typ": "text",
+     "otazka": "Ráno bolo −2 °C, do obeda teplota stúpla o 12 °C a do polnoci klesla o 5 °C. Aká bola teplota o polnoci (v °C)?",
+     "odpoved": "5",
+     "napoveda": "Stúpla = pripočítaj, klesla = odčítaj.",
+     "vysvetlenie": "−2 + 12 = 10, potom 10 − 5 = 5 °C."
+    },
+    {
+     "typ": "text",
+     "otazka": "Ráno bolo −6 °C, do obeda teplota stúpla o 10 °C a do polnoci klesla o 12 °C. Aká bola teplota o polnoci (v °C)?",
+     "odpoved": "-8",
+     "napoveda": "Stúpla = pripočítaj, klesla = odčítaj.",
+     "vysvetlenie": "−6 + 10 = 4, potom 4 − 12 = −8 °C."
+    },
+    {
+     "typ": "text",
+     "otazka": "Ráno bolo −5 °C, do obeda teplota stúpla o 5 °C a do polnoci klesla o 5 °C. Aká bola teplota o polnoci (v °C)?",
+     "odpoved": "-5",
+     "napoveda": "Stúpla = pripočítaj, klesla = odčítaj.",
+     "vysvetlenie": "−5 + 5 = 0, potom 0 − 5 = −5 °C."
+    },
+    {
+     "typ": "text",
+     "otazka": "Ráno bolo −1 °C, do obeda teplota stúpla o 10 °C a do polnoci klesla o 10 °C. Aká bola teplota o polnoci (v °C)?",
+     "odpoved": "-1",
+     "napoveda": "Stúpla = pripočítaj, klesla = odčítaj.",
+     "vysvetlenie": "−1 + 10 = 9, potom 9 − 10 = −1 °C."
+    },
+    {
+     "typ": "text",
+     "otazka": "Ráno bolo −8 °C, do obeda teplota stúpla o 6 °C a do polnoci klesla o 16 °C. Aká bola teplota o polnoci (v °C)?",
+     "odpoved": "-18",
+     "napoveda": "Stúpla = pripočítaj, klesla = odčítaj.",
+     "vysvetlenie": "−8 + 6 = −2, potom −2 − 16 = −18 °C."
+    },
+    {
+     "typ": "text",
+     "otazka": "Ráno bolo −4 °C, do obeda teplota stúpla o 3 °C a do polnoci klesla o 11 °C. Aká bola teplota o polnoci (v °C)?",
+     "odpoved": "-12",
+     "napoveda": "Stúpla = pripočítaj, klesla = odčítaj.",
+     "vysvetlenie": "−4 + 3 = −1, potom −1 − 11 = −12 °C."
+    },
+    {
+     "typ": "text",
+     "otazka": "Ráno bolo −7 °C, do obeda teplota stúpla o 12 °C a do polnoci klesla o 10 °C. Aká bola teplota o polnoci (v °C)?",
+     "odpoved": "-5",
+     "napoveda": "Stúpla = pripočítaj, klesla = odčítaj.",
+     "vysvetlenie": "−7 + 12 = 5, potom 5 − 10 = −5 °C."
+    },
+    {
+     "typ": "text",
+     "otazka": "Ráno bolo −3 °C, do obeda teplota stúpla o 9 °C a do polnoci klesla o 9 °C. Aká bola teplota o polnoci (v °C)?",
+     "odpoved": "-3",
+     "napoveda": "Stúpla = pripočítaj, klesla = odčítaj.",
+     "vysvetlenie": "−3 + 9 = 6, potom 6 − 9 = −3 °C."
+    },
+    {
+     "typ": "text",
+     "otazka": "Ráno bolo 1 °C, do obeda teplota stúpla o 7 °C a do polnoci klesla o 12 °C. Aká bola teplota o polnoci (v °C)?",
+     "odpoved": "-4",
+     "napoveda": "Stúpla = pripočítaj, klesla = odčítaj.",
+     "vysvetlenie": "1 + 7 = 8, potom 8 − 12 = −4 °C."
+    },
+    {
+     "typ": "text",
+     "otazka": "Ráno bolo −7 °C, do obeda teplota stúpla o 7 °C a do polnoci klesla o 15 °C. Aká bola teplota o polnoci (v °C)?",
+     "odpoved": "-15",
+     "napoveda": "Stúpla = pripočítaj, klesla = odčítaj.",
+     "vysvetlenie": "−7 + 7 = 0, potom 0 − 15 = −15 °C."
+    },
+    {
+     "typ": "text",
+     "otazka": "Ráno bolo −4 °C, do obeda teplota stúpla o 5 °C a do polnoci klesla o 12 °C. Aká bola teplota o polnoci (v °C)?",
+     "odpoved": "-11",
+     "napoveda": "Stúpla = pripočítaj, klesla = odčítaj.",
+     "vysvetlenie": "−4 + 5 = 1, potom 1 − 12 = −11 °C."
+    },
+    {
+     "typ": "text",
+     "otazka": "Ráno bolo 3 °C, do obeda teplota stúpla o 6 °C a do polnoci klesla o 12 °C. Aká bola teplota o polnoci (v °C)?",
+     "odpoved": "-3",
+     "napoveda": "Stúpla = pripočítaj, klesla = odčítaj.",
+     "vysvetlenie": "3 + 6 = 9, potom 9 − 12 = −3 °C."
+    },
+    {
+     "typ": "text",
+     "otazka": "Ráno bolo 0 °C, do obeda teplota stúpla o 9 °C a do polnoci klesla o 5 °C. Aká bola teplota o polnoci (v °C)?",
+     "odpoved": "4",
+     "napoveda": "Stúpla = pripočítaj, klesla = odčítaj.",
+     "vysvetlenie": "0 + 9 = 9, potom 9 − 5 = 4 °C."
+    },
+    {
+     "typ": "text",
+     "otazka": "V noci bolo −6 °C, cez deň −6 °C. O koľko stupňov bolo cez deň teplejšie?",
+     "odpoved": "0",
+     "napoveda": "Od dennej teploty odčítaj nočnú.",
+     "vysvetlenie": "−6 − (−6) = −6 + 6 = 0 °C."
+    },
+    {
+     "typ": "text",
+     "otazka": "V noci bolo −12 °C, cez deň −2 °C. O koľko stupňov bolo cez deň teplejšie?",
+     "odpoved": "10",
+     "napoveda": "Od dennej teploty odčítaj nočnú.",
+     "vysvetlenie": "−2 − (−12) = −2 + 12 = 10 °C."
+    },
+    {
+     "typ": "text",
+     "otazka": "V noci bolo −12 °C, cez deň 3 °C. O koľko stupňov bolo cez deň teplejšie?",
+     "odpoved": "15",
+     "napoveda": "Od dennej teploty odčítaj nočnú.",
+     "vysvetlenie": "3 − (−12) = 3 + 12 = 15 °C."
+    },
+    {
+     "typ": "text",
+     "otazka": "V noci bolo −7 °C, cez deň 5 °C. O koľko stupňov bolo cez deň teplejšie?",
+     "odpoved": "12",
+     "napoveda": "Od dennej teploty odčítaj nočnú.",
+     "vysvetlenie": "5 − (−7) = 5 + 7 = 12 °C."
+    },
+    {
+     "typ": "text",
+     "otazka": "V noci bolo −3 °C, cez deň 1 °C. O koľko stupňov bolo cez deň teplejšie?",
+     "odpoved": "4",
+     "napoveda": "Od dennej teploty odčítaj nočnú.",
+     "vysvetlenie": "1 − (−3) = 1 + 3 = 4 °C."
+    },
+    {
+     "typ": "text",
+     "otazka": "V noci bolo −10 °C, cez deň 11 °C. O koľko stupňov bolo cez deň teplejšie?",
+     "odpoved": "21",
+     "napoveda": "Od dennej teploty odčítaj nočnú.",
+     "vysvetlenie": "11 − (−10) = 11 + 10 = 21 °C."
+    },
+    {
+     "typ": "text",
+     "otazka": "V noci bolo −8 °C, cez deň 7 °C. O koľko stupňov bolo cez deň teplejšie?",
+     "odpoved": "15",
+     "napoveda": "Od dennej teploty odčítaj nočnú.",
+     "vysvetlenie": "7 − (−8) = 7 + 8 = 15 °C."
+    },
+    {
+     "typ": "text",
+     "otazka": "V noci bolo −8 °C, cez deň −4 °C. O koľko stupňov bolo cez deň teplejšie?",
+     "odpoved": "4",
+     "napoveda": "Od dennej teploty odčítaj nočnú.",
+     "vysvetlenie": "−4 − (−8) = −4 + 8 = 4 °C."
+    }
+   ],
+   "pocet": 2
   },
   {
    "id": 11,
@@ -840,20 +2606,169 @@
    "ciel": "Rybárska búdka pri jazere",
    "ciastkovy_ciel": "Slovná úloha: hĺbka a bilancia",
    "uvod": "Hnedý pes? Ten mi ráno ukradol rybu, ha! Pomôž mi s hĺbkovou sondou a poviem ti, kam šiel.",
-   "kroky": [
-    {
-     "typ": "text",
-     "otazka": "Sonda je v hĺbke −14 m. Vystúpi o 6 m a potom klesne o 3 m. V akej hĺbke je?",
-     "odpoved": "-11",
-     "napoveda": "Vystúpiť = pripočítať, klesnúť = odčítať: −14 + 6 − 3."
-    }
-   ],
    "stopa": "Dal som mu rybu. Potom preplával zátoku ku člnárni a bežal po brehu na východ.",
    "zapisnik": {
     "kde": "Prístav",
     "kto": "Ondrej",
     "co": "Preplával ku člnárni, bežal po brehu na východ."
-   }
+   },
+   "otazky": [
+    {
+     "typ": "text",
+     "otazka": "Sonda je v hĺbke −22 m. Vystúpi o 9 m a potom klesne o 9 m. V akej hĺbke je (v m)?",
+     "odpoved": "-22",
+     "napoveda": "Vystúpiť = pripočítať, klesnúť = odčítať.",
+     "vysvetlenie": "−22 + 9 − 9 = −22 m."
+    },
+    {
+     "typ": "text",
+     "otazka": "Sonda je v hĺbke −24 m. Vystúpi o 5 m a potom klesne o 4 m. V akej hĺbke je (v m)?",
+     "odpoved": "-23",
+     "napoveda": "Vystúpiť = pripočítať, klesnúť = odčítať.",
+     "vysvetlenie": "−24 + 5 − 4 = −23 m."
+    },
+    {
+     "typ": "text",
+     "otazka": "Sonda je v hĺbke −24 m. Vystúpi o 9 m a potom klesne o 4 m. V akej hĺbke je (v m)?",
+     "odpoved": "-19",
+     "napoveda": "Vystúpiť = pripočítať, klesnúť = odčítať.",
+     "vysvetlenie": "−24 + 9 − 4 = −19 m."
+    },
+    {
+     "typ": "text",
+     "otazka": "Sonda je v hĺbke −11 m. Vystúpi o 9 m a potom klesne o 6 m. V akej hĺbke je (v m)?",
+     "odpoved": "-8",
+     "napoveda": "Vystúpiť = pripočítať, klesnúť = odčítať.",
+     "vysvetlenie": "−11 + 9 − 6 = −8 m."
+    },
+    {
+     "typ": "text",
+     "otazka": "Sonda je v hĺbke −12 m. Vystúpi o 3 m a potom klesne o 2 m. V akej hĺbke je (v m)?",
+     "odpoved": "-11",
+     "napoveda": "Vystúpiť = pripočítať, klesnúť = odčítať.",
+     "vysvetlenie": "−12 + 3 − 2 = −11 m."
+    },
+    {
+     "typ": "text",
+     "otazka": "Sonda je v hĺbke −27 m. Vystúpi o 8 m a potom klesne o 9 m. V akej hĺbke je (v m)?",
+     "odpoved": "-28",
+     "napoveda": "Vystúpiť = pripočítať, klesnúť = odčítať.",
+     "vysvetlenie": "−27 + 8 − 9 = −28 m."
+    },
+    {
+     "typ": "text",
+     "otazka": "Sonda je v hĺbke −28 m. Vystúpi o 4 m a potom klesne o 2 m. V akej hĺbke je (v m)?",
+     "odpoved": "-26",
+     "napoveda": "Vystúpiť = pripočítať, klesnúť = odčítať.",
+     "vysvetlenie": "−28 + 4 − 2 = −26 m."
+    },
+    {
+     "typ": "text",
+     "otazka": "Sonda je v hĺbke −24 m. Vystúpi o 3 m a potom klesne o 2 m. V akej hĺbke je (v m)?",
+     "odpoved": "-23",
+     "napoveda": "Vystúpiť = pripočítať, klesnúť = odčítať.",
+     "vysvetlenie": "−24 + 3 − 2 = −23 m."
+    },
+    {
+     "typ": "text",
+     "otazka": "Sonda je v hĺbke −9 m. Vystúpi o 5 m a potom klesne o 5 m. V akej hĺbke je (v m)?",
+     "odpoved": "-9",
+     "napoveda": "Vystúpiť = pripočítať, klesnúť = odčítať.",
+     "vysvetlenie": "−9 + 5 − 5 = −9 m."
+    },
+    {
+     "typ": "text",
+     "otazka": "Sonda je v hĺbke −27 m. Vystúpi o 2 m a potom klesne o 9 m. V akej hĺbke je (v m)?",
+     "odpoved": "-34",
+     "napoveda": "Vystúpiť = pripočítať, klesnúť = odčítať.",
+     "vysvetlenie": "−27 + 2 − 9 = −34 m."
+    },
+    {
+     "typ": "text",
+     "otazka": "Sonda je v hĺbke −18 m. Vystúpi o 9 m a potom klesne o 5 m. V akej hĺbke je (v m)?",
+     "odpoved": "-14",
+     "napoveda": "Vystúpiť = pripočítať, klesnúť = odčítať.",
+     "vysvetlenie": "−18 + 9 − 5 = −14 m."
+    },
+    {
+     "typ": "text",
+     "otazka": "Sonda je v hĺbke −24 m. Vystúpi o 5 m a potom klesne o 6 m. V akej hĺbke je (v m)?",
+     "odpoved": "-25",
+     "napoveda": "Vystúpiť = pripočítať, klesnúť = odčítať.",
+     "vysvetlenie": "−24 + 5 − 6 = −25 m."
+    },
+    {
+     "typ": "text",
+     "otazka": "Rybár mal na účte −9 €. Predal ryby za 10 € a kúpil sieť za 52 €. Koľko má teraz na účte (v €)?",
+     "odpoved": "-51",
+     "napoveda": "Príjem pripočítaj, výdavok odčítaj.",
+     "vysvetlenie": "−9 + 10 − 52 = −51 €."
+    },
+    {
+     "typ": "text",
+     "otazka": "Rybár mal na účte −35 €. Predal ryby za 39 € a kúpil sieť za 51 €. Koľko má teraz na účte (v €)?",
+     "odpoved": "-47",
+     "napoveda": "Príjem pripočítaj, výdavok odčítaj.",
+     "vysvetlenie": "−35 + 39 − 51 = −47 €."
+    },
+    {
+     "typ": "text",
+     "otazka": "Rybár mal na účte −23 €. Predal ryby za 36 € a kúpil sieť za 45 €. Koľko má teraz na účte (v €)?",
+     "odpoved": "-32",
+     "napoveda": "Príjem pripočítaj, výdavok odčítaj.",
+     "vysvetlenie": "−23 + 36 − 45 = −32 €."
+    },
+    {
+     "typ": "text",
+     "otazka": "Rybár mal na účte 19 €. Predal ryby za 15 € a kúpil sieť za 55 €. Koľko má teraz na účte (v €)?",
+     "odpoved": "-21",
+     "napoveda": "Príjem pripočítaj, výdavok odčítaj.",
+     "vysvetlenie": "19 + 15 − 55 = −21 €."
+    },
+    {
+     "typ": "text",
+     "otazka": "Rybár mal na účte −24 €. Predal ryby za 30 € a kúpil sieť za 58 €. Koľko má teraz na účte (v €)?",
+     "odpoved": "-52",
+     "napoveda": "Príjem pripočítaj, výdavok odčítaj.",
+     "vysvetlenie": "−24 + 30 − 58 = −52 €."
+    },
+    {
+     "typ": "text",
+     "otazka": "Rybár mal na účte −26 €. Predal ryby za 42 € a kúpil sieť za 28 €. Koľko má teraz na účte (v €)?",
+     "odpoved": "-12",
+     "napoveda": "Príjem pripočítaj, výdavok odčítaj.",
+     "vysvetlenie": "−26 + 42 − 28 = −12 €."
+    },
+    {
+     "typ": "text",
+     "otazka": "Rybár mal na účte −39 €. Predal ryby za 14 € a kúpil sieť za 46 €. Koľko má teraz na účte (v €)?",
+     "odpoved": "-71",
+     "napoveda": "Príjem pripočítaj, výdavok odčítaj.",
+     "vysvetlenie": "−39 + 14 − 46 = −71 €."
+    },
+    {
+     "typ": "text",
+     "otazka": "Rybár mal na účte 9 €. Predal ryby za 16 € a kúpil sieť za 35 €. Koľko má teraz na účte (v €)?",
+     "odpoved": "-10",
+     "napoveda": "Príjem pripočítaj, výdavok odčítaj.",
+     "vysvetlenie": "9 + 16 − 35 = −10 €."
+    },
+    {
+     "typ": "text",
+     "otazka": "Rybár mal na účte −34 €. Predal ryby za 28 € a kúpil sieť za 34 €. Koľko má teraz na účte (v €)?",
+     "odpoved": "-40",
+     "napoveda": "Príjem pripočítaj, výdavok odčítaj.",
+     "vysvetlenie": "−34 + 28 − 34 = −40 €."
+    },
+    {
+     "typ": "text",
+     "otazka": "Rybár mal na účte −36 €. Predal ryby za 11 € a kúpil sieť za 64 €. Koľko má teraz na účte (v €)?",
+     "odpoved": "-89",
+     "napoveda": "Príjem pripočítaj, výdavok odčítaj.",
+     "vysvetlenie": "−36 + 11 − 64 = −89 €."
+    }
+   ],
+   "pocet": 2
   }
  ],
  "vedlajsie": [
@@ -862,23 +2777,166 @@
    "postava": "jozef",
    "odomkne": 0,
    "nazov": "Denník teplôt",
-   "uvod": "Mladý, píšem si denník teplôt. Pomôžeš starému človeku? Päť dní: −2, −5, +1, −4, −3.",
-   "kroky": [
+   "uvod": "Mladý, píšem si denník teplôt. Pomôžeš starému človeku s počítaním?",
+   "odmena": "Dedko ti dal svoju starú píšťalku. Vraj na ňu počúvne každý pes.",
+   "flag": "pistalka",
+   "otazky": [
     {
      "typ": "text",
-     "otazka": "Aká bola najnižšia teplota?",
-     "odpoved": "-5",
-     "napoveda": "Najnižšia je tá s najväčším číslom za mínusom."
+     "otazka": "Denník teplôt: −7, −3, 2, −3, 1. Aká bola najnižšia teplota?",
+     "odpoved": "-7",
+     "napoveda": "Najnižšia je tá, ktorá leží na osi najviac vľavo.",
+     "vysvetlenie": "Najviac vľavo z čísel −7, −3, 2, −3, 1 je −7."
     },
     {
      "typ": "text",
-     "otazka": "O koľko stupňov bola najvyššia teplota vyššia ako najnižšia?",
+     "otazka": "Denník teplôt: −5, −2, 4, −6, 3. Aká bola najvyššia teplota?",
+     "odpoved": "4",
+     "napoveda": "Najvyššia je tá, ktorá leží na osi najviac vpravo.",
+     "vysvetlenie": "Najviac vpravo z čísel −5, −2, 4, −6, 3 je 4."
+    },
+    {
+     "typ": "text",
+     "otazka": "Denník teplôt: −2, 3, −1, −7, −1. O koľko bola najvyššia teplota vyššia ako najnižšia?",
+     "odpoved": "10",
+     "napoveda": "Najvyššiu teplotu zmenši o najnižšiu.",
+     "vysvetlenie": "Najvyššia je 3, najnižšia −7: 3 − (−7) = 10."
+    },
+    {
+     "typ": "text",
+     "otazka": "Denník teplôt: −1, −6, 3, −9, −9. Aká bola najnižšia teplota?",
+     "odpoved": "-9",
+     "napoveda": "Najnižšia je tá, ktorá leží na osi najviac vľavo.",
+     "vysvetlenie": "Najviac vľavo z čísel −1, −6, 3, −9, −9 je −9."
+    },
+    {
+     "typ": "text",
+     "otazka": "Denník teplôt: −4, 0, −3, −8, −7. Aká bola najvyššia teplota?",
+     "odpoved": "0",
+     "napoveda": "Najvyššia je tá, ktorá leží na osi najviac vpravo.",
+     "vysvetlenie": "Najviac vpravo z čísel −4, 0, −3, −8, −7 je 0."
+    },
+    {
+     "typ": "text",
+     "otazka": "Denník teplôt: 3, 3, −6, −6, 2. O koľko bola najvyššia teplota vyššia ako najnižšia?",
+     "odpoved": "9",
+     "napoveda": "Najvyššiu teplotu zmenši o najnižšiu.",
+     "vysvetlenie": "Najvyššia je 3, najnižšia −6: 3 − (−6) = 9."
+    },
+    {
+     "typ": "text",
+     "otazka": "Denník teplôt: −9, −3, 2, 3, −3. Aká bola najnižšia teplota?",
+     "odpoved": "-9",
+     "napoveda": "Najnižšia je tá, ktorá leží na osi najviac vľavo.",
+     "vysvetlenie": "Najviac vľavo z čísel −9, −3, 2, 3, −3 je −9."
+    },
+    {
+     "typ": "text",
+     "otazka": "Denník teplôt: 0, −2, −9, −4, −1. Aká bola najvyššia teplota?",
+     "odpoved": "0",
+     "napoveda": "Najvyššia je tá, ktorá leží na osi najviac vpravo.",
+     "vysvetlenie": "Najviac vpravo z čísel 0, −2, −9, −4, −1 je 0."
+    },
+    {
+     "typ": "text",
+     "otazka": "Denník teplôt: −2, 2, −8, 1, −4. O koľko bola najvyššia teplota vyššia ako najnižšia?",
+     "odpoved": "10",
+     "napoveda": "Najvyššiu teplotu zmenši o najnižšiu.",
+     "vysvetlenie": "Najvyššia je 2, najnižšia −8: 2 − (−8) = 10."
+    },
+    {
+     "typ": "text",
+     "otazka": "Denník teplôt: −9, −7, 2, 4, −8. Aká bola najnižšia teplota?",
+     "odpoved": "-9",
+     "napoveda": "Najnižšia je tá, ktorá leží na osi najviac vľavo.",
+     "vysvetlenie": "Najviac vľavo z čísel −9, −7, 2, 4, −8 je −9."
+    },
+    {
+     "typ": "text",
+     "otazka": "Denník teplôt: −8, 3, −9, −2, −7. Aká bola najvyššia teplota?",
+     "odpoved": "3",
+     "napoveda": "Najvyššia je tá, ktorá leží na osi najviac vpravo.",
+     "vysvetlenie": "Najviac vpravo z čísel −8, 3, −9, −2, −7 je 3."
+    },
+    {
+     "typ": "text",
+     "otazka": "Denník teplôt: −1, 2, −4, −3, −2. O koľko bola najvyššia teplota vyššia ako najnižšia?",
      "odpoved": "6",
-     "napoveda": "Najvyššia je +1. Rozdiel: 1 − (−5)."
+     "napoveda": "Najvyššiu teplotu zmenši o najnižšiu.",
+     "vysvetlenie": "Najvyššia je 2, najnižšia −4: 2 − (−4) = 6."
+    },
+    {
+     "typ": "text",
+     "otazka": "Denník teplôt: −7, −7, 1, −9, −2. Aká bola najnižšia teplota?",
+     "odpoved": "-9",
+     "napoveda": "Najnižšia je tá, ktorá leží na osi najviac vľavo.",
+     "vysvetlenie": "Najviac vľavo z čísel −7, −7, 1, −9, −2 je −9."
+    },
+    {
+     "typ": "text",
+     "otazka": "Denník teplôt: 4, 4, −6, −8, 3. Aká bola najvyššia teplota?",
+     "odpoved": "4",
+     "napoveda": "Najvyššia je tá, ktorá leží na osi najviac vpravo.",
+     "vysvetlenie": "Najviac vpravo z čísel 4, 4, −6, −8, 3 je 4."
+    },
+    {
+     "typ": "text",
+     "otazka": "Denník teplôt: −6, −6, 1, 3, 1. O koľko bola najvyššia teplota vyššia ako najnižšia?",
+     "odpoved": "9",
+     "napoveda": "Najvyššiu teplotu zmenši o najnižšiu.",
+     "vysvetlenie": "Najvyššia je 3, najnižšia −6: 3 − (−6) = 9."
+    },
+    {
+     "typ": "text",
+     "otazka": "Denník teplôt: 3, 3, 0, 2, −8. Aká bola najnižšia teplota?",
+     "odpoved": "-8",
+     "napoveda": "Najnižšia je tá, ktorá leží na osi najviac vľavo.",
+     "vysvetlenie": "Najviac vľavo z čísel 3, 3, 0, 2, −8 je −8."
+    },
+    {
+     "typ": "text",
+     "otazka": "Denník teplôt: −8, −1, −2, −1, 4. Aká bola najvyššia teplota?",
+     "odpoved": "4",
+     "napoveda": "Najvyššia je tá, ktorá leží na osi najviac vpravo.",
+     "vysvetlenie": "Najviac vpravo z čísel −8, −1, −2, −1, 4 je 4."
+    },
+    {
+     "typ": "text",
+     "otazka": "Denník teplôt: −3, −6, −4, −7, −1. O koľko bola najvyššia teplota vyššia ako najnižšia?",
+     "odpoved": "6",
+     "napoveda": "Najvyššiu teplotu zmenši o najnižšiu.",
+     "vysvetlenie": "Najvyššia je −1, najnižšia −7: −1 − (−7) = 6."
+    },
+    {
+     "typ": "text",
+     "otazka": "Denník teplôt: −3, −5, −4, −2, −1. Aká bola najnižšia teplota?",
+     "odpoved": "-5",
+     "napoveda": "Najnižšia je tá, ktorá leží na osi najviac vľavo.",
+     "vysvetlenie": "Najviac vľavo z čísel −3, −5, −4, −2, −1 je −5."
+    },
+    {
+     "typ": "text",
+     "otazka": "Denník teplôt: −3, −4, −2, −3, −5. Aká bola najvyššia teplota?",
+     "odpoved": "-2",
+     "napoveda": "Najvyššia je tá, ktorá leží na osi najviac vpravo.",
+     "vysvetlenie": "Najviac vpravo z čísel −3, −4, −2, −3, −5 je −2."
+    },
+    {
+     "typ": "text",
+     "otazka": "Denník teplôt: −9, 4, −8, −7, 2. O koľko bola najvyššia teplota vyššia ako najnižšia?",
+     "odpoved": "13",
+     "napoveda": "Najvyššiu teplotu zmenši o najnižšiu.",
+     "vysvetlenie": "Najvyššia je 4, najnižšia −9: 4 − (−9) = 13."
+    },
+    {
+     "typ": "text",
+     "otazka": "Denník teplôt: 2, −2, −9, −2, −8. Aká bola najnižšia teplota?",
+     "odpoved": "-9",
+     "napoveda": "Najnižšia je tá, ktorá leží na osi najviac vľavo.",
+     "vysvetlenie": "Najviac vľavo z čísel 2, −2, −9, −2, −8 je −9."
     }
    ],
-   "odmena": "Dedko ti dal svoju starú píšťalku. Vraj na ňu počúvne každý pes.",
-   "flag": "pistalka"
+   "pocet": 2
   },
   {
    "id": "anna",
@@ -886,86 +2944,714 @@
    "odomkne": 6,
    "nazov": "Záhon so súradnicami",
    "rozsirenie": true,
-   "uvod": "Ešte jedna vec, Marek. Chcem zasadiť kvety do záhonu. Stred záhonu je bod (0, 0). Tulipán pôjde na bod (−3, 2), ruža na bod (4, −1).",
-   "kroky": [
+   "uvod": "Ešte jedna vec, Marek. Sadím kvety do záhonu so súradnicami. Stred záhonu je bod (0, 0).",
+   "odmena": "Babka Anna ti dala nápovedu navyše: pri ďalších úlohách uvidíš radu hneď.",
+   "flag": "napoveda",
+   "otazky": [
     {
      "typ": "text",
-     "otazka": "Koľko políčok vodorovne je medzi tulipánom a ružou?",
-     "odpoved": "7",
-     "napoveda": "Rozdiel x-ových súradníc: 4 − (−3)."
+     "otazka": "Tulipán je na bode (−5, −1), ruža na bode (1, 4). Koľko políčok VODOROVNE je medzi nimi?",
+     "odpoved": "6",
+     "napoveda": "Porovnaj x-ové súradnice (prvé čísla).",
+     "vysvetlenie": "1 − (−5) = 6 políčok."
     },
     {
      "typ": "text",
-     "otazka": "A koľko políčok zvislo?",
+     "otazka": "Tulipán je na bode (−3, −2), ruža na bode (6, −4). Koľko políčok ZVISLE je medzi nimi?",
+     "odpoved": "2",
+     "napoveda": "Porovnaj y-ové súradnice (druhé čísla).",
+     "vysvetlenie": "Väčšia y je −2, menšia −4: −2 − (−4) = 2."
+    },
+    {
+     "typ": "text",
+     "otazka": "Tulipán je na bode (−1, 1), ruža na bode (1, −2). Koľko políčok VODOROVNE je medzi nimi?",
+     "odpoved": "2",
+     "napoveda": "Porovnaj x-ové súradnice (prvé čísla).",
+     "vysvetlenie": "1 − (−1) = 2 políčok."
+    },
+    {
+     "typ": "text",
+     "otazka": "Tulipán je na bode (−4, −4), ruža na bode (3, 4). Koľko políčok ZVISLE je medzi nimi?",
+     "odpoved": "8",
+     "napoveda": "Porovnaj y-ové súradnice (druhé čísla).",
+     "vysvetlenie": "Väčšia y je 4, menšia −4: 4 − (−4) = 8."
+    },
+    {
+     "typ": "text",
+     "otazka": "Tulipán je na bode (−5, 4), ruža na bode (6, 1). Koľko políčok VODOROVNE je medzi nimi?",
+     "odpoved": "11",
+     "napoveda": "Porovnaj x-ové súradnice (prvé čísla).",
+     "vysvetlenie": "6 − (−5) = 11 políčok."
+    },
+    {
+     "typ": "text",
+     "otazka": "Tulipán je na bode (−1, −4), ruža na bode (5, −5). Koľko políčok ZVISLE je medzi nimi?",
+     "odpoved": "1",
+     "napoveda": "Porovnaj y-ové súradnice (druhé čísla).",
+     "vysvetlenie": "Väčšia y je −4, menšia −5: −4 − (−5) = 1."
+    },
+    {
+     "typ": "text",
+     "otazka": "Tulipán je na bode (−2, 0), ruža na bode (3, 1). Koľko políčok VODOROVNE je medzi nimi?",
+     "odpoved": "5",
+     "napoveda": "Porovnaj x-ové súradnice (prvé čísla).",
+     "vysvetlenie": "3 − (−2) = 5 políčok."
+    },
+    {
+     "typ": "text",
+     "otazka": "Tulipán je na bode (−5, −2), ruža na bode (1, 4). Koľko políčok ZVISLE je medzi nimi?",
+     "odpoved": "6",
+     "napoveda": "Porovnaj y-ové súradnice (druhé čísla).",
+     "vysvetlenie": "Väčšia y je 4, menšia −2: 4 − (−2) = 6."
+    },
+    {
+     "typ": "text",
+     "otazka": "Tulipán je na bode (−2, 5), ruža na bode (1, 0). Koľko políčok VODOROVNE je medzi nimi?",
      "odpoved": "3",
-     "napoveda": "Rozdiel y-ových súradníc: 2 − (−1)."
+     "napoveda": "Porovnaj x-ové súradnice (prvé čísla).",
+     "vysvetlenie": "1 − (−2) = 3 políčok."
+    },
+    {
+     "typ": "text",
+     "otazka": "Tulipán je na bode (−2, 1), ruža na bode (3, −3). Koľko políčok ZVISLE je medzi nimi?",
+     "odpoved": "4",
+     "napoveda": "Porovnaj y-ové súradnice (druhé čísla).",
+     "vysvetlenie": "Väčšia y je 1, menšia −3: 1 − (−3) = 4."
+    },
+    {
+     "typ": "text",
+     "otazka": "Tulipán je na bode (−3, 0), ruža na bode (6, 3). Koľko políčok VODOROVNE je medzi nimi?",
+     "odpoved": "9",
+     "napoveda": "Porovnaj x-ové súradnice (prvé čísla).",
+     "vysvetlenie": "6 − (−3) = 9 políčok."
+    },
+    {
+     "typ": "text",
+     "otazka": "Tulipán je na bode (−5, 0), ruža na bode (3, −3). Koľko políčok ZVISLE je medzi nimi?",
+     "odpoved": "3",
+     "napoveda": "Porovnaj y-ové súradnice (druhé čísla).",
+     "vysvetlenie": "Väčšia y je 0, menšia −3: 0 − (−3) = 3."
+    },
+    {
+     "typ": "text",
+     "otazka": "Tulipán je na bode (−3, −4), ruža na bode (3, 3). Koľko políčok VODOROVNE je medzi nimi?",
+     "odpoved": "6",
+     "napoveda": "Porovnaj x-ové súradnice (prvé čísla).",
+     "vysvetlenie": "3 − (−3) = 6 políčok."
+    },
+    {
+     "typ": "text",
+     "otazka": "Tulipán je na bode (−6, 2), ruža na bode (3, 3). Koľko políčok ZVISLE je medzi nimi?",
+     "odpoved": "1",
+     "napoveda": "Porovnaj y-ové súradnice (druhé čísla).",
+     "vysvetlenie": "Väčšia y je 3, menšia 2: 3 − 2 = 1."
+    },
+    {
+     "typ": "text",
+     "otazka": "Tulipán je na bode (−4, 4), ruža na bode (4, 1). Koľko políčok VODOROVNE je medzi nimi?",
+     "odpoved": "8",
+     "napoveda": "Porovnaj x-ové súradnice (prvé čísla).",
+     "vysvetlenie": "4 − (−4) = 8 políčok."
+    },
+    {
+     "typ": "text",
+     "otazka": "Tulipán je na bode (−1, −2), ruža na bode (3, 4). Koľko políčok ZVISLE je medzi nimi?",
+     "odpoved": "6",
+     "napoveda": "Porovnaj y-ové súradnice (druhé čísla).",
+     "vysvetlenie": "Väčšia y je 4, menšia −2: 4 − (−2) = 6."
+    },
+    {
+     "typ": "volba",
+     "otazka": "V ktorom kvadrante leží bod (−3, 2)?",
+     "moznosti": [
+      "I. (vpravo hore)",
+      "II. (vľavo hore)",
+      "III. (vľavo dole)",
+      "IV. (vpravo dole)"
+     ],
+     "odpoved": 1,
+     "napoveda": "Záporné x je vľavo, záporné y je dole.",
+     "vysvetlenie": "x = −3 je vľavo, y = 2 je hore, teda II. (vľavo hore) kvadrant."
+    },
+    {
+     "typ": "volba",
+     "otazka": "V ktorom kvadrante leží bod (4, −1)?",
+     "moznosti": [
+      "I. (vpravo hore)",
+      "II. (vľavo hore)",
+      "III. (vľavo dole)",
+      "IV. (vpravo dole)"
+     ],
+     "odpoved": 3,
+     "napoveda": "Záporné x je vľavo, záporné y je dole.",
+     "vysvetlenie": "x = 4 je vpravo, y = −1 je dole, teda IV. (vpravo dole) kvadrant."
+    },
+    {
+     "typ": "volba",
+     "otazka": "V ktorom kvadrante leží bod (−5, −2)?",
+     "moznosti": [
+      "I. (vpravo hore)",
+      "II. (vľavo hore)",
+      "III. (vľavo dole)",
+      "IV. (vpravo dole)"
+     ],
+     "odpoved": 2,
+     "napoveda": "Záporné x je vľavo, záporné y je dole.",
+     "vysvetlenie": "x = −5 je vľavo, y = −2 je dole, teda III. (vľavo dole) kvadrant."
+    },
+    {
+     "typ": "volba",
+     "otazka": "V ktorom kvadrante leží bod (2, 6)?",
+     "moznosti": [
+      "I. (vpravo hore)",
+      "II. (vľavo hore)",
+      "III. (vľavo dole)",
+      "IV. (vpravo dole)"
+     ],
+     "odpoved": 0,
+     "napoveda": "Záporné x je vľavo, záporné y je dole.",
+     "vysvetlenie": "x = 2 je vpravo, y = 6 je hore, teda I. (vpravo hore) kvadrant."
+    },
+    {
+     "typ": "volba",
+     "otazka": "V ktorom kvadrante leží bod (−1, −4)?",
+     "moznosti": [
+      "I. (vpravo hore)",
+      "II. (vľavo hore)",
+      "III. (vľavo dole)",
+      "IV. (vpravo dole)"
+     ],
+     "odpoved": 2,
+     "napoveda": "Záporné x je vľavo, záporné y je dole.",
+     "vysvetlenie": "x = −1 je vľavo, y = −4 je dole, teda III. (vľavo dole) kvadrant."
+    },
+    {
+     "typ": "volba",
+     "otazka": "V ktorom kvadrante leží bod (6, −3)?",
+     "moznosti": [
+      "I. (vpravo hore)",
+      "II. (vľavo hore)",
+      "III. (vľavo dole)",
+      "IV. (vpravo dole)"
+     ],
+     "odpoved": 3,
+     "napoveda": "Záporné x je vľavo, záporné y je dole.",
+     "vysvetlenie": "x = 6 je vpravo, y = −3 je dole, teda IV. (vpravo dole) kvadrant."
     }
    ],
-   "odmena": "Babka Anna ti dala nápovedu navyše: pri ďalších úlohách uvidíš radu hneď.",
-   "flag": "napoveda"
+   "pocet": 2
   },
   {
    "id": "fero",
    "postava": "fero",
    "odomkne": 5,
    "nazov": "Výťah",
-   "uvod": "Mám ešte jednu zásielku. Výťah v dome ide z 3. poschodia do pivnice na poschodie −2.",
-   "kroky": [
+   "uvod": "Mám ešte zásielky do paneláku. Výťah tam ide aj do podzemia.",
+   "odmena": "Fero ti dal nápovedu navyše: pri ďalších úlohách uvidíš radu hneď.",
+   "flag": "napoveda",
+   "otazky": [
     {
      "typ": "text",
-     "otazka": "O koľko poschodí výťah prejde?",
+     "otazka": "Výťah ide z 5. poschodia do podzemia na poschodie −4. O koľko poschodí prejde?",
+     "odpoved": "9",
+     "napoveda": "Od vyššieho poschodia odčítaj nižšie.",
+     "vysvetlenie": "5 − (−4) = 5 + 4 = 9 poschodí."
+    },
+    {
+     "typ": "text",
+     "otazka": "Výťah je na poschodí −2 a ide hore o 3 poschodí. Na ktorom poschodí zastane?",
+     "odpoved": "1",
+     "napoveda": "Hore = pripočítaj.",
+     "vysvetlenie": "−2 + 3 = 1."
+    },
+    {
+     "typ": "text",
+     "otazka": "Výťah ide z 7. poschodia do podzemia na poschodie −1. O koľko poschodí prejde?",
+     "odpoved": "8",
+     "napoveda": "Od vyššieho poschodia odčítaj nižšie.",
+     "vysvetlenie": "7 − (−1) = 7 + 1 = 8 poschodí."
+    },
+    {
+     "typ": "text",
+     "otazka": "Výťah je na poschodí −2 a ide hore o 11 poschodí. Na ktorom poschodí zastane?",
+     "odpoved": "9",
+     "napoveda": "Hore = pripočítaj.",
+     "vysvetlenie": "−2 + 11 = 9."
+    },
+    {
+     "typ": "text",
+     "otazka": "Výťah ide z 3. poschodia do podzemia na poschodie −3. O koľko poschodí prejde?",
+     "odpoved": "6",
+     "napoveda": "Od vyššieho poschodia odčítaj nižšie.",
+     "vysvetlenie": "3 − (−3) = 3 + 3 = 6 poschodí."
+    },
+    {
+     "typ": "text",
+     "otazka": "Výťah je na poschodí −1 a ide hore o 6 poschodí. Na ktorom poschodí zastane?",
      "odpoved": "5",
-     "napoveda": "3 − (−2) = ?"
+     "napoveda": "Hore = pripočítaj.",
+     "vysvetlenie": "−1 + 6 = 5."
+    },
+    {
+     "typ": "text",
+     "otazka": "Výťah ide z 1. poschodia do podzemia na poschodie −3. O koľko poschodí prejde?",
+     "odpoved": "4",
+     "napoveda": "Od vyššieho poschodia odčítaj nižšie.",
+     "vysvetlenie": "1 − (−3) = 1 + 3 = 4 poschodí."
+    },
+    {
+     "typ": "text",
+     "otazka": "Výťah je na poschodí −4 a ide hore o 12 poschodí. Na ktorom poschodí zastane?",
+     "odpoved": "8",
+     "napoveda": "Hore = pripočítaj.",
+     "vysvetlenie": "−4 + 12 = 8."
+    },
+    {
+     "typ": "text",
+     "otazka": "Výťah ide z 2. poschodia do podzemia na poschodie −4. O koľko poschodí prejde?",
+     "odpoved": "6",
+     "napoveda": "Od vyššieho poschodia odčítaj nižšie.",
+     "vysvetlenie": "2 − (−4) = 2 + 4 = 6 poschodí."
+    },
+    {
+     "typ": "text",
+     "otazka": "Výťah je na poschodí −1 a ide hore o 9 poschodí. Na ktorom poschodí zastane?",
+     "odpoved": "8",
+     "napoveda": "Hore = pripočítaj.",
+     "vysvetlenie": "−1 + 9 = 8."
+    },
+    {
+     "typ": "text",
+     "otazka": "Výťah ide z 1. poschodia do podzemia na poschodie −1. O koľko poschodí prejde?",
+     "odpoved": "2",
+     "napoveda": "Od vyššieho poschodia odčítaj nižšie.",
+     "vysvetlenie": "1 − (−1) = 1 + 1 = 2 poschodí."
+    },
+    {
+     "typ": "text",
+     "otazka": "Výťah je na poschodí −4 a ide hore o 10 poschodí. Na ktorom poschodí zastane?",
+     "odpoved": "6",
+     "napoveda": "Hore = pripočítaj.",
+     "vysvetlenie": "−4 + 10 = 6."
+    },
+    {
+     "typ": "text",
+     "otazka": "Výťah ide z 4. poschodia do podzemia na poschodie −4. O koľko poschodí prejde?",
+     "odpoved": "8",
+     "napoveda": "Od vyššieho poschodia odčítaj nižšie.",
+     "vysvetlenie": "4 − (−4) = 4 + 4 = 8 poschodí."
+    },
+    {
+     "typ": "text",
+     "otazka": "Výťah je na poschodí −3 a ide hore o 9 poschodí. Na ktorom poschodí zastane?",
+     "odpoved": "6",
+     "napoveda": "Hore = pripočítaj.",
+     "vysvetlenie": "−3 + 9 = 6."
+    },
+    {
+     "typ": "text",
+     "otazka": "Výťah ide z 4. poschodia do podzemia na poschodie −2. O koľko poschodí prejde?",
+     "odpoved": "6",
+     "napoveda": "Od vyššieho poschodia odčítaj nižšie.",
+     "vysvetlenie": "4 − (−2) = 4 + 2 = 6 poschodí."
+    },
+    {
+     "typ": "text",
+     "otazka": "Výťah je na poschodí −2 a ide hore o 8 poschodí. Na ktorom poschodí zastane?",
+     "odpoved": "6",
+     "napoveda": "Hore = pripočítaj.",
+     "vysvetlenie": "−2 + 8 = 6."
+    },
+    {
+     "typ": "text",
+     "otazka": "Výťah ide z 8. poschodia do podzemia na poschodie −3. O koľko poschodí prejde?",
+     "odpoved": "11",
+     "napoveda": "Od vyššieho poschodia odčítaj nižšie.",
+     "vysvetlenie": "8 − (−3) = 8 + 3 = 11 poschodí."
+    },
+    {
+     "typ": "text",
+     "otazka": "Výťah je na poschodí −2 a ide hore o 5 poschodí. Na ktorom poschodí zastane?",
+     "odpoved": "3",
+     "napoveda": "Hore = pripočítaj.",
+     "vysvetlenie": "−2 + 5 = 3."
+    },
+    {
+     "typ": "text",
+     "otazka": "Výťah ide z 9. poschodia do podzemia na poschodie −3. O koľko poschodí prejde?",
+     "odpoved": "12",
+     "napoveda": "Od vyššieho poschodia odčítaj nižšie.",
+     "vysvetlenie": "9 − (−3) = 9 + 3 = 12 poschodí."
+    },
+    {
+     "typ": "text",
+     "otazka": "Výťah je na poschodí −1 a ide hore o 3 poschodí. Na ktorom poschodí zastane?",
+     "odpoved": "2",
+     "napoveda": "Hore = pripočítaj.",
+     "vysvetlenie": "−1 + 3 = 2."
+    },
+    {
+     "typ": "text",
+     "otazka": "Výťah ide z 5. poschodia do podzemia na poschodie −2. O koľko poschodí prejde?",
+     "odpoved": "7",
+     "napoveda": "Od vyššieho poschodia odčítaj nižšie.",
+     "vysvetlenie": "5 − (−2) = 5 + 2 = 7 poschodí."
+    },
+    {
+     "typ": "text",
+     "otazka": "Výťah je na poschodí −2 a ide hore o 4 poschodí. Na ktorom poschodí zastane?",
+     "odpoved": "2",
+     "napoveda": "Hore = pripočítaj.",
+     "vysvetlenie": "−2 + 4 = 2."
     }
    ],
-   "odmena": "Fero ti dal nápovedu navyše: pri ďalších úlohách uvidíš radu hneď.",
-   "flag": "napoveda"
+   "pocet": 2
   },
   {
    "id": "tomas",
    "postava": "tomas",
    "odomkne": 7,
    "nazov": "Zostatok na karte",
-   "uvod": "Zákazník má na karte −45 €. Dobije si 60 €.",
-   "kroky": [
+   "uvod": "Zákazníci platia kartou a niektorí majú na nej mínus. Pomôžeš mi s pokladňou?",
+   "odmena": "Tomáš ti zabalil koláč. Vraj ho daj Gabrielovi, keď ho nájdeš.",
+   "flag": "kolac",
+   "otazky": [
     {
      "typ": "text",
-     "otazka": "Aký je jeho nový zostatok (v €)?",
-     "odpoved": "15",
-     "napoveda": "−45 + 60 = ?"
+     "otazka": "Zákazník má na karte −54 €. Dobije si 84 €. Aký je jeho nový zostatok (v €)?",
+     "odpoved": "30",
+     "napoveda": "Dobitie = pripočítaj.",
+     "vysvetlenie": "−54 + 84 = 30 €."
+    },
+    {
+     "typ": "text",
+     "otazka": "Zákazník má na karte −28 €. Dobije si 37 €. Aký je jeho nový zostatok (v €)?",
+     "odpoved": "9",
+     "napoveda": "Dobitie = pripočítaj.",
+     "vysvetlenie": "−28 + 37 = 9 €."
+    },
+    {
+     "typ": "text",
+     "otazka": "Zákazník má na karte −26 €. Dobije si 34 €. Aký je jeho nový zostatok (v €)?",
+     "odpoved": "8",
+     "napoveda": "Dobitie = pripočítaj.",
+     "vysvetlenie": "−26 + 34 = 8 €."
+    },
+    {
+     "typ": "text",
+     "otazka": "Zákazník má na karte −26 €. Dobije si 95 €. Aký je jeho nový zostatok (v €)?",
+     "odpoved": "69",
+     "napoveda": "Dobitie = pripočítaj.",
+     "vysvetlenie": "−26 + 95 = 69 €."
+    },
+    {
+     "typ": "text",
+     "otazka": "Zákazník má na karte −16 €. Dobije si 100 €. Aký je jeho nový zostatok (v €)?",
+     "odpoved": "84",
+     "napoveda": "Dobitie = pripočítaj.",
+     "vysvetlenie": "−16 + 100 = 84 €."
+    },
+    {
+     "typ": "text",
+     "otazka": "Zákazník má na karte −24 €. Dobije si 100 €. Aký je jeho nový zostatok (v €)?",
+     "odpoved": "76",
+     "napoveda": "Dobitie = pripočítaj.",
+     "vysvetlenie": "−24 + 100 = 76 €."
+    },
+    {
+     "typ": "text",
+     "otazka": "Zákazník má na karte −41 €. Dobije si 11 €. Aký je jeho nový zostatok (v €)?",
+     "odpoved": "-30",
+     "napoveda": "Dobitie = pripočítaj.",
+     "vysvetlenie": "−41 + 11 = −30 €."
+    },
+    {
+     "typ": "text",
+     "otazka": "Zákazník má na karte −61 €. Dobije si 69 €. Aký je jeho nový zostatok (v €)?",
+     "odpoved": "8",
+     "napoveda": "Dobitie = pripočítaj.",
+     "vysvetlenie": "−61 + 69 = 8 €."
+    },
+    {
+     "typ": "text",
+     "otazka": "Zákazník má na karte −19 €. Dobije si 13 €. Aký je jeho nový zostatok (v €)?",
+     "odpoved": "-6",
+     "napoveda": "Dobitie = pripočítaj.",
+     "vysvetlenie": "−19 + 13 = −6 €."
+    },
+    {
+     "typ": "text",
+     "otazka": "Zákazník má na karte −71 €. Dobije si 31 €. Aký je jeho nový zostatok (v €)?",
+     "odpoved": "-40",
+     "napoveda": "Dobitie = pripočítaj.",
+     "vysvetlenie": "−71 + 31 = −40 €."
+    },
+    {
+     "typ": "text",
+     "otazka": "Zákazník má na karte −67 €. Dobije si 66 €. Aký je jeho nový zostatok (v €)?",
+     "odpoved": "-1",
+     "napoveda": "Dobitie = pripočítaj.",
+     "vysvetlenie": "−67 + 66 = −1 €."
+    },
+    {
+     "typ": "text",
+     "otazka": "Zákazník má na karte −43 €. Dobije si 73 €. Aký je jeho nový zostatok (v €)?",
+     "odpoved": "30",
+     "napoveda": "Dobitie = pripočítaj.",
+     "vysvetlenie": "−43 + 73 = 30 €."
+    },
+    {
+     "typ": "text",
+     "otazka": "Zákazník má na karte −15 €. Dobije si 97 €. Aký je jeho nový zostatok (v €)?",
+     "odpoved": "82",
+     "napoveda": "Dobitie = pripočítaj.",
+     "vysvetlenie": "−15 + 97 = 82 €."
+    },
+    {
+     "typ": "text",
+     "otazka": "Zákazník má na karte −37 €. Dobije si 88 €. Aký je jeho nový zostatok (v €)?",
+     "odpoved": "51",
+     "napoveda": "Dobitie = pripočítaj.",
+     "vysvetlenie": "−37 + 88 = 51 €."
+    },
+    {
+     "typ": "text",
+     "otazka": "Zákazník má na karte −25 €. Dobije si 97 €. Aký je jeho nový zostatok (v €)?",
+     "odpoved": "72",
+     "napoveda": "Dobitie = pripočítaj.",
+     "vysvetlenie": "−25 + 97 = 72 €."
+    },
+    {
+     "typ": "text",
+     "otazka": "Zákazník má na karte −46 €. Dobije si 49 €. Aký je jeho nový zostatok (v €)?",
+     "odpoved": "3",
+     "napoveda": "Dobitie = pripočítaj.",
+     "vysvetlenie": "−46 + 49 = 3 €."
+    },
+    {
+     "typ": "text",
+     "otazka": "Zákazník má na karte −14 €. Dobije si 79 €. Aký je jeho nový zostatok (v €)?",
+     "odpoved": "65",
+     "napoveda": "Dobitie = pripočítaj.",
+     "vysvetlenie": "−14 + 79 = 65 €."
+    },
+    {
+     "typ": "text",
+     "otazka": "Zákazník má na karte −51 €. Dobije si 94 €. Aký je jeho nový zostatok (v €)?",
+     "odpoved": "43",
+     "napoveda": "Dobitie = pripočítaj.",
+     "vysvetlenie": "−51 + 94 = 43 €."
+    },
+    {
+     "typ": "text",
+     "otazka": "Zákazník má na karte −9 €. Dobije si 37 €. Aký je jeho nový zostatok (v €)?",
+     "odpoved": "28",
+     "napoveda": "Dobitie = pripočítaj.",
+     "vysvetlenie": "−9 + 37 = 28 €."
+    },
+    {
+     "typ": "text",
+     "otazka": "Zákazník má na karte −45 €. Dobije si 53 €. Aký je jeho nový zostatok (v €)?",
+     "odpoved": "8",
+     "napoveda": "Dobitie = pripočítaj.",
+     "vysvetlenie": "−45 + 53 = 8 €."
+    },
+    {
+     "typ": "text",
+     "otazka": "Zákazník má na karte −13 €. Dobije si 49 €. Aký je jeho nový zostatok (v €)?",
+     "odpoved": "36",
+     "napoveda": "Dobitie = pripočítaj.",
+     "vysvetlenie": "−13 + 49 = 36 €."
+    },
+    {
+     "typ": "text",
+     "otazka": "Zákazník má na karte −17 €. Dobije si 41 €. Aký je jeho nový zostatok (v €)?",
+     "odpoved": "24",
+     "napoveda": "Dobitie = pripočítaj.",
+     "vysvetlenie": "−17 + 41 = 24 €."
     }
    ],
-   "odmena": "Tomáš ti zabalil koláč. Vraj ho daj Gabrielovi, keď ho nájdeš.",
-   "flag": "kolac"
+   "pocet": 2
   },
   {
    "id": "zuzana",
    "postava": "zuzana",
    "odomkne": 4,
    "nazov": "Magický štvorec",
-   "uvod": "Mám tu magický štvorec 3 × 3 s číslami od −4 po 4. Každý riadok, stĺpec aj uhlopriečka majú súčet 0.\n −1 |  4 |  ?\n −2 |  0 |  2\n  ? | −4 |  ?",
-   "kroky": [
+   "uvod": "Mám tu magické štvorce 3 × 3 s číslami od −4 po 4. Pomôžeš mi ich doplniť?",
+   "odmena": "Zuzana ti požičala Knihu stôp. V zápisníku teraz pri každej indícii uvidíš, čo si sa naučil.",
+   "flag": "kniha_stop",
+   "otazky": [
     {
      "typ": "text",
-     "otazka": "Aké číslo patrí do pravého horného rohu?",
+     "otazka": "Magický štvorec, každý riadok, stĺpec aj uhlopriečka má súčet 0:\n −3 |   2 |   1\n  ? |   0 |  −4\n −1 |  −2 |   3\nAké číslo patrí na „?“ (stred ľavého stĺpca)?",
+     "odpoved": "4",
+     "napoveda": "Pozri sa na riadok s otáznikom. Súčet musí byť 0.",
+     "vysvetlenie": "V riadku sú 0 a −4, ich súčet je −4. Do nuly chýba 4."
+    },
+    {
+     "typ": "text",
+     "otazka": "Magický štvorec, každý riadok, stĺpec aj uhlopriečka má súčet 0:\n −3 |   2 |   1\n  4 |   0 |   ?\n −1 |  −2 |   3\nAké číslo patrí na „?“ (stred pravého stĺpca)?",
+     "odpoved": "-4",
+     "napoveda": "Pozri sa na riadok s otáznikom. Súčet musí byť 0.",
+     "vysvetlenie": "V riadku sú 4 a 0, ich súčet je 4. Do nuly chýba −4."
+    },
+    {
+     "typ": "text",
+     "otazka": "Magický štvorec, každý riadok, stĺpec aj uhlopriečka má súčet 0:\n  ? |   2 |   1\n  4 |   0 |  −4\n −1 |  −2 |   3\nAké číslo patrí na „?“ (ľavý horný roh)?",
      "odpoved": "-3",
-     "napoveda": "Prvý riadok: −1 + 4 + ? = 0."
+     "napoveda": "Pozri sa na riadok s otáznikom. Súčet musí byť 0.",
+     "vysvetlenie": "V riadku sú 2 a 1, ich súčet je 3. Do nuly chýba −3."
     },
     {
      "typ": "text",
-     "otazka": "Aké číslo patrí do ľavého dolného rohu?",
+     "otazka": "Magický štvorec, každý riadok, stĺpec aj uhlopriečka má súčet 0:\n  1 |   2 |  −3\n −4 |   0 |   4\n  3 |  −2 |   ?\nAké číslo patrí na „?“ (pravý dolný roh)?",
+     "odpoved": "-1",
+     "napoveda": "Pozri sa na riadok s otáznikom. Súčet musí byť 0.",
+     "vysvetlenie": "V riadku sú 3 a −2, ich súčet je 1. Do nuly chýba −1."
+    },
+    {
+     "typ": "text",
+     "otazka": "Magický štvorec, každý riadok, stĺpec aj uhlopriečka má súčet 0:\n  1 |   2 |  −3\n  ? |   0 |   4\n  3 |  −2 |  −1\nAké číslo patrí na „?“ (stred ľavého stĺpca)?",
+     "odpoved": "-4",
+     "napoveda": "Pozri sa na riadok s otáznikom. Súčet musí byť 0.",
+     "vysvetlenie": "V riadku sú 0 a 4, ich súčet je 4. Do nuly chýba −4."
+    },
+    {
+     "typ": "text",
+     "otazka": "Magický štvorec, každý riadok, stĺpec aj uhlopriečka má súčet 0:\n  1 |   2 |  −3\n −4 |   0 |   4\n  ? |  −2 |  −1\nAké číslo patrí na „?“ (ľavý dolný roh)?",
      "odpoved": "3",
-     "napoveda": "Prvý stĺpec: −1 + (−2) + ? = 0."
+     "napoveda": "Pozri sa na riadok s otáznikom. Súčet musí byť 0.",
+     "vysvetlenie": "V riadku sú −2 a −1, ich súčet je −3. Do nuly chýba 3."
     },
     {
      "typ": "text",
-     "otazka": "Aké číslo patrí do pravého dolného rohu?",
+     "otazka": "Magický štvorec, každý riadok, stĺpec aj uhlopriečka má súčet 0:\n −1 |   4 |  −3\n −2 |   0 |   ?\n  3 |  −4 |   1\nAké číslo patrí na „?“ (stred pravého stĺpca)?",
+     "odpoved": "2",
+     "napoveda": "Pozri sa na riadok s otáznikom. Súčet musí byť 0.",
+     "vysvetlenie": "V riadku sú −2 a 0, ich súčet je −2. Do nuly chýba 2."
+    },
+    {
+     "typ": "text",
+     "otazka": "Magický štvorec, každý riadok, stĺpec aj uhlopriečka má súčet 0:\n  ? |   4 |  −3\n −2 |   0 |   2\n  3 |  −4 |   1\nAké číslo patrí na „?“ (ľavý horný roh)?",
+     "odpoved": "-1",
+     "napoveda": "Pozri sa na riadok s otáznikom. Súčet musí byť 0.",
+     "vysvetlenie": "V riadku sú 4 a −3, ich súčet je 1. Do nuly chýba −1."
+    },
+    {
+     "typ": "text",
+     "otazka": "Magický štvorec, každý riadok, stĺpec aj uhlopriečka má súčet 0:\n −1 |   4 |  −3\n −2 |   0 |   2\n  ? |  −4 |   1\nAké číslo patrí na „?“ (ľavý dolný roh)?",
+     "odpoved": "3",
+     "napoveda": "Pozri sa na riadok s otáznikom. Súčet musí byť 0.",
+     "vysvetlenie": "V riadku sú −4 a 1, ich súčet je −3. Do nuly chýba 3."
+    },
+    {
+     "typ": "text",
+     "otazka": "Magický štvorec, každý riadok, stĺpec aj uhlopriečka má súčet 0:\n  ? |   4 |  −1\n  2 |   0 |  −2\n  1 |  −4 |   3\nAké číslo patrí na „?“ (ľavý horný roh)?",
+     "odpoved": "-3",
+     "napoveda": "Pozri sa na riadok s otáznikom. Súčet musí byť 0.",
+     "vysvetlenie": "V riadku sú 4 a −1, ich súčet je 3. Do nuly chýba −3."
+    },
+    {
+     "typ": "text",
+     "otazka": "Magický štvorec, každý riadok, stĺpec aj uhlopriečka má súčet 0:\n −3 |   4 |  −1\n  2 |   0 |  −2\n  ? |  −4 |   3\nAké číslo patrí na „?“ (ľavý dolný roh)?",
      "odpoved": "1",
-     "napoveda": "Uhlopriečka: −1 + 0 + ? = 0."
+     "napoveda": "Pozri sa na riadok s otáznikom. Súčet musí byť 0.",
+     "vysvetlenie": "V riadku sú −4 a 3, ich súčet je −1. Do nuly chýba 1."
+    },
+    {
+     "typ": "text",
+     "otazka": "Magický štvorec, každý riadok, stĺpec aj uhlopriečka má súčet 0:\n −3 |   ? |  −1\n  2 |   0 |  −2\n  1 |  −4 |   3\nAké číslo patrí na „?“ (stred horného riadku)?",
+     "odpoved": "4",
+     "napoveda": "Pozri sa na riadok s otáznikom. Súčet musí byť 0.",
+     "vysvetlenie": "V riadku sú −3 a −1, ich súčet je −4. Do nuly chýba 4."
+    },
+    {
+     "typ": "text",
+     "otazka": "Magický štvorec, každý riadok, stĺpec aj uhlopriečka má súčet 0:\n  3 |  −2 |  −1\n  ? |   0 |   4\n  1 |   2 |  −3\nAké číslo patrí na „?“ (stred ľavého stĺpca)?",
+     "odpoved": "-4",
+     "napoveda": "Pozri sa na riadok s otáznikom. Súčet musí byť 0.",
+     "vysvetlenie": "V riadku sú 0 a 4, ich súčet je 4. Do nuly chýba −4."
+    },
+    {
+     "typ": "text",
+     "otazka": "Magický štvorec, každý riadok, stĺpec aj uhlopriečka má súčet 0:\n  ? |  −2 |  −1\n −4 |   0 |   4\n  1 |   2 |  −3\nAké číslo patrí na „?“ (ľavý horný roh)?",
+     "odpoved": "3",
+     "napoveda": "Pozri sa na riadok s otáznikom. Súčet musí byť 0.",
+     "vysvetlenie": "V riadku sú −2 a −1, ich súčet je −3. Do nuly chýba 3."
+    },
+    {
+     "typ": "text",
+     "otazka": "Magický štvorec, každý riadok, stĺpec aj uhlopriečka má súčet 0:\n  3 |   ? |  −1\n −4 |   0 |   4\n  1 |   2 |  −3\nAké číslo patrí na „?“ (stred horného riadku)?",
+     "odpoved": "-2",
+     "napoveda": "Pozri sa na riadok s otáznikom. Súčet musí byť 0.",
+     "vysvetlenie": "V riadku sú 3 a −1, ich súčet je 2. Do nuly chýba −2."
+    },
+    {
+     "typ": "text",
+     "otazka": "Magický štvorec, každý riadok, stĺpec aj uhlopriečka má súčet 0:\n −1 |  −2 |   ?\n  4 |   0 |  −4\n −3 |   2 |   1\nAké číslo patrí na „?“ (pravý horný roh)?",
+     "odpoved": "3",
+     "napoveda": "Pozri sa na riadok s otáznikom. Súčet musí byť 0.",
+     "vysvetlenie": "V riadku sú −1 a −2, ich súčet je −3. Do nuly chýba 3."
+    },
+    {
+     "typ": "text",
+     "otazka": "Magický štvorec, každý riadok, stĺpec aj uhlopriečka má súčet 0:\n −1 |   ? |   3\n  4 |   0 |  −4\n −3 |   2 |   1\nAké číslo patrí na „?“ (stred horného riadku)?",
+     "odpoved": "-2",
+     "napoveda": "Pozri sa na riadok s otáznikom. Súčet musí byť 0.",
+     "vysvetlenie": "V riadku sú −1 a 3, ich súčet je 2. Do nuly chýba −2."
+    },
+    {
+     "typ": "text",
+     "otazka": "Magický štvorec, každý riadok, stĺpec aj uhlopriečka má súčet 0:\n −1 |  −2 |   3\n  4 |   0 |  −4\n −3 |   ? |   1\nAké číslo patrí na „?“ (stred dolného riadku)?",
+     "odpoved": "2",
+     "napoveda": "Pozri sa na riadok s otáznikom. Súčet musí byť 0.",
+     "vysvetlenie": "V riadku sú −3 a 1, ich súčet je −2. Do nuly chýba 2."
+    },
+    {
+     "typ": "text",
+     "otazka": "Magický štvorec, každý riadok, stĺpec aj uhlopriečka má súčet 0:\n  1 |  −4 |   3\n  2 |   0 |  −2\n −3 |   4 |   ?\nAké číslo patrí na „?“ (pravý dolný roh)?",
+     "odpoved": "-1",
+     "napoveda": "Pozri sa na riadok s otáznikom. Súčet musí byť 0.",
+     "vysvetlenie": "V riadku sú −3 a 4, ich súčet je 1. Do nuly chýba −1."
+    },
+    {
+     "typ": "text",
+     "otazka": "Magický štvorec, každý riadok, stĺpec aj uhlopriečka má súčet 0:\n  1 |   ? |   3\n  2 |   0 |  −2\n −3 |   4 |  −1\nAké číslo patrí na „?“ (stred horného riadku)?",
+     "odpoved": "-4",
+     "napoveda": "Pozri sa na riadok s otáznikom. Súčet musí byť 0.",
+     "vysvetlenie": "V riadku sú 1 a 3, ich súčet je 4. Do nuly chýba −4."
+    },
+    {
+     "typ": "text",
+     "otazka": "Magický štvorec, každý riadok, stĺpec aj uhlopriečka má súčet 0:\n  1 |  −4 |   3\n  ? |   0 |  −2\n −3 |   4 |  −1\nAké číslo patrí na „?“ (stred ľavého stĺpca)?",
+     "odpoved": "2",
+     "napoveda": "Pozri sa na riadok s otáznikom. Súčet musí byť 0.",
+     "vysvetlenie": "V riadku sú 0 a −2, ich súčet je −2. Do nuly chýba 2."
+    },
+    {
+     "typ": "text",
+     "otazka": "Magický štvorec, každý riadok, stĺpec aj uhlopriečka má súčet 0:\n  3 |  −4 |   1\n −2 |   0 |   2\n −1 |   ? |  −3\nAké číslo patrí na „?“ (stred dolného riadku)?",
+     "odpoved": "4",
+     "napoveda": "Pozri sa na riadok s otáznikom. Súčet musí byť 0.",
+     "vysvetlenie": "V riadku sú −1 a −3, ich súčet je −4. Do nuly chýba 4."
+    },
+    {
+     "typ": "text",
+     "otazka": "Magický štvorec, každý riadok, stĺpec aj uhlopriečka má súčet 0:\n  3 |  −4 |   1\n  ? |   0 |   2\n −1 |   4 |  −3\nAké číslo patrí na „?“ (stred ľavého stĺpca)?",
+     "odpoved": "-2",
+     "napoveda": "Pozri sa na riadok s otáznikom. Súčet musí byť 0.",
+     "vysvetlenie": "V riadku sú 0 a 2, ich súčet je 2. Do nuly chýba −2."
+    },
+    {
+     "typ": "text",
+     "otazka": "Magický štvorec, každý riadok, stĺpec aj uhlopriečka má súčet 0:\n  3 |  −4 |   ?\n −2 |   0 |   2\n −1 |   4 |  −3\nAké číslo patrí na „?“ (pravý horný roh)?",
+     "odpoved": "1",
+     "napoveda": "Pozri sa na riadok s otáznikom. Súčet musí byť 0.",
+     "vysvetlenie": "V riadku sú 3 a −4, ich súčet je −1. Do nuly chýba 1."
     }
    ],
-   "odmena": "Zuzana ti požičala Knihu stôp. V zápisníku teraz pri každej indícii uvidíš, čo si sa naučil.",
-   "flag": "kniha_stop"
+   "pocet": 2
   },
   {
    "id": "kovacova",
@@ -974,20 +3660,242 @@
    "nazov": "Menšie číslo",
    "rozsirenie": true,
    "uvod": "Malá súťaž, Marek. Zlomky a desatinné čísla.",
-   "kroky": [
+   "odmena": "Dostal si školskú čiapku so psíkom. Pristane ti!",
+   "flag": "ciapka",
+   "otazky": [
     {
      "typ": "volba",
-     "otazka": "Ktoré číslo je menšie?",
+     "otazka": "Ktoré číslo je menšie: −1/2 alebo −0,75?",
      "moznosti": [
-      "−1/2",
-      "−0,75"
+      "−0,75",
+      "−1/2"
+     ],
+     "odpoved": 0,
+     "napoveda": "Prepíš zlomok na desatinné číslo a porovnaj.",
+     "vysvetlenie": "−1/2 = −0,5. Na osi leží −0,75 viac vľavo, preto je menšie."
+    },
+    {
+     "typ": "volba",
+     "otazka": "Ktoré číslo je menšie: −1/4 alebo −0,2?",
+     "moznosti": [
+      "−0,2",
+      "−1/4"
      ],
      "odpoved": 1,
-     "napoveda": "−1/2 = −0,50. Ktoré je ďalej vľavo od nuly?"
+     "napoveda": "Prepíš zlomok na desatinné číslo a porovnaj.",
+     "vysvetlenie": "−1/4 = −0,25. Na osi leží −1/4 viac vľavo, preto je menšie."
+    },
+    {
+     "typ": "volba",
+     "otazka": "Ktoré číslo je menšie: −3/4 alebo −0,8?",
+     "moznosti": [
+      "−3/4",
+      "−0,8"
+     ],
+     "odpoved": 1,
+     "napoveda": "Prepíš zlomok na desatinné číslo a porovnaj.",
+     "vysvetlenie": "−3/4 = −0,75. Na osi leží −0,8 viac vľavo, preto je menšie."
+    },
+    {
+     "typ": "volba",
+     "otazka": "Ktoré číslo je menšie: −1/5 alebo −0,25?",
+     "moznosti": [
+      "−0,25",
+      "−1/5"
+     ],
+     "odpoved": 0,
+     "napoveda": "Prepíš zlomok na desatinné číslo a porovnaj.",
+     "vysvetlenie": "−1/5 = −0,2. Na osi leží −0,25 viac vľavo, preto je menšie."
+    },
+    {
+     "typ": "volba",
+     "otazka": "Ktoré číslo je menšie: −2/5 alebo −0,3?",
+     "moznosti": [
+      "−0,3",
+      "−2/5"
+     ],
+     "odpoved": 1,
+     "napoveda": "Prepíš zlomok na desatinné číslo a porovnaj.",
+     "vysvetlenie": "−2/5 = −0,4. Na osi leží −2/5 viac vľavo, preto je menšie."
+    },
+    {
+     "typ": "volba",
+     "otazka": "Ktoré číslo je menšie: −1/10 alebo −0,15?",
+     "moznosti": [
+      "−1/10",
+      "−0,15"
+     ],
+     "odpoved": 1,
+     "napoveda": "Prepíš zlomok na desatinné číslo a porovnaj.",
+     "vysvetlenie": "−1/10 = −0,1. Na osi leží −0,15 viac vľavo, preto je menšie."
+    },
+    {
+     "typ": "volba",
+     "otazka": "Ktoré číslo je menšie: −3/10 alebo −0,35?",
+     "moznosti": [
+      "−0,35",
+      "−3/10"
+     ],
+     "odpoved": 0,
+     "napoveda": "Prepíš zlomok na desatinné číslo a porovnaj.",
+     "vysvetlenie": "−3/10 = −0,3. Na osi leží −0,35 viac vľavo, preto je menšie."
+    },
+    {
+     "typ": "volba",
+     "otazka": "Ktoré číslo je menšie: −1/2 alebo −0,4?",
+     "moznosti": [
+      "−0,4",
+      "−1/2"
+     ],
+     "odpoved": 1,
+     "napoveda": "Prepíš zlomok na desatinné číslo a porovnaj.",
+     "vysvetlenie": "−1/2 = −0,5. Na osi leží −1/2 viac vľavo, preto je menšie."
+    },
+    {
+     "typ": "volba",
+     "otazka": "Ktoré číslo je menšie: −3/5 alebo −0,65?",
+     "moznosti": [
+      "−3/5",
+      "−0,65"
+     ],
+     "odpoved": 1,
+     "napoveda": "Prepíš zlomok na desatinné číslo a porovnaj.",
+     "vysvetlenie": "−3/5 = −0,6. Na osi leží −0,65 viac vľavo, preto je menšie."
+    },
+    {
+     "typ": "volba",
+     "otazka": "Ktoré číslo je menšie: −7/10 alebo −0,6?",
+     "moznosti": [
+      "−0,6",
+      "−7/10"
+     ],
+     "odpoved": 1,
+     "napoveda": "Prepíš zlomok na desatinné číslo a porovnaj.",
+     "vysvetlenie": "−7/10 = −0,7. Na osi leží −7/10 viac vľavo, preto je menšie."
+    },
+    {
+     "typ": "volba",
+     "otazka": "Ktoré číslo je menšie: −1/4 alebo −0,3?",
+     "moznosti": [
+      "−1/4",
+      "−0,3"
+     ],
+     "odpoved": 1,
+     "napoveda": "Prepíš zlomok na desatinné číslo a porovnaj.",
+     "vysvetlenie": "−1/4 = −0,25. Na osi leží −0,3 viac vľavo, preto je menšie."
+    },
+    {
+     "typ": "volba",
+     "otazka": "Ktoré číslo je menšie: −4/5 alebo −0,9?",
+     "moznosti": [
+      "−0,9",
+      "−4/5"
+     ],
+     "odpoved": 0,
+     "napoveda": "Prepíš zlomok na desatinné číslo a porovnaj.",
+     "vysvetlenie": "−4/5 = −0,8. Na osi leží −0,9 viac vľavo, preto je menšie."
+    },
+    {
+     "typ": "volba",
+     "otazka": "Ktoré číslo je menšie: −1/2 alebo −0,45?",
+     "moznosti": [
+      "−0,45",
+      "−1/2"
+     ],
+     "odpoved": 1,
+     "napoveda": "Prepíš zlomok na desatinné číslo a porovnaj.",
+     "vysvetlenie": "−1/2 = −0,5. Na osi leží −1/2 viac vľavo, preto je menšie."
+    },
+    {
+     "typ": "volba",
+     "otazka": "Ktoré číslo je menšie: −3/4 alebo −0,7?",
+     "moznosti": [
+      "−0,7",
+      "−3/4"
+     ],
+     "odpoved": 1,
+     "napoveda": "Prepíš zlomok na desatinné číslo a porovnaj.",
+     "vysvetlenie": "−3/4 = −0,75. Na osi leží −3/4 viac vľavo, preto je menšie."
+    },
+    {
+     "typ": "volba",
+     "otazka": "Ktoré číslo je menšie: −2/5 alebo −0,5?",
+     "moznosti": [
+      "−0,5",
+      "−2/5"
+     ],
+     "odpoved": 0,
+     "napoveda": "Prepíš zlomok na desatinné číslo a porovnaj.",
+     "vysvetlenie": "−2/5 = −0,4. Na osi leží −0,5 viac vľavo, preto je menšie."
+    },
+    {
+     "typ": "volba",
+     "otazka": "Ktoré číslo je menšie: −1/5 alebo −0,1?",
+     "moznosti": [
+      "−0,1",
+      "−1/5"
+     ],
+     "odpoved": 1,
+     "napoveda": "Prepíš zlomok na desatinné číslo a porovnaj.",
+     "vysvetlenie": "−1/5 = −0,2. Na osi leží −1/5 viac vľavo, preto je menšie."
+    },
+    {
+     "typ": "volba",
+     "otazka": "Ktoré číslo je menšie: −9/10 alebo −0,95?",
+     "moznosti": [
+      "−0,95",
+      "−9/10"
+     ],
+     "odpoved": 0,
+     "napoveda": "Prepíš zlomok na desatinné číslo a porovnaj.",
+     "vysvetlenie": "−9/10 = −0,9. Na osi leží −0,95 viac vľavo, preto je menšie."
+    },
+    {
+     "typ": "volba",
+     "otazka": "Ktoré číslo je menšie: −1/4 alebo −0,35?",
+     "moznosti": [
+      "−1/4",
+      "−0,35"
+     ],
+     "odpoved": 1,
+     "napoveda": "Prepíš zlomok na desatinné číslo a porovnaj.",
+     "vysvetlenie": "−1/4 = −0,25. Na osi leží −0,35 viac vľavo, preto je menšie."
+    },
+    {
+     "typ": "volba",
+     "otazka": "Ktoré číslo je menšie: −3/5 alebo −0,55?",
+     "moznosti": [
+      "−3/5",
+      "−0,55"
+     ],
+     "odpoved": 0,
+     "napoveda": "Prepíš zlomok na desatinné číslo a porovnaj.",
+     "vysvetlenie": "−3/5 = −0,6. Na osi leží −3/5 viac vľavo, preto je menšie."
+    },
+    {
+     "typ": "volba",
+     "otazka": "Ktoré číslo je menšie: −1/10 alebo −0,05?",
+     "moznosti": [
+      "−1/10",
+      "−0,05"
+     ],
+     "odpoved": 0,
+     "napoveda": "Prepíš zlomok na desatinné číslo a porovnaj.",
+     "vysvetlenie": "−1/10 = −0,1. Na osi leží −1/10 viac vľavo, preto je menšie."
+    },
+    {
+     "typ": "volba",
+     "otazka": "Ktoré číslo je menšie: −7/10 alebo −0,75?",
+     "moznosti": [
+      "−0,75",
+      "−7/10"
+     ],
+     "odpoved": 0,
+     "napoveda": "Prepíš zlomok na desatinné číslo a porovnaj.",
+     "vysvetlenie": "−7/10 = −0,7. Na osi leží −0,75 viac vľavo, preto je menšie."
     }
    ],
-   "odmena": "Dostal si školskú čiapku so psíkom. Pristane ti!",
-   "flag": "ciapka"
+   "pocet": 2
   },
   {
    "id": "pavol",
@@ -995,34 +3903,332 @@
    "odomkne": 9,
    "nazov": "Zámok bicykla",
    "rozsirenie": true,
-   "uvod": "Mám tu starý bicykel, ale zámok má kód. Kód je hodnota výrazu −2 · [3 − (−4)] + 10 · (−4).",
-   "kroky": [
+   "uvod": "Mám tu starý bicykel, ale zámok má kód. Kód je hodnota výrazu:",
+   "odmena": "Majster Pavol ti dal bicykel! Po meste sa teraz pohybuješ rýchlejšie.",
+   "flag": "bicykel",
+   "otazky": [
     {
      "typ": "text",
-     "otazka": "Aký je kód?",
-     "odpoved": "-54",
-     "napoveda": "Hranatá zátvorka: 3 − (−4) = 7. Potom −2 · 7 + 10 · (−4)."
+     "otazka": "Kód zámku: −5 · [5 − (−5)] + 5 · (−2) = ?",
+     "odpoved": "-60",
+     "napoveda": "Najprv hranatá zátvorka (odčítať záporné = pripočítať), potom násobenie, nakoniec sčítanie.",
+     "vysvetlenie": "[5 − (−5)] = 10. −5 · 10 = −50, 5 · (−2) = −10. Spolu −50 + (−10) = −60."
+    },
+    {
+     "typ": "text",
+     "otazka": "Kód zámku: −2 · [5 − (−9)] + 7 · (−4) = ?",
+     "odpoved": "-56",
+     "napoveda": "Najprv hranatá zátvorka (odčítať záporné = pripočítať), potom násobenie, nakoniec sčítanie.",
+     "vysvetlenie": "[5 − (−9)] = 14. −2 · 14 = −28, 7 · (−4) = −28. Spolu −28 + (−28) = −56."
+    },
+    {
+     "typ": "text",
+     "otazka": "Kód zámku: −4 · [7 − (−3)] + 5 · (−3) = ?",
+     "odpoved": "-55",
+     "napoveda": "Najprv hranatá zátvorka (odčítať záporné = pripočítať), potom násobenie, nakoniec sčítanie.",
+     "vysvetlenie": "[7 − (−3)] = 10. −4 · 10 = −40, 5 · (−3) = −15. Spolu −40 + (−15) = −55."
+    },
+    {
+     "typ": "text",
+     "otazka": "Kód zámku: −5 · [2 − (−2)] + 8 · (−5) = ?",
+     "odpoved": "-60",
+     "napoveda": "Najprv hranatá zátvorka (odčítať záporné = pripočítať), potom násobenie, nakoniec sčítanie.",
+     "vysvetlenie": "[2 − (−2)] = 4. −5 · 4 = −20, 8 · (−5) = −40. Spolu −20 + (−40) = −60."
+    },
+    {
+     "typ": "text",
+     "otazka": "Kód zámku: −2 · [8 − (−6)] + 2 · (−5) = ?",
+     "odpoved": "-38",
+     "napoveda": "Najprv hranatá zátvorka (odčítať záporné = pripočítať), potom násobenie, nakoniec sčítanie.",
+     "vysvetlenie": "[8 − (−6)] = 14. −2 · 14 = −28, 2 · (−5) = −10. Spolu −28 + (−10) = −38."
+    },
+    {
+     "typ": "text",
+     "otazka": "Kód zámku: −4 · [3 − (−6)] + 5 · (−6) = ?",
+     "odpoved": "-66",
+     "napoveda": "Najprv hranatá zátvorka (odčítať záporné = pripočítať), potom násobenie, nakoniec sčítanie.",
+     "vysvetlenie": "[3 − (−6)] = 9. −4 · 9 = −36, 5 · (−6) = −30. Spolu −36 + (−30) = −66."
+    },
+    {
+     "typ": "text",
+     "otazka": "Kód zámku: −3 · [2 − (−7)] + 6 · (−2) = ?",
+     "odpoved": "-39",
+     "napoveda": "Najprv hranatá zátvorka (odčítať záporné = pripočítať), potom násobenie, nakoniec sčítanie.",
+     "vysvetlenie": "[2 − (−7)] = 9. −3 · 9 = −27, 6 · (−2) = −12. Spolu −27 + (−12) = −39."
+    },
+    {
+     "typ": "text",
+     "otazka": "Kód zámku: −2 · [3 − (−8)] + 4 · (−4) = ?",
+     "odpoved": "-38",
+     "napoveda": "Najprv hranatá zátvorka (odčítať záporné = pripočítať), potom násobenie, nakoniec sčítanie.",
+     "vysvetlenie": "[3 − (−8)] = 11. −2 · 11 = −22, 4 · (−4) = −16. Spolu −22 + (−16) = −38."
+    },
+    {
+     "typ": "text",
+     "otazka": "Kód zámku: −2 · [3 − (−1)] + 9 · (−3) = ?",
+     "odpoved": "-35",
+     "napoveda": "Najprv hranatá zátvorka (odčítať záporné = pripočítať), potom násobenie, nakoniec sčítanie.",
+     "vysvetlenie": "[3 − (−1)] = 4. −2 · 4 = −8, 9 · (−3) = −27. Spolu −8 + (−27) = −35."
+    },
+    {
+     "typ": "text",
+     "otazka": "Kód zámku: −4 · [7 − (−2)] + 6 · (−5) = ?",
+     "odpoved": "-66",
+     "napoveda": "Najprv hranatá zátvorka (odčítať záporné = pripočítať), potom násobenie, nakoniec sčítanie.",
+     "vysvetlenie": "[7 − (−2)] = 9. −4 · 9 = −36, 6 · (−5) = −30. Spolu −36 + (−30) = −66."
+    },
+    {
+     "typ": "text",
+     "otazka": "Kód zámku: −5 · [6 − (−1)] + 7 · (−3) = ?",
+     "odpoved": "-56",
+     "napoveda": "Najprv hranatá zátvorka (odčítať záporné = pripočítať), potom násobenie, nakoniec sčítanie.",
+     "vysvetlenie": "[6 − (−1)] = 7. −5 · 7 = −35, 7 · (−3) = −21. Spolu −35 + (−21) = −56."
+    },
+    {
+     "typ": "text",
+     "otazka": "Kód zámku: −4 · [3 − (−8)] + 7 · (−6) = ?",
+     "odpoved": "-86",
+     "napoveda": "Najprv hranatá zátvorka (odčítať záporné = pripočítať), potom násobenie, nakoniec sčítanie.",
+     "vysvetlenie": "[3 − (−8)] = 11. −4 · 11 = −44, 7 · (−6) = −42. Spolu −44 + (−42) = −86."
+    },
+    {
+     "typ": "text",
+     "otazka": "Kód zámku: −2 · [9 − (−4)] + 4 · (−3) = ?",
+     "odpoved": "-38",
+     "napoveda": "Najprv hranatá zátvorka (odčítať záporné = pripočítať), potom násobenie, nakoniec sčítanie.",
+     "vysvetlenie": "[9 − (−4)] = 13. −2 · 13 = −26, 4 · (−3) = −12. Spolu −26 + (−12) = −38."
+    },
+    {
+     "typ": "text",
+     "otazka": "Kód zámku: −5 · [9 − (−2)] + 7 · (−4) = ?",
+     "odpoved": "-83",
+     "napoveda": "Najprv hranatá zátvorka (odčítať záporné = pripočítať), potom násobenie, nakoniec sčítanie.",
+     "vysvetlenie": "[9 − (−2)] = 11. −5 · 11 = −55, 7 · (−4) = −28. Spolu −55 + (−28) = −83."
+    },
+    {
+     "typ": "text",
+     "otazka": "Kód zámku: −2 · [7 − (−6)] + 3 · (−4) = ?",
+     "odpoved": "-38",
+     "napoveda": "Najprv hranatá zátvorka (odčítať záporné = pripočítať), potom násobenie, nakoniec sčítanie.",
+     "vysvetlenie": "[7 − (−6)] = 13. −2 · 13 = −26, 3 · (−4) = −12. Spolu −26 + (−12) = −38."
+    },
+    {
+     "typ": "text",
+     "otazka": "Kód zámku: −4 · [9 − (−2)] + 6 · (−5) = ?",
+     "odpoved": "-74",
+     "napoveda": "Najprv hranatá zátvorka (odčítať záporné = pripočítať), potom násobenie, nakoniec sčítanie.",
+     "vysvetlenie": "[9 − (−2)] = 11. −4 · 11 = −44, 6 · (−5) = −30. Spolu −44 + (−30) = −74."
+    },
+    {
+     "typ": "text",
+     "otazka": "Kód zámku: −5 · [5 − (−9)] + 3 · (−6) = ?",
+     "odpoved": "-88",
+     "napoveda": "Najprv hranatá zátvorka (odčítať záporné = pripočítať), potom násobenie, nakoniec sčítanie.",
+     "vysvetlenie": "[5 − (−9)] = 14. −5 · 14 = −70, 3 · (−6) = −18. Spolu −70 + (−18) = −88."
+    },
+    {
+     "typ": "text",
+     "otazka": "Kód zámku: −2 · [5 − (−4)] + 9 · (−6) = ?",
+     "odpoved": "-72",
+     "napoveda": "Najprv hranatá zátvorka (odčítať záporné = pripočítať), potom násobenie, nakoniec sčítanie.",
+     "vysvetlenie": "[5 − (−4)] = 9. −2 · 9 = −18, 9 · (−6) = −54. Spolu −18 + (−54) = −72."
+    },
+    {
+     "typ": "text",
+     "otazka": "Kód zámku: −2 · [1 − (−1)] + 7 · (−3) = ?",
+     "odpoved": "-25",
+     "napoveda": "Najprv hranatá zátvorka (odčítať záporné = pripočítať), potom násobenie, nakoniec sčítanie.",
+     "vysvetlenie": "[1 − (−1)] = 2. −2 · 2 = −4, 7 · (−3) = −21. Spolu −4 + (−21) = −25."
+    },
+    {
+     "typ": "text",
+     "otazka": "Kód zámku: −4 · [2 − (−1)] + 10 · (−5) = ?",
+     "odpoved": "-62",
+     "napoveda": "Najprv hranatá zátvorka (odčítať záporné = pripočítať), potom násobenie, nakoniec sčítanie.",
+     "vysvetlenie": "[2 − (−1)] = 3. −4 · 3 = −12, 10 · (−5) = −50. Spolu −12 + (−50) = −62."
+    },
+    {
+     "typ": "text",
+     "otazka": "Kód zámku: −5 · [8 − (−1)] + 4 · (−4) = ?",
+     "odpoved": "-61",
+     "napoveda": "Najprv hranatá zátvorka (odčítať záporné = pripočítať), potom násobenie, nakoniec sčítanie.",
+     "vysvetlenie": "[8 − (−1)] = 9. −5 · 9 = −45, 4 · (−4) = −16. Spolu −45 + (−16) = −61."
+    },
+    {
+     "typ": "text",
+     "otazka": "Kód zámku: −2 · [4 − (−4)] + 8 · (−3) = ?",
+     "odpoved": "-40",
+     "napoveda": "Najprv hranatá zátvorka (odčítať záporné = pripočítať), potom násobenie, nakoniec sčítanie.",
+     "vysvetlenie": "[4 − (−4)] = 8. −2 · 8 = −16, 8 · (−3) = −24. Spolu −16 + (−24) = −40."
     }
    ],
-   "odmena": "Majster Pavol ti dal bicykel! Po meste sa teraz pohybuješ rýchlejšie.",
-   "flag": "bicykel"
+   "pocet": 2
   },
   {
    "id": "ondrej",
    "postava": "ondrej",
    "odomkne": 11,
    "nazov": "Hĺbky jazera",
-   "uvod": "Ešte niečo pre rybára. Zmeral som hĺbky: −3 m, −8 m, −12 m, −5 m.",
-   "kroky": [
+   "uvod": "Ešte niečo pre rybára. Meral som hĺbky jazera.",
+   "odmena": "Ondrej ťa naučil, kde v jazere berú ryby. Raz spolu pôjdete na ryby!",
+   "flag": "rybar",
+   "otazky": [
     {
      "typ": "text",
-     "otazka": "Zoraď ich od najplytšej po najhlbšiu. Oddeľ bodkočiarkou.",
-     "odpoved": "-3;-5;-8;-12",
-     "napoveda": "Najplytšia je najbližšie k nule."
+     "otazka": "Hĺbky jazera: −17 m; −16 m; −15 m; −13 m. Zoraď ich od najplytšej po najhlbšiu. Oddeľ bodkočiarkou.",
+     "odpoved": "-13;-15;-16;-17",
+     "napoveda": "Najplytšia je najbližšie k nule.",
+     "vysvetlenie": "Od nuly smerom dole: −13; −15; −16; −17."
+    },
+    {
+     "typ": "text",
+     "otazka": "Hĺbky jazera: −16 m; −6 m; −7 m; −14 m. Ktorá hĺbka je najväčšia (najhlbšie miesto)?",
+     "odpoved": "-16",
+     "napoveda": "Najhlbšie miesto má najmenšie číslo.",
+     "vysvetlenie": "Najďalej pod nulou je −16 m."
+    },
+    {
+     "typ": "text",
+     "otazka": "Hĺbky jazera: −14 m; −16 m; −8 m; −15 m. Zoraď ich od najplytšej po najhlbšiu. Oddeľ bodkočiarkou.",
+     "odpoved": "-8;-14;-15;-16",
+     "napoveda": "Najplytšia je najbližšie k nule.",
+     "vysvetlenie": "Od nuly smerom dole: −8; −14; −15; −16."
+    },
+    {
+     "typ": "text",
+     "otazka": "Hĺbky jazera: −16 m; −14 m; −3 m; −20 m. Ktorá hĺbka je najväčšia (najhlbšie miesto)?",
+     "odpoved": "-20",
+     "napoveda": "Najhlbšie miesto má najmenšie číslo.",
+     "vysvetlenie": "Najďalej pod nulou je −20 m."
+    },
+    {
+     "typ": "text",
+     "otazka": "Hĺbky jazera: −7 m; −13 m; −18 m; −17 m. Zoraď ich od najplytšej po najhlbšiu. Oddeľ bodkočiarkou.",
+     "odpoved": "-7;-13;-17;-18",
+     "napoveda": "Najplytšia je najbližšie k nule.",
+     "vysvetlenie": "Od nuly smerom dole: −7; −13; −17; −18."
+    },
+    {
+     "typ": "text",
+     "otazka": "Hĺbky jazera: −7 m; −10 m; −16 m; −15 m. Ktorá hĺbka je najväčšia (najhlbšie miesto)?",
+     "odpoved": "-16",
+     "napoveda": "Najhlbšie miesto má najmenšie číslo.",
+     "vysvetlenie": "Najďalej pod nulou je −16 m."
+    },
+    {
+     "typ": "text",
+     "otazka": "Hĺbky jazera: −4 m; −2 m; −12 m; −13 m. Zoraď ich od najplytšej po najhlbšiu. Oddeľ bodkočiarkou.",
+     "odpoved": "-2;-4;-12;-13",
+     "napoveda": "Najplytšia je najbližšie k nule.",
+     "vysvetlenie": "Od nuly smerom dole: −2; −4; −12; −13."
+    },
+    {
+     "typ": "text",
+     "otazka": "Hĺbky jazera: −6 m; −16 m; −14 m; −20 m. Ktorá hĺbka je najväčšia (najhlbšie miesto)?",
+     "odpoved": "-20",
+     "napoveda": "Najhlbšie miesto má najmenšie číslo.",
+     "vysvetlenie": "Najďalej pod nulou je −20 m."
+    },
+    {
+     "typ": "text",
+     "otazka": "Hĺbky jazera: −11 m; −12 m; −18 m; −3 m. Zoraď ich od najplytšej po najhlbšiu. Oddeľ bodkočiarkou.",
+     "odpoved": "-3;-11;-12;-18",
+     "napoveda": "Najplytšia je najbližšie k nule.",
+     "vysvetlenie": "Od nuly smerom dole: −3; −11; −12; −18."
+    },
+    {
+     "typ": "text",
+     "otazka": "Hĺbky jazera: −17 m; −7 m; −15 m; −14 m. Ktorá hĺbka je najväčšia (najhlbšie miesto)?",
+     "odpoved": "-17",
+     "napoveda": "Najhlbšie miesto má najmenšie číslo.",
+     "vysvetlenie": "Najďalej pod nulou je −17 m."
+    },
+    {
+     "typ": "text",
+     "otazka": "Hĺbky jazera: −9 m; −18 m; −19 m; −7 m. Zoraď ich od najplytšej po najhlbšiu. Oddeľ bodkočiarkou.",
+     "odpoved": "-7;-9;-18;-19",
+     "napoveda": "Najplytšia je najbližšie k nule.",
+     "vysvetlenie": "Od nuly smerom dole: −7; −9; −18; −19."
+    },
+    {
+     "typ": "text",
+     "otazka": "Hĺbky jazera: −5 m; −9 m; −15 m; −8 m. Ktorá hĺbka je najväčšia (najhlbšie miesto)?",
+     "odpoved": "-15",
+     "napoveda": "Najhlbšie miesto má najmenšie číslo.",
+     "vysvetlenie": "Najďalej pod nulou je −15 m."
+    },
+    {
+     "typ": "text",
+     "otazka": "Hĺbky jazera: −12 m; −8 m; −4 m; −15 m. Zoraď ich od najplytšej po najhlbšiu. Oddeľ bodkočiarkou.",
+     "odpoved": "-4;-8;-12;-15",
+     "napoveda": "Najplytšia je najbližšie k nule.",
+     "vysvetlenie": "Od nuly smerom dole: −4; −8; −12; −15."
+    },
+    {
+     "typ": "text",
+     "otazka": "Hĺbky jazera: −13 m; −15 m; −11 m; −14 m. Ktorá hĺbka je najväčšia (najhlbšie miesto)?",
+     "odpoved": "-15",
+     "napoveda": "Najhlbšie miesto má najmenšie číslo.",
+     "vysvetlenie": "Najďalej pod nulou je −15 m."
+    },
+    {
+     "typ": "text",
+     "otazka": "Hĺbky jazera: −3 m; −7 m; −20 m; −13 m. Zoraď ich od najplytšej po najhlbšiu. Oddeľ bodkočiarkou.",
+     "odpoved": "-3;-7;-13;-20",
+     "napoveda": "Najplytšia je najbližšie k nule.",
+     "vysvetlenie": "Od nuly smerom dole: −3; −7; −13; −20."
+    },
+    {
+     "typ": "text",
+     "otazka": "Hĺbky jazera: −14 m; −19 m; −10 m; −9 m. Ktorá hĺbka je najväčšia (najhlbšie miesto)?",
+     "odpoved": "-19",
+     "napoveda": "Najhlbšie miesto má najmenšie číslo.",
+     "vysvetlenie": "Najďalej pod nulou je −19 m."
+    },
+    {
+     "typ": "text",
+     "otazka": "Hĺbky jazera: −8 m; −17 m; −5 m; −16 m. Zoraď ich od najplytšej po najhlbšiu. Oddeľ bodkočiarkou.",
+     "odpoved": "-5;-8;-16;-17",
+     "napoveda": "Najplytšia je najbližšie k nule.",
+     "vysvetlenie": "Od nuly smerom dole: −5; −8; −16; −17."
+    },
+    {
+     "typ": "text",
+     "otazka": "Hĺbky jazera: −5 m; −4 m; −14 m; −6 m. Ktorá hĺbka je najväčšia (najhlbšie miesto)?",
+     "odpoved": "-14",
+     "napoveda": "Najhlbšie miesto má najmenšie číslo.",
+     "vysvetlenie": "Najďalej pod nulou je −14 m."
+    },
+    {
+     "typ": "text",
+     "otazka": "Hĺbky jazera: −2 m; −7 m; −15 m; −3 m. Zoraď ich od najplytšej po najhlbšiu. Oddeľ bodkočiarkou.",
+     "odpoved": "-2;-3;-7;-15",
+     "napoveda": "Najplytšia je najbližšie k nule.",
+     "vysvetlenie": "Od nuly smerom dole: −2; −3; −7; −15."
+    },
+    {
+     "typ": "text",
+     "otazka": "Hĺbky jazera: −13 m; −6 m; −11 m; −3 m. Ktorá hĺbka je najväčšia (najhlbšie miesto)?",
+     "odpoved": "-13",
+     "napoveda": "Najhlbšie miesto má najmenšie číslo.",
+     "vysvetlenie": "Najďalej pod nulou je −13 m."
+    },
+    {
+     "typ": "text",
+     "otazka": "Hĺbky jazera: −13 m; −2 m; −19 m; −20 m. Zoraď ich od najplytšej po najhlbšiu. Oddeľ bodkočiarkou.",
+     "odpoved": "-2;-13;-19;-20",
+     "napoveda": "Najplytšia je najbližšie k nule.",
+     "vysvetlenie": "Od nuly smerom dole: −2; −13; −19; −20."
+    },
+    {
+     "typ": "text",
+     "otazka": "Hĺbky jazera: −7 m; −2 m; −12 m; −6 m. Ktorá hĺbka je najväčšia (najhlbšie miesto)?",
+     "odpoved": "-12",
+     "napoveda": "Najhlbšie miesto má najmenšie číslo.",
+     "vysvetlenie": "Najďalej pod nulou je −12 m."
     }
    ],
-   "odmena": "Ondrej ťa naučil, kde v jazere berú ryby. Raz spolu pôjdete na ryby!",
-   "flag": "rybar"
+   "pocet": 2
   }
  ],
  "interiery": {
@@ -1040,7 +4246,7 @@
     "^p.................^",
     "^..k............x..^",
     "^........@.........^",
-    "^^^^^^^^^EE^^^^^^^^^"
+    "^^^^^^^^^E^^^^^^^^^^"
    ]
   },
   "potraviny": {
@@ -1057,7 +4263,7 @@
     "^x.............x.p.^",
     "^xx..............p.^",
     "^........@.........^",
-    "^^^^^^^^^EE^^^^^^^^^"
+    "^^^^^^^^^E^^^^^^^^^^"
    ]
   },
   "pekaren": {
@@ -1074,7 +4280,7 @@
     "^...h.....h.....h.3^",
     "^p.................^",
     "^........@........p^",
-    "^^^^^^^^^EE^^^^^^^^^"
+    "^^^^^^^^^E^^^^^^^^^^"
    ]
   },
   "skola": {
@@ -1091,7 +4297,7 @@
     "^..h..h..h..h..h..3^",
     "^p...............p.^",
     "^........@.........^",
-    "^^^^^^^^^EE^^^^^^^^^"
+    "^^^^^^^^^E^^^^^^^^^^"
    ]
   },
   "kniznica": {
@@ -1108,7 +4314,7 @@
     "^..kk..kk..rrrr..3.^",
     "^p...............p.^",
     "^........@.........^",
-    "^^^^^^^^^EE^^^^^^^^^"
+    "^^^^^^^^^E^^^^^^^^^^"
    ]
   },
   "posta": {
@@ -1125,7 +4331,7 @@
     "^.h............x...^",
     "^p...............3.^",
     "^........@........p^",
-    "^^^^^^^^^EE^^^^^^^^^"
+    "^^^^^^^^^E^^^^^^^^^^"
    ]
   },
   "dielna": {
@@ -1142,7 +4348,7 @@
     "^x..........ww.....^",
     "^xx..............3.^",
     "^........@.........^",
-    "^^^^^^^^^EE^^^^^^^^^"
+    "^^^^^^^^^E^^^^^^^^^^"
    ]
   },
   "radnica": {
@@ -1159,7 +4365,7 @@
     "^...hh.hh.hh.hh...3^",
     "^p...............p.^",
     "^........@.........^",
-    "^^^^^^^^^EE^^^^^^^^^"
+    "^^^^^^^^^E^^^^^^^^^^"
    ]
   },
   "kaviaren": {
@@ -1176,7 +4382,7 @@
     "^..t...t.......aa..^",
     "^p.h...h.........3.^",
     "^........@.........^",
-    "^^^^^^^^^EE^^^^^^^^^"
+    "^^^^^^^^^E^^^^^^^^^^"
    ]
   },
   "zahradnictvo": {
@@ -1193,7 +4399,7 @@
     "^..........pp..pp..^",
     "^p.................^",
     "^........@........p^",
-    "^^^^^^^^^EE^^^^^^^^^"
+    "^^^^^^^^^E^^^^^^^^^^"
    ]
   },
   "budka": {
@@ -1210,7 +4416,7 @@
     "^uu.............3..^",
     "^x.................^",
     "^........@.........^",
-    "^^^^^^^^^EE^^^^^^^^^"
+    "^^^^^^^^^E^^^^^^^^^^"
    ]
   }
  },
@@ -1231,7 +4437,7 @@
  ],
  "texty": {
   "start": "Gabriel sa nevrátil už tretí deň. Dnes ho nájdem sám! Zápisník mám pri sebe.",
-  "ovladanie": "Šípky/WASD = chôdza · E = rozprávať · N alebo Tab = zápisník · Esc = zavrieť",
+  "ovladanie": "Šípky/WASD = chôdza · E = rozprávať · H = Sovička · T = tréning · N alebo Tab = zápisník · M = hudba · Esc = zavrieť",
   "mama_pred": [
    "Gabriel sa ešte neozval. Opýtaj sa susedov, Marek. Každý v meste ho pozná.",
    "Začni v Potravinách u Evy. Sú hneď pod nami, cez ulicu."
@@ -1273,7 +4479,35 @@
    "Mňau! Micka sa ti obtrela o nohy. Konečne je pokojná. Povedz to Eve."
   ],
   "macka_odmena": "Ďakujem, Marek! Micka je doma. Jedno ti poradím: psy rady spia na tichých miestach, kam nikto nechodí.",
-  "macka_hotovo": "Micka už spinká v obchode. Vďaka!"
+  "macka_hotovo": "Micka už spinká v obchode. Vďaka!",
+  "pomocnik_meno": "Sovička Mudrlinka",
+  "pomocnik_uvod": [
+   "Húú! Ja som Sovička Mudrlinka a budem ti pomáhať.",
+   "Stlač H: pri otázke ti dám nápovedu a na mape ti ukážem, kam ísť ďalej. Stlač T a potrénujeme, čo ti ešte nejde.",
+   "Za úlohy bez chyby a bez nápovedy dostaneš 3 hviezdičky. Na námestí nájdeš stánok s Rýchlopočtami a nástenku so súradnicovou honbou."
+  ],
+  "pomocnik_zle": "Nevadí, ukážem ti, ako na to:",
+  "pomocnik_nova": "Skús teraz podobnú otázku.",
+  "pomocnik_ciel": "Ďalej choď sem: %s. Ukážem ti smer šípkou.",
+  "pomocnik_von": "Najprv vyjdi z budovy dverami dole. Potom pokračuj sem: %s.",
+  "pomocnik_tu": "Si na správnom mieste! Prihovor sa: %s.",
+  "hviezdy_3": "Hodnotenie: 3 hviezdičky – bez chyby a bez nápovedy!",
+  "hviezdy_2": "Hodnotenie: 2 hviezdičky – bez chyby, ale s nápovedou.",
+  "hviezdy_1": "Hodnotenie: 1 hviezdička – nabudúce to pôjde lepšie.",
+  "pocty_uvod": [
+   "RÝCHLOPOČTY DNÍ MESTA! Za 60 sekúnd vyrieš čo najviac príkladov z tém, ktoré už poznáš.",
+   "Za správnu odpoveď +1 bod. Tvoj rekord: %d. Esc ukončí hru skôr. Stlač E a ide sa!"
+  ],
+  "pocty_koniec": "Čas vypršal! Body: %d. Rekord: %d.",
+  "pocty_novy": "NOVÝ REKORD!",
+  "ryby_ponuka": "Ideme na ryby? Ryba je vždy v nejakej hĺbke. Vypočítaj ju a nastav navijak šípkami. Máš 5 pokusov. Tvoj rekord: %d rýb.",
+  "ryby_koniec": "Chytil si %d z 5 rýb. Rekord: %d.",
+  "ryby_ulovena": "Chytil si ju!",
+  "ryby_usla": "Ryba ušla! Bola v hĺbke %s m.",
+  "trening_ziadny": "Zatiaľ nemáš žiadne slabé miesta. Len tak ďalej!",
+  "trening_uvod": "Potrénujme tému, v ktorej ti to ešte nejde: %s.",
+  "trening_hotovo": "Výborne! Téma „%s“ ti ide čoraz lepšie.",
+  "trening_ponuka": "Mimochodom, stlač T a potrénujeme tému: %s."
  },
  "zaver_postavy": [
   [
@@ -1374,5 +4608,65 @@
    51,
    45
   ]
- ]
+ ],
+ "stanok": [
+  26,
+  20
+ ],
+ "nastenka": [
+  38,
+  20
+ ],
+ "honba": {
+  "stred": [
+   31,
+   23
+  ],
+  "nazov": "Súradnicová honba",
+  "uvod": [
+   "Na nástenke visí plagát: SÚRADNICOVÁ HONBA DNÍ MESTA!",
+   "Fontána je bod (0, 0). Číslo x rastie doprava (na východ), číslo y rastie hore (na sever). Jedno políčko = 1.",
+   "Choď presne na políčko so správnymi súradnicami. Svoju polohu uvidíš vľavo hore."
+  ],
+  "stopy": [
+   {
+    "bod": [
+     -19,
+     6
+    ],
+    "text": "1. stopa: choď na bod (−19, 6)."
+   },
+   {
+    "bod": [
+     14,
+     -5
+    ],
+    "text": "2. stopa: choď na bod, ktorý je opačný k bodu (−14, 5). Obe súradnice zmeň na opačné čísla."
+   },
+   {
+    "bod": [
+     22,
+     9
+    ],
+    "text": "3. stopa: začni v bode (30, 9) a choď o 8 políčok doľava."
+   },
+   {
+    "bod": [
+     -23,
+     -12
+    ],
+    "text": "4. stopa: x = −15 − 8 a y = −20 + 8."
+   },
+   {
+    "bod": [
+     6,
+     15
+    ],
+    "text": "5. stopa: x = |−6| a y = −(−15)."
+   }
+  ],
+  "najdene": "Našiel si stopu! Pod kameňom je papierik.",
+  "koniec": "Pod posledným kameňom je ZLATÁ MEDAILA Dní mesta! Súradnicová honba je hotová.",
+  "hotovo": "Honbu si už dokončil. Zlatú medailu máš v zápisníku."
+ }
 }

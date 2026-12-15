@@ -14,7 +14,7 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 
 [application]
 
-config/name="Hľadá sa Gabriel"
+config/name="Hľadá sa Gabriel v3"
 run/main_scene="res://scenes/intro.tscn"
 config/features=PackedStringArray("4.7")
 config/icon="res://icon.png"

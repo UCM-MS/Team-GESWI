@@ -46,7 +46,8 @@ func _draw() -> void:
 		var x := _x(v)
 		var whole := absf(v - roundf(v)) < 0.001
 		draw_line(Vector2(x, y - (3 if whole else 1)), Vector2(x, y + (3 if whole else 1)), INK, 1.0)
-		if whole:
+		var every := 1 if max_v - min_v <= 14.0 else 2
+		if whole and int(roundf(v)) % every == 0:
 			var s := str(int(roundf(v))).replace("-", "−")
 			draw_string(font, Vector2(x - 3, y + 11), s, HORIZONTAL_ALIGNMENT_LEFT, -1, 6, INK)
 		v += step
